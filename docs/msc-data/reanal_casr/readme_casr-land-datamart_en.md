@@ -6,7 +6,7 @@
 
 # Products derived from the Canadian Surface Reanalysis - Land (CaSR-Land)
 
-This page describes the gridded statistical products in NetCDF format as well as the aggregate statistical products by watershed in GeoJSON format, derived from the [Canadian Surface Reanalysis-Land (CaSR-Land)](https://hpfx.collab.science.gc.ca/~scar700/rcas-casr/overview_subproducts.html) available on the MSC Datamart.
+This page describes the gridded statistical products in NetCDF format as well as the aggregated statistical products by watershed in GeoJSON format, derived from the [Canadian Surface Reanalysis-Land (CaSR-Land)](https://hpfx.collab.science.gc.ca/~scar700/rcas-casr/overview_subproducts.html) available on the MSC Datamart.
 
 ## Data location
 
@@ -18,7 +18,7 @@ __Gridded statistical products__ derived from the Canadian Surface Reanalysis - 
 
 * [https://dd.weather.gc.ca/today/reanalysis_casr/casr-land/{Version}/post-processing/grid](https://dd.version.gc.ca/today/reanalysis_casr/casr-land/)
 
-__Aggregate statistical products by watershed__, derived from the Canadian Surface Reanalysis - Land (CaSR-Land), can be found at:
+__Aggregated statistical products by watershed__, derived from the Canadian Surface Reanalysis - Land (CaSR-Land), can be found at:
 
 * [https://dd.weather.gc.ca/today/reanalysis_casr/casr-land/{Version}/post-processing/watersheds/{polygon_dataset}/area{nb}](https://dd.weather.gc.ca/today/reanalysis_casr/casr-land/)
 
@@ -65,7 +65,7 @@ Examples:
 * 1980-2017_MSC_CaSR-Land-v2.1_DewPoint-MMax_AGL-1.5m_RLatLon0.09_P1M.nc
 * 1968-2024_MSC_CaSR-Land-v3.2_SoilLiquidWaterContent-YMin_DBS-200to300cm_RLatLon0.09_P1Y.nc
 
-__Aggregate products by watershed in GeoJSON format__
+__Aggregated products by watershed in GeoJSON format__
 
 The forecast files follow the nomenclature below:
 
