@@ -18,7 +18,7 @@ __Gridded statistical products__ derived from the Canadian Surface Reanalysis (C
 
 * [https://dd.weather.gc.ca/today/reanalysis_casr/casr/{Version}/post-processing/grid](https://dd.version.gc.ca/today/reanalysis_casr/casr/)
 
-__Aggregate statistical products by watershed__, derived from the Canadian Surface Reanalysis (CaSR), can be found at:
+__Aggregated statistical products by watershed__, derived from the Canadian Surface Reanalysis (CaSR), can be found at:
 
 * [https://dd.weather.gc.ca/today/reanalysis_casr/casr/{Version}/post-processing/watersheds/{polygon_dataset}/area{nb}](https://dd.weather.gc.ca/today/reanalysis_casr/casr/)
 
@@ -70,7 +70,7 @@ Examples:
 * 1980-2018_MSC_CaSR-v2.1_AirTemp-YAvg_AGL-1.5m_RLatLon0.09_P1Y.nc
 * 1968-2024_MSC_CaSR-v3.2-Analysis_Precip-Accum2h-MMax_Sfc_RLatLon0.09_P1M.nc
 
-__Aggregate products by watershed in GeoJSON format__
+__Aggregated products by watershed in GeoJSON format__
 
 The forecast files follow the nomenclature below:
 
