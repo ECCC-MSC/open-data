@@ -6,7 +6,7 @@
 
 # Products derived from the Canadian Surface Reanalysis (CaSR)
 
-This page describes the gridded statistical products in NetCDF format as well as the aggregate statistical products by watershed in GeoJSON format, derived from the Canadian Surface Reanalysis (CaSR) available on the MSC Datamart.
+This page describes the gridded statistical products in NetCDF format as well as the aggregated statistical products by watershed in GeoJSON format, derived from the Canadian Surface Reanalysis (CaSR) available on the MSC Datamart.
 
 ## Data location
 
