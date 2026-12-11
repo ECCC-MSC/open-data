@@ -84,6 +84,7 @@ Ice pellets precipitation rate,IPRATE,Surface,kg/(m<sup>2</sup>*s)
 Instantaneous precipitation type,PCPNTYPE,Surface,1=Rain; 2=Rain/snow; 3=Freezing rain; 4=Ice pellets; 5=Snow; 6=None; 7=Drizzle; 8=Freezing drizzle; 9=Freezing rain/ice pellets
 K index,KX,Surface,°C
 Latent heat net flux,LHTFL,Surface,W/m<sup>2</sup>
+Minimum freezing level height,GAMSL,Surface,m
 Net longwave radiation flux (surface),NLWRS,Surface,W/m<sup>2</sup>
 Net shortwave radiation flux (surface),NSWRS,Surface,W/m<sup>2</sup>
 Planetary boundary layer height,HPBL,Surface,m
@@ -224,6 +225,9 @@ Thickness between 2 isobaric levels,THICK,850-700 mb,m
 Total cloud cover,TCDC,Surface,%
 Total precipitation,APCP,Surface,kg/m<sup>2</sup>
 Total totals index,TOTALX,Surface,K
+Tropopause height,GAMSL,Tropopause,m
+Tropopause pressure,PRES,Tropopause,Pa
+Tropopause temperature,TMP,Tropopause,K
 Upward longwave radiation flux,ULWRF,Nominal Top of Atmosphere,W/m<sup>2</sup>
 Upward shortwave radiation flux,USWRF,Nominal Top of Atmosphere,W/m<sup>2</sup>
 UV Index,UVI,Surface,Numeric
