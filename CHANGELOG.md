@@ -17,7 +17,7 @@ MSC's public documentation uses [Semantic Versioning](https://semver.org/) for i
     * Not announced
 * new content:
     * Add RDPS variables
-    * Add 2026 MSC OPen Data users webinars 
+    * Add 2026 MSC Open Data users webinars 
  * improvements:
     * NA
 * bug fixes:
