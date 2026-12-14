@@ -10,6 +10,19 @@ MSC's public documentation uses [Semantic Versioning](https://semver.org/) for i
 
 # Changelog
 
+# 2.10.20
+
+* date: 2026-12-14
+* announcements:
+    * Not announced
+* new content:
+    * Add RDPS variables
+    * Add 2026 MSC OPen Data users webinars 
+ * improvements:
+    * NA
+* bug fixes:
+    * Typo
+
 # 2.10.19
 
 * date: 2026-11-04
