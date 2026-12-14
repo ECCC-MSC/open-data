@@ -16,8 +16,9 @@ MSC's public documentation uses [Semantic Versioning](https://semver.org/) for i
 * announcements:
     * Not announced
 * new content:
-    * Add RDPS variables
+    * Add RDPS and GDPS variables
     * Add 2026 MSC Open Data users webinars 
+    * Add link to METEOHACK web page
  * improvements:
     * NA
 * bug fixes:
