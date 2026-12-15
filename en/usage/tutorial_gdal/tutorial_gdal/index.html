@@ -5689,13 +5689,15 @@
   <h1 id="gdal-command-line-tutorial-with-weather-data">GDAL command line tutorial with weather data<a class="headerlink" href="#gdal-command-line-tutorial-with-weather-data" title="Permanent link">&para;</a></h1>
 <p><a class="md-button md-button--plum" href="../tutorial_gdal.ipynb"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-download" viewBox="0 0 24 24"><path d="M12 15V3M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg></span> Download the Jupyter notebook (.ipynb)</a></p>
 <h2 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
-<p><a href="../../../msc-geomet/"><abbr title="Meteorological Service of Canada">MSC</abbr> GeoMet</a> and <a href="../../../msc-datamart/"><abbr title="Meteorological Service of Canada">MSC</abbr> Datamart</a> data can be manipulated via the command line using <a href="https://gdal.org/">GDAL</a>, a widely-known software library used to read and write raster and vector geospatial data. In the following examples, you'll use a GeoTIFF file retrieved using via a Web Coverage Service (<abbr title="Web Coverage Service">WCS</abbr>) request to <abbr title="Meteorological Service of Canada">MSC</abbr> GeoMet. This tutorial will show you how to:
-* Display the GDAL version installed on your system
-* Save a <abbr title="Web Coverage Service">WCS</abbr> request output to your computer
-* List information/metadata related to the raster file
-* Reproject a raster file
-* Convert a GeoTIFF file to the NetCDF file format
-* Get the value for a specific point based on a location in longitude/latitude</p>
+<p><a href="../../../msc-geomet/"><abbr title="Meteorological Service of Canada">MSC</abbr> GeoMet</a> and <a href="../../../msc-datamart/"><abbr title="Meteorological Service of Canada">MSC</abbr> Datamart</a> data can be manipulated via the command line using <a href="https://gdal.org/">GDAL</a>, a widely-known software library used to read and write raster and vector geospatial data. In the following examples, you'll use a GeoTIFF file retrieved using via a Web Coverage Service (<abbr title="Web Coverage Service">WCS</abbr>) request to <abbr title="Meteorological Service of Canada">MSC</abbr> GeoMet. This tutorial will show you how to:</p>
+<ul>
+<li>Display the GDAL version installed on your system</li>
+<li>Save a <abbr title="Web Coverage Service">WCS</abbr> request output to your computer</li>
+<li>List information/metadata related to the raster file</li>
+<li>Reproject a raster file</li>
+<li>Convert a GeoTIFF file to the NetCDF file format</li>
+<li>Get the value for a specific point based on a location in longitude/latitude</li>
+</ul>
 <p>There are various ways to install GDAL, please refer to <a href="https://gdal.org/">https://gdal.org/</a> for more information.</p>
 <p>To run the following GDAL command line examples, you need to have a basic knowledge of using the terminal command line. These examples work within a bash terminal. </p>
 <p>The <a href="https://mybinder.org/v2/gh/ECCC-MSC/open-data/master?filepath=docs%2Fusage%2Ftutorial_gdal%2ftutorial_gdal_en.ipynb">interactive version of this Jupyter Notebook is available</a>.</p>
