@@ -126,6 +126,8 @@ Flux radiatif entrant d'ondes courtes,DSWRF,Surface,W/m<sup>2</sup>
 Flux radiatif entrant d'ondes longues,DLWRF,Surface,W/m<sup>2</sup>
 Fraction de la glace de mer,ICEC,Surface,Fraction
 Hauteur de la couche limite planétaire,HPBL,Surface,m
+Hauteur de la tropopause,GAMSL,Tropopause,m
+Hauteur du niveau de congélation le plus bas,GAMSL,Surface,m
 Hauteur géopotentielle,HGT,1 mb,gpm
 Hauteur géopotentielle,HGT,10 mb,gpm
 Hauteur géopotentielle,HGT,100 mb,gpm
@@ -240,6 +242,7 @@ Indice de soulèvement,4LFTX,500 mb,K
 Indice de menace de temps violent,SWEAT,Surface,Numérique
 Indice UV,UVI,Surface,Numérique
 Indice UV par ciel clair,UVIUCS,Surface,Numérique
+Pression à la tropopause,PRES,Tropopause,Pa
 Pression réduite au niveau moyen de la mer,PRMSL,Niveau moyen de la mer,Pa
 Pression,PRES,Surface,Pa
 Pression,PRES,Unité de tourbillon potentiel 1,Pa
@@ -255,6 +258,7 @@ Taux de précipitation de la pluie,RPRATE,Surface,kg/(m<sup>2</sup>*s)
 Taux de précipitation des pluies verglaçantes,FPRATE,Surface,kg/(m<sup>2</sup>*s)
 Taux de précipitation du grésil,IPRATE,Surface,kg/(m<sup>2</sup>*s)
 Taux de précipitation,PRATE,Surface,kg/(m<sup>2</sup>*s)
+Température à la tropopause,TMP,Tropopause,K
 Température de la peau,SKINT,Surface,K
 Température du point de rosée,DPT,2 m au-dessus du niveau du sol,K
 Température du sol,TSOIL,Profondeur sous la surface terrestre (0-0.1 m),K
