@@ -5689,13 +5689,15 @@
   <h1 id="tutoriel-gdal-en-ligne-de-commande-avec-des-donnees-meteorologiques">Tutoriel GDAL en ligne de commande avec des données météorologiques<a class="headerlink" href="#tutoriel-gdal-en-ligne-de-commande-avec-des-donnees-meteorologiques" title="Permanent link">&para;</a></h1>
 <p><a class="md-button md-button--plum" href="../tutorial_gdal.ipynb"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-download" viewBox="0 0 24 24"><path d="M12 15V3M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg></span> Télécharger le notebook Jupyter (.ipynb)</a></p>
 <h2 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
-<p>Les données de <a href="../../../msc-geomet/">GeoMet du <abbr title="Service météorologique du Canada">SMC</abbr></a> et du <a href="../../../msc-datamart/">Datamart du <abbr title="Service météorologique du Canada">SMC</abbr></a> peuvent être manipulées via la ligne de commande utilisant <a href="https://gdal.org/">GDAL</a>, un bibliothèque logicielle très connue utilisée pour lire et écrire des données géospatiales matricielles et vectorielles. Dans les exemples qui suivent, vous utiliserez un fichier GeoTIFF récupéré via une requête <em>Web Coverage Service</em> (<abbr title="Web Coverage Service (service de couverture web)">WCS</abbr>) sur GeoMet du <abbr title="Service météorologique du Canada">SMC</abbr>. Ce tutoriel vous montrera comment:
-* Afficher la version de GDAL installée sur votre système
-* Enregistrer la sortie d'une requête <abbr title="Web Coverage Service (service de couverture web)">WCS</abbr> sur votre ordinateur
-* Lister les informations/metadonnées reliées au fichier matriciel
-* Reprojeter un fichier matriciel
-* Convertir un fichier GeoTIFF au format de fichier NetCDF
-* Obtenir la valeur d'un point spécifique basé sur un emplacement en longitude/latitude</p>
+<p>Les données de <a href="../../../msc-geomet/">GeoMet du <abbr title="Service météorologique du Canada">SMC</abbr></a> et du <a href="../../../msc-datamart/">Datamart du <abbr title="Service météorologique du Canada">SMC</abbr></a> peuvent être manipulées via la ligne de commande utilisant <a href="https://gdal.org/">GDAL</a>, un bibliothèque logicielle très connue utilisée pour lire et écrire des données géospatiales matricielles et vectorielles. Dans les exemples qui suivent, vous utiliserez un fichier GeoTIFF récupéré via une requête <em>Web Coverage Service</em> (<abbr title="Web Coverage Service (service de couverture web)">WCS</abbr>) sur GeoMet du <abbr title="Service météorologique du Canada">SMC</abbr>. Ce tutoriel vous montrera comment:</p>
+<ul>
+<li>Afficher la version de GDAL installée sur votre système</li>
+<li>Enregistrer la sortie d'une requête <abbr title="Web Coverage Service (service de couverture web)">WCS</abbr> sur votre ordinateur</li>
+<li>Lister les informations/metadonnées reliées au fichier matriciel</li>
+<li>Reprojeter un fichier matriciel</li>
+<li>Convertir un fichier GeoTIFF au format de fichier NetCDF</li>
+<li>Obtenir la valeur d'un point spécifique basé sur un emplacement en longitude/latitude</li>
+</ul>
 <p>Il existe de multiples façons d'installer GDAL, veuillez vous référez au site web <a href="https://gdal.org/">https://gdal.org/</a> pour plus d'informations.</p>
 <p>Pour exécuter les exemples GDAL de ligne de commande, vous devez avoir une connaissance de base de l'utilisation du terminal de ligne de commande. Ces exemples fonctionnent dans un terminal bash. </p>
 <p>La <a href="https://mybinder.org/v2/gh/ECCC-MSC/open-data/master?filepath=docs%2Fusage%2Ftutorial_gdal%2ftutorial_gdal_fr.ipynb">version interactive de ce notebook Jupyter est disponible</a>.</p>
