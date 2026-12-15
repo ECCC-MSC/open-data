@@ -5,6 +5,36 @@
 #   GITLAB_PUSH_TOKEN  project access token, write_repository, allowed to push to main
 #   GITHUB_PUSH_TOKEN  GitHub fine-grained token, contents: write on ECCC-MSC/open-data
 
+# Clones main of public-doc-$LANGUAGE and builds it into
+# /tmp/public-doc-$LANGUAGE/site. Shared by build_language and check_build.
+.build_site:
+  script:
+    # GCCode's certificate is signed by a CA the image doesn't trust; the
+    # runner provides it so git can clone, fetch and push over HTTPS.
+    - export GIT_SSL_CAINFO="$CI_SERVER_TLS_CA_FILE"
+    - git clone --depth 1 --branch main "https://gitlab-ci-token:${CI_JOB_TOKEN}@${CI_SERVER_HOST}/ec-msc/public-doc-${LANGUAGE}.git" "/tmp/public-doc-${LANGUAGE}"
+    - pip install -r "/tmp/public-doc-${LANGUAGE}/requirements.txt"
+    # Regenerate breadcrumbs from nav first, so a stale committed
+    # breadcrumbs.yml never reaches the published site.
+    - (cd "/tmp/public-doc-${LANGUAGE}" && python3 scripts/generate_breadcrumbs.py . && zensical build --clean)
+
+# Merge requests: build both languages the way build_language does, without
+# committing, so "Pipelines must succeed" has a pipeline to wait for. It needs
+# the zensical runner and the job token's access to the language repositories,
+# which only this project has: for a merge request from a fork, run the pipeline
+# from the merge request's Pipelines tab ("Run pipeline"), which runs it here.
+check_build:
+  image: python:3.12
+  tags:
+    - zensical
+  parallel:
+    matrix:
+      - LANGUAGE: [en, fr]
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event" && $CI_PROJECT_NAMESPACE == "ec-msc"'
+  script:
+    - !reference [.build_site, script]
+
 # Triggered by public-doc-en or public-doc-fr after a merge to their main
 # branch, with LANGUAGE set to en or fr: rebuilds that language and commits the
 # result to main.
@@ -16,12 +46,7 @@ build_language:
   rules:
     - if: '$CI_PIPELINE_SOURCE == "pipeline" && $LANGUAGE =~ /^(en|fr)$/'
   script:
-    # GCCode's certificate is signed by a CA the image doesn't trust; the
-    # runner provides it so git can clone, fetch and push over HTTPS.
-    - export GIT_SSL_CAINFO="$CI_SERVER_TLS_CA_FILE"
-    - git clone --depth 1 --branch main "https://gitlab-ci-token:${CI_JOB_TOKEN}@${CI_SERVER_HOST}/ec-msc/public-doc-${LANGUAGE}.git" "/tmp/public-doc-${LANGUAGE}"
-    - pip install -r "/tmp/public-doc-${LANGUAGE}/requirements.txt"
-    - (cd "/tmp/public-doc-${LANGUAGE}" && zensical build --clean)
+    - !reference [.build_site, script]
     - source_commit=$(git -C "/tmp/public-doc-${LANGUAGE}" rev-parse --short HEAD)
     # Commit on top of the latest main, which may have moved since this pipeline started.
     - git fetch --quiet origin main
