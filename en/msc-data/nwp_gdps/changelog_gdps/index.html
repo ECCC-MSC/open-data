@@ -1,0 +1,6982 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Meteorological Service of Canada open data documentation">
+      
+      
+        <meta name="author" content="Meteorological Service of Canada">
+      
+      
+        <link rel="canonical" href="https://eccc-msc.github.io/open-data/en/msc-data/nwp_gdps/changelog_gdps/">
+      
+      
+      
+      
+      
+        
+          <link rel="alternate" href="/open-data/en/" hreflang="en">
+        
+          <link rel="alternate" href="/open-data/fr/" hreflang="fr">
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.0.74">
+    
+    
+      
+        <title>Chronology of changes to the Global Deterministic Prediction System (GDPS) - Meteorological Service of Canada open data documentation</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../../assets/stylesheets/modern/main.4ab2de0c.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/extra.css">
+    
+      <link rel="stylesheet" href="../../../css/font-awesome.min.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      <!--
+  Copyright (c) 2025-2026 Zensical and contributors
+
+  SPDX-License-Identifier: MIT
+  Third-party contributions licensed under DCO
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to
+  deal in the Software without restriction, including without limitation the
+  rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+  sell copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in
+  all copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+  FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+  IN THE SOFTWARE.
+-->
+
+<!-- Determine classes -->
+
+
+  
+
+
+<!-- Header -->
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav
+    class="md-header__inner md-grid"
+    aria-label="Header"
+  >
+
+    <!-- Link to home -->
+    <a
+      href="../../.."
+      title="Meteorological Service of Canada open data documentation"
+      class="md-header__button md-logo"
+      aria-label="Meteorological Service of Canada open data documentation"
+      data-md-component="logo"
+    >
+      <!-- Logo — single element; the dark-mode image is swapped in via CSS (content: url(...)) -->
+
+  <img class="md-logo" src="../../../img_eccc-logo.png" alt="Meteorological Service of Canada open data documentation" />
+
+    </a>
+
+    <!-- Button to open drawer -->
+    <label
+      class="md-header__button md-icon" for="__drawer"
+      aria-label="Navigation"
+    >
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+    </label>
+
+    <!-- Header title: always shows the site name — the built-in swap to
+         the current page title on scroll is disabled by not marking this
+         div as the "header-topic" component the scroll JS looks for -->
+    <div class="md-header__title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Meteorological Service of Canada open data documentation
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Color palette toggle -->
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="blue"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="blue"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+
+    <!-- User preference: color palette -->
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+
+    <!-- Site language selector -->
+    
+      <!--
+  Language selector, overriding Zensical's partials/alternate.html (MIT).
+
+  The stock template links each language to its root (alt.link). The en and fr
+  sites share the same page paths, so append the current page's path to keep
+  the reader on the same page when switching. The 404 page has no counterpart
+  path, so it still links to the root.
+-->
+
+  
+
+<div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Select language">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-languages" viewBox="0 0 24 24"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="/open-data/en/msc-data/nwp_gdps/changelog_gdps/" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="/open-data/fr/msc-data/nwp_gdps/changelog_gdps/" hreflang="fr" class="md-select__link">
+              Français
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+
+    <!-- Button to open search modal -->
+    
+      
+
+      <!-- Check if search is actually enabled - see https://t.ly/DT_0V -->
+      
+        <label
+          class="md-header__button md-icon" for="__search"
+          aria-label="Search"
+        >
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+        </label>
+
+        <!-- Search interface -->
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+
+    <!-- Repository information -->
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+
+  <!-- Navigation tabs (sticky) -->
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  MSC Open Data
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../" class="md-tabs__link">
+          
+  
+  Data
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../msc-data-themes/" class="md-tabs__link">
+          
+  
+  Datasets by themes
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../access/" class="md-tabs__link">
+          
+  
+  Access
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../usage/" class="md-tabs__link">
+          
+  
+  Usage and tutorials
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+      
+        
+          
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../faq/" class="md-tabs__link">
+          
+  
+  FAQ
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+      
+        
+          
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../contact/" class="md-tabs__link">
+          
+  
+  Contact us
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Meteorological Service of Canada open data documentation" class="md-nav__button md-logo" aria-label="Meteorological Service of Canada open data documentation" data-md-component="logo">
+      <!-- Logo — single element; the dark-mode image is swapped in via CSS (content: url(...)) -->
+
+  <img class="md-logo" src="../../../img_eccc-logo.png" alt="Meteorological Service of Canada open data documentation" />
+
+    </a>
+    Meteorological Service of Canada open data documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  MSC Open Data
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Data
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Data
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weather alerts and public forecasts
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Weather alerts and public forecasts
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../alerts/readme_alerts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weather and marine alerts
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../citypage-weather/readme_citypageweather/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Current weather conditions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../marine-weather/readme_marine-weather/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Current marine conditions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../aqhi/readme_aqhi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Air Quality Health Index (AQHI)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../thunderstorm-outlooks/readme_thunderstorm-outlooks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Thunderstorm outlooks
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../coastal-flooding/readme_coastal-flooding/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Coastal flooding risk index
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../hurricanes/readme_hurricanes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Hurricanes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Observations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Observations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../obs_radar/readme_radar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weather radar
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lightning/readme_lightning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Lightning density
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../obs_satellite/readme_satellite/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Satellite observations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../obs_station/readme_obs_insitu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  In situ observations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../obs_hydrometric/readme_hydrometric/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Hydrometric observations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vertical-profiles/readme_vertical-profiles-obs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Vertical profiles observations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Numerical weather and environmental prediction forecasts
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Numerical weather and environmental prediction forecasts
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_1" id="__nav_2_4_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Atmosphere
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_4_1_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_1">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Atmosphere
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_1_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_1_1" id="__nav_2_4_1_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Deterministic
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_1_1_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_1_1">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Deterministic
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../readme_gdps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Global Deterministic Prediction System (GDPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_rdps/readme_rdps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Deterministic Prediction System (RDPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_hrdps/readme_hrdps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  High Resolution Deterministic Prediction System (HRDPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_caps/readme_caps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Canadian Arctic Prediction System (CAPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_nowcasting/readme_nowcasting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Scribe nowcasting matrices
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_1_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_1_2" id="__nav_2_4_1_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ensemble
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_1_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_1_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Ensemble
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_geps/readme_geps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Global Ensemble Prediction System (GEPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_naefs/readme_naefs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  North American Ensemble Forecast System (NAEFS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_reps/readme_reps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Ensemble Prediction System (REPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_cansips/readme_cansips/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Canadian Seasonal to Inter-annual Prediction System (CanSIPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_1_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_1_3" id="__nav_2_4_1_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Precipitation analysis
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_1_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_1_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Precipitation analysis
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_rdpa/readme_rdpa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Deterministic Precipitation Analysis (RDPA)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_hrdpa/readme_hrdpa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  High Resolution Deterministic Precipitation Analysis (HRDPA)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_hrepa/readme_hrepa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  High Resolution Ensemble Precipitation Analysis (HREPA)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_hrdpa-watershed/readme_hrdpa-watershed/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  High Resolution Deterministic Precipitation Analysis average watershed precipitation (HRDPA watershed)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_1_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_1_4" id="__nav_2_4_1_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Air quality
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_1_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_1_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Air quality
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_raqdps/readme_raqdps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Air Quality Deterministic Prediction System (RAQDPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_rdaqa/readme_rdaqa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Deterministic Air Quality Analysis (RDAQA)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_2" id="__nav_2_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Surface
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_4_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Surface
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_caldas-nsrps/readme_caldas-nsrps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Canadian Land Data Assimilation System in the National Surface and River Prediction System (CaLDAS-NSRPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_hrdlps/readme_hrdlps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  High Resolution Deterministic Land Surface Prediction System (HRDLPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_3" id="__nav_2_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Water, ocean and ice
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_4_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Water, ocean and ice
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_3_1" id="__nav_2_4_3_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ice and Ocean
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_3_1_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_3_1">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Ice and Ocean
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_giops/readme_giops/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Global Ice Ocean Prediction System (GIOPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_riops/readme_riops/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Ice Ocean Prediction System (RIOPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_ciops/readme_ciops/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Coastal Ice Ocean Prediction System (CIOPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_3_2" id="__nav_2_4_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Wave
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_3_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_3_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Wave
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_gdwps/readme_gdwps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Global Deterministic Wave Prediction System (GDWPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_gewps/readme_gewps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Global Ensemble Wave Prediction System (GEWPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_rdwps/readme_rdwps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Deterministic Wave Prediction System (RDWPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_rewps/readme_rewps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Ensemble Wave Prediction System (REWPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_3_3" id="__nav_2_4_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Storm
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_3_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_3_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Storm
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_gdsps/readme_gdsps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Global Deterministic Storm Surge Prediction System (GDSPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_resps/readme_resps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Ensemble Storm Surge Prediction System (RESPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_3_4" id="__nav_2_4_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Water
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_3_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_3_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Water
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_wcps/readme_wcps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Water Cycle Prediction System (WCPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_ohps/readme_ohps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Operational Hydrodynamic Prediction System (OHPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_5" id="__nav_2_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Climate data
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Climate data
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../climate_ahccd/readme_ahccd/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Adjusted and homogenized Canadian Climate Data (AHCCD)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../climate_cangrd/readme_cangrd/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Canadian Gridded Data (CANGRD)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../climate_cmip5/readme_cmip5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Coupled Model Intercomparison Project Phase 5 (CMIP5)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../climate_cmip6/readme_cmip6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Coupled Model Intercomparison Project Phase 6 (CMIP6)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../climate_dcs/readme_dcs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Statistically downscaled climate scenarios (DCS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../climate_candcs-u6/readme_candcs-u6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Statistically scaled climate scenario data from CMIP6 global climate models (CanDCS-U6)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../climate_spei/readme_spei/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Standardized Precipitation Evapotranspiration Index (SPEI)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../climate_indices/readme_climateindices/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Statistically downscaled climate indices
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../climate_obs/readme_climateobs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Historical observations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../climate_ltce/readme_climateltce/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Long Term Climate Extremes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_6" id="__nav_2_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Reanalysis data
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_6">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Reanalysis data
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reanal_casr/readme_casr/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Canadian Surface Reanalysis (CaSR)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_7" id="__nav_2_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Other data
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_7_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_7">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Other data
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../bulletins/readme_bulletins/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Bulletins
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../meteocode/readme_meteocode/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Meteocode for Canadian forecast public regions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../metnotes/readme_metnotes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  MetNotes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../forecast-regions/readme_forecast-regions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Forecast regions polygons
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../aviation/iwxxm/readme_aviation-iwxxm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Aviation data
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_8" id="__nav_2_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Retired open data
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_8_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_8">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Retired open data
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_rdsps/readme_rdsps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Deterministic Storm Surge Prediction System (RDSPS)
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--new" title="Retired data">
+    </span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_rdps-cgsl/readme_rdps-cgsl/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Deterministic Prediction System - Coupled to Gulf of St. Lawrence (RDPS-CGSL)
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--new" title="Retired data">
+    </span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_raqdps-fw/readme_raqdps-fw/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Air Quality Deterministic Prediction System - FireWork (RAQDPS-FW)
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--new" title="Retired data">
+    </span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_hrdps-north/readme_hrdps-north/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  High Resolution Deterministic Prediction System North (HRDPS-North)
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--new" title="Retired data">
+    </span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../msc-data-themes/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Datasets by themes
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Datasets by themes
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-data-themes/cold_spells/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cold spells
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-data-themes/drought/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Drought
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-data-themes/floods/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Floods
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-data-themes/hurricanes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Hurricanes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-data-themes/ice_storms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ice storms
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-data-themes/snowstorms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Snowstorms
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-data-themes/thunderstorms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Thunderstorms
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-data-themes/transportation_logistics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ground transportation logistics
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-data-themes/wildfires/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Wildfires
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../access/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Access
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Access
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-geomet/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  MSC GeoMet
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-datamart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  MSC Datamart
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-animet/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  MSC AniMet
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wmo-wis2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  WMO WIS2
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../cost-recovered/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cost-recovered services
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../usage/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Usage and tutorials
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Usage and tutorials
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Tutorials
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Tutorials
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2_1" id="__nav_5_2_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Python
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_1_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_1">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Python
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../usage/use-case_arthur/use-case_arthur/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Anticipated profits based on precipitations probability
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../usage/use-case_oafeat/use-case_oafeat-script/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Retrieving and displaying hydrometric data
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2_2" id="__nav_5_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  QGIS
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  QGIS
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../usage/tutorial_WMS_QGIS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Display, interact and animate WMS layers
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../usage/tutorial_OAFeat_QGIS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Using OGC API - Features data
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../usage/tutorial_raw-data_QGIS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Adding raw geospatial files
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2_3" id="__nav_5_2_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Power BI
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Power BI
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../usage/tutorial_OAFeat_Power-BI/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Querying and using data with OGC API - Features using Power BI
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2_4" id="__nav_5_2_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  R and Excel
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  R and Excel
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../usage/tutorial_OAFeat_R-Excel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Querying data with OGC API - Features using R and VBA
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2_5" id="__nav_5_2_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  GDAL
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  GDAL
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../usage/tutorial_gdal/tutorial_gdal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  GDAL command line tutorial with weather data
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2_6" id="__nav_5_2_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Web maps
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_6">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Web maps
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../usage/tutorial_web-maps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Building interactive web maps with OpenLayers and Leaflet
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Technical documentation
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Technical documentation
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-geomet/wms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Web Map Service (WMS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-geomet/wcs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Web Coverage Service (WCS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-geomet/ogc_api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  OGC API
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-geomet/stac/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  STAC
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-datamart/amqp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Advanced Message Queuing Protocol
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-datamart/readme_wget-datamart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Data retrieval with wget
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../readme_grib/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Usage of GRIB2 data format
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../faq/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  FAQ
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../contact/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Contact us
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#tuesday-may-26-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Tuesday May 26, 2026
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tuesday May 26, 2026">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#upgrade-to-version-1000-of-the-global-deterministic-prediction-system-gdps" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Upgrade to Version 10.0.0 of the Global Deterministic Prediction System (GDPS)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tuesday-april-14-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Tuesday April 14, 2026
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tuesday April 14, 2026">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#upgrade-to-version-910-of-the-gdps-adapted-to-the-new-high-performance-computing-infrastructure" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Upgrade to Version 9.1.0 of the GDPS adapted to the New High Performance Computing Infrastructure.
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wednesday-july-23-2025" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Wednesday July 23, 2025
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Wednesday July 23, 2025">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#implementation-of-a-new-statistical-post-processing-system-prognos-v100-for-the-global-deterministic-prediction-system-gdps-900-of-the-canadian-meteorological-centre-cmc" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Implementation of a new statistical post-processing system, PROGNOS v1.0.0, for the Global Deterministic Prediction System (GDPS) 9.0.0 of the Canadian Meteorological Centre (CMC)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#thursday-june-26th-2025" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Thursday June 26<sup>th</sup>, 2025
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Thursday June 26th, 2025">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#addition-of-amv-observations-from-the-noaa-21-and-goes19-satellites-in-the-gdps" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Addition of AMV observations from the NOAA-21 and GOES19 satellites in the GDPS
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tuesday-june-17th-2025" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Tuesday June 17<sup>th</sup>, 2025
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tuesday June 17th, 2025">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#production-and-use-of-dynamic-allowlists-for-radiosonde-aircraft-and-ground-based-gnss-observations-in-the-gdps" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Production and use of dynamic allowlists for radiosonde, aircraft and ground-based GNSS observations in the GDPS
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#monday-may-26th-2025" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Monday May 26<sup>th</sup>, 2025
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Monday May 26th, 2025">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#addition-of-atms-and-cris-observations-from-the-noaa-21-satellite-and-rars-mwhs2-observations-from-the-fy-3d-and-fy-3e-satellites-in-the-gdps" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Addition of ATMS and CrIS observations from the NOAA-21 satellite and RARS-MWHS2 observations from the FY-3D and FY-3E satellites in the GDPS
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wednesday-april-2-2025" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Wednesday April 2, 2025
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Wednesday April 2, 2025">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#technical-update-of-atmospheric-data-assimilation-systems" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Technical update of atmospheric data assimilation systems
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#monday-march-3-2025" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Monday March 3, 2025
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Monday March 3, 2025">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#correction-to-the-treatment-of-tropomi-total-column-ozone-observations" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Correction to the treatment of TropOMI total column ozone observations
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wednesday-october-23-2024" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Wednesday October 23, 2024
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Wednesday October 23, 2024">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#addition-of-new-satellite-observation-sources-in-the-gdps" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Addition of new satellite observation sources in the GDPS
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tuesday-june-11-2024" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Tuesday June 11, 2024
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tuesday June 11, 2024">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#upgrade-to-version-900-of-the-global-deterministic-prediction-system-gdps-at-the-canadian-meteorological-centre" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Upgrade to Version 9.0.0 of the Global Deterministic Prediction System (GDPS) at the Canadian Meteorological Centre
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#thursday-november-2-2023" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Thursday November 2, 2023
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Thursday November 2, 2023">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#addition-of-csr-observations-from-the-goes-18-satellite-in-the-gdps" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Addition of CSR observations from the GOES-18 satellite in the GDPS
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#thursday-september-14-2023" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Thursday September 14, 2023
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Thursday September 14, 2023">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#addition-of-commercial-gnss-ro-observations-from-planetiq-in-the-gdps" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Addition of commercial GNSS-RO observations from PlanetIQ in the GDPS
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wednesday-july-5-2023" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Wednesday July 5, 2023
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Wednesday July 5, 2023">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#addition-of-commercial-gnss-ro-observations-from-spire-in-the-gdps" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Addition of commercial GNSS-RO observations from Spire in the GDPS
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wednesday-march-8-2023" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Wednesday March 8, 2023
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Wednesday March 8, 2023">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#correction-to-the-quality-control-of-snow-depth-observations-from-canadian-automatic-stations-in-the-gdps" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Correction to the quality control of snow depth observations from Canadian automatic stations in the GDPS
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wednesday-february-15-2023" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Wednesday February 15, 2023
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Wednesday February 15, 2023">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#addition-of-gpsro-observations-from-the-sentinel-6a-satellite-in-the-gdps" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Addition of GPSRO observations from the Sentinel-6A satellite in the GDPS
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wednesday-january-4-2023" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Wednesday January 4, 2023
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Wednesday January 4, 2023">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#replacement-of-atmospheric-motion-wind-vectors-from-goes-17-by-those-from-goes-18-in-the-gdps" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Replacement of Atmospheric Motion wind Vectors from GOES-17 by those from GOES-18 in the GDPS
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#thursday-november-3-2022" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Thursday November 3, 2022
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Thursday November 3, 2022">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#addition-of-surface-observations-received-from-ships-in-bufr-format-in-the-gdps" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Addition of surface observations received from ships in BUFR format in the GDPS
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tuesday-june-28-2022" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Tuesday June 28, 2022
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tuesday June 28, 2022">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#upgrade-to-version-810-of-the-gdps-adapted-to-the-new-high-performance-computing-infrastructure" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Upgrade to Version 8.1.0 of the GDPS adapted to the New High Performance Computing Infrastructure.
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wednesday-february-16-2022" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Wednesday February 16, 2022
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Wednesday February 16, 2022">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#addition-of-gpsro-observations-from-the-grace-c-and-grace-d-satellites-in-the-gdps" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Addition of GPSRO observations from the GRACE-C and GRACE-D satellites in the GDPS
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wednesday-december-1st-2021" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Wednesday December 1<sup>st</sup>, 2021
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Wednesday December 1st, 2021">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#upgrade-to-version-800-of-the-global-deterministic-prediction-system-gdps-at-the-canadian-meteorological-centre" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Upgrade to Version 8.0.0 of the Global Deterministic Prediction System (GDPS) at the Canadian Meteorological Centre
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tuesday-january-26th-2021" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Tuesday January 26<sup>th</sup>, 2021
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tuesday January 26th, 2021">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#addition-and-replacement-of-satellite-radiance-observations" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Addition and replacement of satellite radiance observations
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tuesday-december-8th-2020" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Tuesday December 8<sup>th</sup>, 2020
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tuesday December 8th, 2020">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#addition-of-satellite-radiance-observations" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Addition of satellite radiance observations
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#friday-june-26th-2020" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Friday June 26<sup>th</sup>, 2020
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Friday June 26th, 2020">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#addition-of-gpsro-observations-from-the-cosmic-ii-satellites" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Addition of GPSRO observations from the COSMIC-II satellites
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wednesday-april-29th-2020" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Wednesday April 29<sup>th</sup>, 2020
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Wednesday April 29th, 2020">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#addition-of-gpsro-observations-from-the-paz-and-the-kompsat-5-satellites" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Addition of GPSRO observations from the PAZ and the KOMPSAT-5 satellites
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tuesday-april-28th-2020" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Tuesday April 28<sup>th</sup>, 2020
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tuesday April 28th, 2020">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#addition-of-amv-observations-from-the-metop-3c-satellite" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Addition of AMV observations from the MetOp-3/C satellite
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tuesday-january-21-2020" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Tuesday January 21, 2020
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tuesday January 21, 2020">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#upgrade-to-version-710-of-the-gdps-adapted-to-the-new-high-performance-computing-infrastructure" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Upgrade to Version 7.1.0 of the GDPS adapted to the New High Performance Computing Infrastructure.
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tuesday-july-23-2019" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Tuesday July 23, 2019
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tuesday July 23, 2019">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#additional-observations-data-in-the-global-deterministic-prediction-system-gdps-at-the-canadian-meteorological-centre" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Additional observations data in the Global Deterministic Prediction System (GDPS) at the Canadian Meteorological Centre
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wednesday-july-3-2019" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Wednesday July 3, 2019
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Wednesday July 3, 2019">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#upgrade-to-version-700-of-the-global-deterministic-prediction-system-gdps-at-the-canadian-meteorological-centre" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Upgrade to Version 7.0.0 of the Global Deterministic Prediction System (GDPS) at the Canadian Meteorological Centre
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tuesday-september-18-2018" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Tuesday September 18, 2018
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tuesday September 18, 2018">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#upgrade-to-version-610-of-the-global-deterministic-prediction-system-gdps-at-the-canadian-meteorological-centre" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Upgrade to Version 6.1.0 of the Global Deterministic Prediction System (GDPS) at the Canadian Meteorological Centre
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wednesday-november-1-2017" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Wednesday November 1, 2017
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Wednesday November 1, 2017">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#major-upgrade-to-version-600-of-the-global-deterministic-prediction-system-gdps-at-the-canadian-meteorological-centre" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Major Upgrade to Version 6.0.0 of the Global Deterministic Prediction System (GDPS) at the Canadian Meteorological Centre
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tuesday-december-15-2015" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Tuesday December 15, 2015
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tuesday December 15, 2015">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#major-upgrade-to-version-500-of-the-global-deterministic-prediction-system-gdps-at-the-canadian-meteorological-centre" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Major Upgrade to Version 5.0.0 of the Global Deterministic Prediction System (GDPS) at the Canadian Meteorological Centre
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tuesday-november-18th-2014" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Tuesday November 18<sup>th</sup> 2014
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tuesday November 18th 2014">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#major-upgrade-to-the-global-deterministic-prediction-system-gdps-version-400-at-the-canadian-meteorological-centre" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Major Upgrade to the Global Deterministic Prediction System (GDPS) version 4.0.0 at the Canadian Meteorological Centre
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tuesday-may-6th-2014" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Tuesday May 6<sup>th</sup> 2014
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tuesday May 6th 2014">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#addition-of-iasi-observations-from-metop-b1-to-the-operational-data-of-the-gdps" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Addition of IASI observations from METOP-B/1 to the operational data of the GDPS
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#thursday-november-7-2013" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Thursday November 7 2013
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Thursday November 7 2013">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#additional-satellite-data-csr-atovs-polar-winds-added-to-the-gdps-assimilation-systems-and-various-other-adjustments" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Additional satellite data (CSR, ATOVS, polar winds) added to the GDPS assimilation systems and various other adjustments
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#monday-august-12-2013" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Monday August 12 2013
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Monday August 12 2013">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#adjustments-made-so-that-scribe-global-matrices-now-available-about-30-minutes-earlier" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Adjustments made so that scribe global matrices now available about 30 minutes earlier.
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wednesday-february-13-2013" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Wednesday February 13, 2013
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Wednesday February 13, 2013">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#major-upgrade-to-the-global-deterministic-prediction-system-gdps-version-300-at-the-canadian-meteorological-centre" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Major Upgrade to the Global Deterministic Prediction System (GDPS) version 3.0.0 at the Canadian Meteorological Centre
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wednesday-november-16-2011" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Wednesday November 16, 2011
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Wednesday November 16, 2011">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#improvements-to-the-global-deterministic-prediction-system-gdps-v-220-of-the-canadian-meteorological-centre" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Improvements to the Global Deterministic Prediction System (GDPS v 2.2.0) of the Canadian Meteorological Centre
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+  <div class="md-content" data-md-component="content">
+    
+
+  <nav class="md-path" aria-label="Navigation">
+    <ol class="md-path__list">
+      
+        <li class="md-path__item">
+          <a href="../../.." class="md-path__link">
+            <span class="md-ellipsis">MSC Open Data</span>
+          </a>
+        </li>
+      
+      
+        <li class="md-path__item">
+          
+            <a href="../../" class="md-path__link">
+              <span class="md-ellipsis">Data</span>
+            </a>
+          
+        </li>
+      
+        <li class="md-path__item">
+          <span class="md-ellipsis">NWEP</span>
+          
+        </li>
+      
+        <li class="md-path__item">
+          <span class="md-ellipsis">Atmosphere</span>
+          
+        </li>
+      
+        <li class="md-path__item">
+          <span class="md-ellipsis">Deterministic</span>
+          
+        </li>
+      
+        <li class="md-path__item">
+          
+            <a href="../readme_gdps/" class="md-path__link">
+              <span class="md-ellipsis">GDPS</span>
+            </a>
+          
+        </li>
+      
+    </ol>
+  </nav>
+
+    <article class="md-content__inner md-typeset">
+      
+        
+
+
+
+
+  <h1 id="chronology-of-changes-to-the-global-deterministic-prediction-system-gdps">Chronology of changes to the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>)<a class="headerlink" href="#chronology-of-changes-to-the-global-deterministic-prediction-system-gdps" title="Permanent link">&para;</a></h1>
+<h2 id="tuesday-may-26-2026">Tuesday May 26, 2026<a class="headerlink" href="#tuesday-may-26-2026" title="Permanent link">&para;</a></h2>
+<h3 id="upgrade-to-version-1000-of-the-global-deterministic-prediction-system-gdps">Upgrade to Version 10.0.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>)<a class="headerlink" href="#upgrade-to-version-1000-of-the-global-deterministic-prediction-system-gdps" title="Permanent link">&para;</a></h3>
+<p>On Tuesday, May 26, 2026, starting with the 1200 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) will upgrade the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>) to version 10.0.0.</p>
+<p>Significant changes: </p>
+<ul>
+<li>Hybrid forecast with large-scale spectral nudging of GEM toward the new AI-based model named Global Environmental eMuLator (GEML). </li>
+<li>Significant forecast accuracy improvements in <abbr title="Global Deterministic Prediction System">GDPS</abbr> 10.0 compared to operational <abbr title="Global Deterministic Prediction System">GDPS</abbr> 9.1. </li>
+<li>Strong and statistically significant gains in the near-surface, free atmosphere, especially mid- and upper troposphere. </li>
+<li>Largest improvement gains achieved in recent <abbr title="Environment and Climate Change Canada">ECCC</abbr> operational NWP upgrade cycles. </li>
+<li>More modest improvements during the first 2–3 forecast days due to coarse nudging wavelength, largest improvements from day 3 to day 10 forecasts. </li>
+<li>Improved tropical cyclone track forecasts through enhanced steering accuracy.  </li>
+</ul>
+<p>A summary of the innovations included in this upgrade and their impact on performance can be consulted <a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/fact_sheets/factsheet_gdps-1000_e.pdf">at this link</a> </p>
+<p>A copy of the official note announcing the implementation of these changes is available <a href="https://dd.weather.gc.ca/doc/genots/2026/05/25/NOCN03_CWAO_251940___18749">at this link</a>. </p>
+<p>A technical note with more details on this system is available <a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_notes/technote_gdps-1000_e.pdf">at this link</a>. </p>
+<p>The technical specifications document is available <a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_specifications/tech_specifications_GDPS_10.0.0_e.pdf">at this link</a>.</p>
+<h2 id="tuesday-april-14-2026">Tuesday April 14, 2026<a class="headerlink" href="#tuesday-april-14-2026" title="Permanent link">&para;</a></h2>
+<h3 id="upgrade-to-version-910-of-the-gdps-adapted-to-the-new-high-performance-computing-infrastructure">Upgrade to Version 9.1.0 of the <abbr title="Global Deterministic Prediction System">GDPS</abbr> adapted to the New High Performance Computing Infrastructure.<a class="headerlink" href="#upgrade-to-version-910-of-the-gdps-adapted-to-the-new-high-performance-computing-infrastructure" title="Permanent link">&para;</a></h3>
+<p>See details <a href="../../changelog_multisystems/">at this link</a></p>
+<h2 id="wednesday-july-23-2025">Wednesday July 23, 2025<a class="headerlink" href="#wednesday-july-23-2025" title="Permanent link">&para;</a></h2>
+<h3 id="implementation-of-a-new-statistical-post-processing-system-prognos-v100-for-the-global-deterministic-prediction-system-gdps-900-of-the-canadian-meteorological-centre-cmc">Implementation of a new statistical post-processing system, PROGNOS v1.0.0, for the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>) 9.0.0 of the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>)<a class="headerlink" href="#implementation-of-a-new-statistical-post-processing-system-prognos-v100-for-the-global-deterministic-prediction-system-gdps-900-of-the-canadian-meteorological-centre-cmc" title="Permanent link">&para;</a></h3>
+<p>On Wednesday, July 23, 2025, starting with the 1200 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) will implement a new statistical post-processing system: PROGNOS.</p>
+<p>Main change:</p>
+<p>PROGNOS is a modernized version of UMOS, the current statistical post-processing system of the Meteorological Service of Canada.</p>
+<p>A copy of the official note announcing this implementation <a href="https://dd.meteo.gc.ca/doc/genots/2025/07/22/NOCN03_CWAO_221845___14590">is available via this link</a>.</p>
+<p>The technical specifications document for PROGNOS v1.0.0 is available <a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_specifications/tech_specifications_PROGNOS_1.0.0_e.pdf">via this link</a>.</p>
+<h2 id="thursday-june-26th-2025">Thursday June 26<sup>th</sup>, 2025<a class="headerlink" href="#thursday-june-26th-2025" title="Permanent link">&para;</a></h2>
+<h3 id="addition-of-amv-observations-from-the-noaa-21-and-goes19-satellites-in-the-gdps">Addition of AMV observations from the NOAA-21 and GOES19 satellites in the <abbr title="Global Deterministic Prediction System">GDPS</abbr><a class="headerlink" href="#addition-of-amv-observations-from-the-noaa-21-and-goes19-satellites-in-the-gdps" title="Permanent link">&para;</a></h3>
+<p>On Thursday June 26<sup>th</sup>, 2025, starting with the 0600 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) of the Meteorological Service of Canada (<abbr title="Meteorological Service of Canada">MSC</abbr>) proceeded with an update to version 9.0.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>).</p>
+<p>Only the data assimilation component was modified to add the following satellite observation sources:</p>
+<ul>
+<li>Addition of Atmospheric Motion Vector (AMV) observations from the NOAA-21 and GOES19 satellites.</li>
+</ul>
+<h2 id="tuesday-june-17th-2025">Tuesday June 17<sup>th</sup>, 2025<a class="headerlink" href="#tuesday-june-17th-2025" title="Permanent link">&para;</a></h2>
+<h3 id="production-and-use-of-dynamic-allowlists-for-radiosonde-aircraft-and-ground-based-gnss-observations-in-the-gdps">Production and use of dynamic allowlists for radiosonde, aircraft and ground-based GNSS observations in the <abbr title="Global Deterministic Prediction System">GDPS</abbr><a class="headerlink" href="#production-and-use-of-dynamic-allowlists-for-radiosonde-aircraft-and-ground-based-gnss-observations-in-the-gdps" title="Permanent link">&para;</a></h3>
+<p>On Tuesday June 17<sup>th</sup>, 2025, starting with the 0600 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) of the Meteorological Service of Canada (<abbr title="Meteorological Service of Canada">MSC</abbr>) proceeded with an update to version 9.0.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>).</p>
+<p>Only the data assimilation component was modified to include:</p>
+<ul>
+<li>Automated production and use of dynamic allowlists for radiosonde, aircraft and ground-based GNSS observations, produced every 6 hours, replacing manually-produced monthly lists.</li>
+<li>The Global Ensemble Prediction System (<abbr title="Global Ensemble Prediction System">GEPS</abbr>) and High-Resolution Deterministic Prediction System (<abbr title="High Resolution Deterministic Prediction System">HRDPS</abbr>) also benefit from this update, by assimilating the refined quality-controlled observations.</li>
+</ul>
+<h2 id="monday-may-26th-2025">Monday May 26<sup>th</sup>, 2025<a class="headerlink" href="#monday-may-26th-2025" title="Permanent link">&para;</a></h2>
+<h3 id="addition-of-atms-and-cris-observations-from-the-noaa-21-satellite-and-rars-mwhs2-observations-from-the-fy-3d-and-fy-3e-satellites-in-the-gdps">Addition of ATMS and CrIS observations from the NOAA-21 satellite and RARS-MWHS2 observations from the FY-3D and FY-3E satellites in the <abbr title="Global Deterministic Prediction System">GDPS</abbr><a class="headerlink" href="#addition-of-atms-and-cris-observations-from-the-noaa-21-satellite-and-rars-mwhs2-observations-from-the-fy-3d-and-fy-3e-satellites-in-the-gdps" title="Permanent link">&para;</a></h3>
+<p>On Monday May 26<sup>th</sup>, 2025, starting with the 0600 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) of the Meteorological Service of Canada (<abbr title="Meteorological Service of Canada">MSC</abbr>) proceeded with an update to version 9.0.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>).</p>
+<p>Only the data assimilation component was modified to add the following satellite observation sources:</p>
+<ul>
+<li>Addition of ATMS and CrIS observations from the NOAA-21 satellite,</li>
+<li>Addition of (DBnet) RARS-MWHS2 observations from the FY-3D and FY-3E satellites.</li>
+</ul>
+<h2 id="wednesday-april-2-2025">Wednesday April 2, 2025<a class="headerlink" href="#wednesday-april-2-2025" title="Permanent link">&para;</a></h2>
+<h3 id="technical-update-of-atmospheric-data-assimilation-systems">Technical update of atmospheric data assimilation systems<a class="headerlink" href="#technical-update-of-atmospheric-data-assimilation-systems" title="Permanent link">&para;</a></h3>
+<p>On Wednesday April 2<sup>nd</sup>, 2025, starting with the 0600 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) of the Meteorological Service of Canada (<abbr title="Meteorological Service of Canada">MSC</abbr>) proceeded with an update to version 9.0.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>).</p>
+<p>Only the data assimilation component was modified:</p>
+<ul>
+<li>Different thinning scheme for SSMIS satellite observations allowing for more data assimilated</li>
+<li>Correction to the azimuth angle for slant-path computation for AMSUA and MHS radiances</li>
+</ul>
+<h2 id="monday-march-3-2025">Monday March 3, 2025<a class="headerlink" href="#monday-march-3-2025" title="Permanent link">&para;</a></h2>
+<h3 id="correction-to-the-treatment-of-tropomi-total-column-ozone-observations">Correction to the treatment of TropOMI total column ozone observations<a class="headerlink" href="#correction-to-the-treatment-of-tropomi-total-column-ozone-observations" title="Permanent link">&para;</a></h3>
+<p>On Monday March 3<sup>rd</sup>, 2025, starting with the 1200 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) of the Meteorological Service of Canada (<abbr title="Meteorological Service of Canada">MSC</abbr>) proceeded with an update to version 9.0.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>).</p>
+<p>Only the data assimilation component was modified with:</p>
+<ul>
+<li>Increased TropOMI Total Colummn Ozone Thinning</li>
+</ul>
+<h2 id="wednesday-october-23-2024">Wednesday October 23, 2024<a class="headerlink" href="#wednesday-october-23-2024" title="Permanent link">&para;</a></h2>
+<h3 id="addition-of-new-satellite-observation-sources-in-the-gdps">Addition of new satellite observation sources in the <abbr title="Global Deterministic Prediction System">GDPS</abbr><a class="headerlink" href="#addition-of-new-satellite-observation-sources-in-the-gdps" title="Permanent link">&para;</a></h3>
+<p>On Wednesday October 23<sup>rd</sup>, 2024, starting with the 0600 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) of the Meteorological Service of Canada (<abbr title="Meteorological Service of Canada">MSC</abbr>) proceeded with an update to version 9.0.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>).</p>
+<p>Only the data assimilation component was modified to add the following satellite observation sources:</p>
+<ul>
+<li>Addition of sea surface wind observations from the HSCAT scatterometer of the HY-2B and HY-2C satellites.</li>
+<li>Addition of ozone total column observations from the OMPS instrument of the NOAA-21 satellite. </li>
+</ul>
+<h2 id="tuesday-june-11-2024">Tuesday June 11, 2024<a class="headerlink" href="#tuesday-june-11-2024" title="Permanent link">&para;</a></h2>
+<h3 id="upgrade-to-version-900-of-the-global-deterministic-prediction-system-gdps-at-the-canadian-meteorological-centre">Upgrade to Version 9.0.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>) at the Canadian Meteorological Centre<a class="headerlink" href="#upgrade-to-version-900-of-the-global-deterministic-prediction-system-gdps-at-the-canadian-meteorological-centre" title="Permanent link">&para;</a></h3>
+<p>On Tuesday June 11, 2024, starting with the 1200 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) will upgrade the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>) to version 9.0.0.</p>
+<p>Significant changes:</p>
+<ul>
+<li>Assimilation component feeding from improved 25km <a href="../../nwp_geps/readme_geps/">Global Ensemble Prediction System (<abbr title="Global Ensemble Prediction System">GEPS</abbr>)</a> trials fields</li>
+<li>Upgrade from GEM 5.1.2 to 5.2.1</li>
+<li>Upgrade from CICE 4 to CICE 6</li>
+<li>Usage of Delta Edington radiation scheme</li>
+<li>Inclusion of snow and ice analysis on sea ice from <abbr title="Global Ice Ocean Prediction System">GIOPS</abbr> in the assimilation cycle, improving consistency in Arctic regions</li>
+<li><abbr title="Global Deterministic Prediction System">GDPS</abbr> is also running a 10 km uncoupled component. This component is moslty used as a boundary conditions for regional systems and atmospheric forcing for environmental systems</li>
+</ul>
+<p>A brief summary of the innovations included in this upgrade and their impact on performance can be consulted in <a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/fact_sheets/factsheet_gdps-900_e.pdf">this document</a>. </p>
+<p>A copy of the official note announcing the implementation of these changes is available at <a href="https://dd.meteo.gc.ca/doc/genots/2024/06/10/NOCN03_CWAO_101857___46443">this link</a>.</p>
+<p>A technical note with more details on this system is available <a href="http://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_notes/technote_gdps-900_e.pdf">at this link</a>.</p>
+<p>The technical specifications document for <abbr title="Global Deterministic Prediction System">GDPS</abbr> 9.0.0 is available <a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_specifications/tech_specifications_GDPS_9.0.0_e.pdf">at this link</a> .</p>
+<h2 id="thursday-november-2-2023">Thursday November 2, 2023<a class="headerlink" href="#thursday-november-2-2023" title="Permanent link">&para;</a></h2>
+<h3 id="addition-of-csr-observations-from-the-goes-18-satellite-in-the-gdps">Addition of CSR observations from the GOES-18 satellite in the <abbr title="Global Deterministic Prediction System">GDPS</abbr><a class="headerlink" href="#addition-of-csr-observations-from-the-goes-18-satellite-in-the-gdps" title="Permanent link">&para;</a></h3>
+<p>On Thursday November 2<sup>nd</sup>, 2023, starting with the 1200 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) of the Meteorological Service of Canada (<abbr title="Meteorological Service of Canada">MSC</abbr>) proceeded with an update to version 8.1.1 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>).</p>
+<p>Only the data assimilation component was modified to include the following observations:</p>
+<p>Addition of CSR (Clear-Sky Radiance) infrared radiances from the GOES-18 satellite.</p>
+<h2 id="thursday-september-14-2023">Thursday September 14, 2023<a class="headerlink" href="#thursday-september-14-2023" title="Permanent link">&para;</a></h2>
+<h3 id="addition-of-commercial-gnss-ro-observations-from-planetiq-in-the-gdps">Addition of commercial GNSS-RO observations from PlanetIQ in the <abbr title="Global Deterministic Prediction System">GDPS</abbr><a class="headerlink" href="#addition-of-commercial-gnss-ro-observations-from-planetiq-in-the-gdps" title="Permanent link">&para;</a></h3>
+<p>On Thursday September 14<sup>th</sup>, 2023, starting with the 0000 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) of the Meteorological Service of Canada (<abbr title="Meteorological Service of Canada">MSC</abbr>) proceeded with an update to version 8.1.1 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>).</p>
+<p>Only the data assimilation component was modified to include the following observations:</p>
+<p>Addition of commercial GNSS-RO (Global Navigation Satellite System Radio Occultation) observations from PlanetIQ’s constellation of GNOMES small satellites.</p>
+<h2 id="wednesday-july-5-2023">Wednesday July 5, 2023<a class="headerlink" href="#wednesday-july-5-2023" title="Permanent link">&para;</a></h2>
+<h3 id="addition-of-commercial-gnss-ro-observations-from-spire-in-the-gdps">Addition of commercial GNSS-RO observations from Spire in the <abbr title="Global Deterministic Prediction System">GDPS</abbr><a class="headerlink" href="#addition-of-commercial-gnss-ro-observations-from-spire-in-the-gdps" title="Permanent link">&para;</a></h3>
+<p>On Wednesday July 5<sup>th</sup>, 2023, starting with the 0000 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) of the Meteorological Service of Canada (<abbr title="Meteorological Service of Canada">MSC</abbr>) proceeded with an update to version 8.1.1 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>).</p>
+<p>Only the data assimilation component was modified to include the following observations:</p>
+<p>Addition of commercial GNSS-RO (Global Navigation Satellite System Radio Occultation) observations from Spire’s constellation of LEMUR nanosatellites.</p>
+<h2 id="wednesday-march-8-2023">Wednesday March 8, 2023<a class="headerlink" href="#wednesday-march-8-2023" title="Permanent link">&para;</a></h2>
+<h3 id="correction-to-the-quality-control-of-snow-depth-observations-from-canadian-automatic-stations-in-the-gdps">Correction to the quality control of snow depth observations from Canadian automatic stations in the <abbr title="Global Deterministic Prediction System">GDPS</abbr><a class="headerlink" href="#correction-to-the-quality-control-of-snow-depth-observations-from-canadian-automatic-stations-in-the-gdps" title="Permanent link">&para;</a></h3>
+<p>On Wednesday March 8<sup>th</sup>, 2023, starting with the 1200 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) of the Meteorological Service of Canada (<abbr title="Meteorological Service of Canada">MSC</abbr>) proceeded with an update to version 8.1.1 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>).</p>
+<p>A modification to the quality control of snow depth observations from Canadian automatic stations used in the snow analysis has been installed in the <abbr title="Global Deterministic Prediction System">GDPS</abbr>.</p>
+<p>Details of the issue, the changes made and the impacts on the snow analysis and system performance are available <a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/fact_sheets/snowAnalysis_update_Spring2023_en.pdf">at this link</a>.</p>
+<p>The official note announcing the implementation of these changes is available <a href="https://dd.weather.gc.ca/doc/genots/2023/03/07/NOCN03_CWAO_071547___38426">at this link</a>.</p>
+<h2 id="wednesday-february-15-2023">Wednesday February 15, 2023<a class="headerlink" href="#wednesday-february-15-2023" title="Permanent link">&para;</a></h2>
+<h3 id="addition-of-gpsro-observations-from-the-sentinel-6a-satellite-in-the-gdps">Addition of GPSRO observations from the Sentinel-6A satellite in the <abbr title="Global Deterministic Prediction System">GDPS</abbr><a class="headerlink" href="#addition-of-gpsro-observations-from-the-sentinel-6a-satellite-in-the-gdps" title="Permanent link">&para;</a></h3>
+<p>On Wednesday February 15<sup>th</sup>, 2023, starting with the 0000 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) of the Meteorological Service of Canada (<abbr title="Meteorological Service of Canada">MSC</abbr>) proceeded with an update to version 8.1.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>).</p>
+<p>Only the data assimilation component was modified to include the following observations:</p>
+<p>Addition of GPSRO (Global Positioning System Radio Occultation) observations from the Sentinel-6A</p>
+<h2 id="wednesday-january-4-2023">Wednesday January 4, 2023<a class="headerlink" href="#wednesday-january-4-2023" title="Permanent link">&para;</a></h2>
+<h3 id="replacement-of-atmospheric-motion-wind-vectors-from-goes-17-by-those-from-goes-18-in-the-gdps">Replacement of Atmospheric Motion wind Vectors from GOES-17 by those from GOES-18 in the <abbr title="Global Deterministic Prediction System">GDPS</abbr><a class="headerlink" href="#replacement-of-atmospheric-motion-wind-vectors-from-goes-17-by-those-from-goes-18-in-the-gdps" title="Permanent link">&para;</a></h3>
+<p>On Wednesday January 4<sup>th</sup>, 2023, starting with the 1800 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) of the Meteorological Service of Canada (<abbr title="Meteorological Service of Canada">MSC</abbr>) proceeded with an update of version 8.1.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>).</p>
+<p>Only the data assimilation component was modified to include the following observations:</p>
+<p>Replacement of Atmospheric Motion wind Vectors (AMV) from GOES-17 by those from GOES-18.</p>
+<h2 id="thursday-november-3-2022">Thursday November 3, 2022<a class="headerlink" href="#thursday-november-3-2022" title="Permanent link">&para;</a></h2>
+<h3 id="addition-of-surface-observations-received-from-ships-in-bufr-format-in-the-gdps">Addition of surface observations received from ships in BUFR format in the <abbr title="Global Deterministic Prediction System">GDPS</abbr><a class="headerlink" href="#addition-of-surface-observations-received-from-ships-in-bufr-format-in-the-gdps" title="Permanent link">&para;</a></h3>
+<p>On Thursday November 3<sup>rd</sup>, 2022, starting with the 0600 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) of the Meteorological Service of Canada (<abbr title="Meteorological Service of Canada">MSC</abbr>) proceeded with an update of version 8.1.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>).</p>
+<p>Only the data assimilation component was modified to include the following observations:</p>
+<p>Addition of surface observations received from ships in BUFR (Binary Universal Form for the Representation of meteorological data) format. TAC (Traditional Alphanumeric Codes) observations were already being assimilated previously.</p>
+<h2 id="tuesday-june-28-2022">Tuesday June 28, 2022<a class="headerlink" href="#tuesday-june-28-2022" title="Permanent link">&para;</a></h2>
+<h3 id="upgrade-to-version-810-of-the-gdps-adapted-to-the-new-high-performance-computing-infrastructure">Upgrade to Version 8.1.0 of the <abbr title="Global Deterministic Prediction System">GDPS</abbr> adapted to the New High Performance Computing Infrastructure.<a class="headerlink" href="#upgrade-to-version-810-of-the-gdps-adapted-to-the-new-high-performance-computing-infrastructure" title="Permanent link">&para;</a></h3>
+<p>See details <a href="../../changelog_multisystems/">at this link</a></p>
+<h2 id="wednesday-february-16-2022">Wednesday February 16, 2022<a class="headerlink" href="#wednesday-february-16-2022" title="Permanent link">&para;</a></h2>
+<h3 id="addition-of-gpsro-observations-from-the-grace-c-and-grace-d-satellites-in-the-gdps">Addition of GPSRO observations from the GRACE-C and GRACE-D satellites in the <abbr title="Global Deterministic Prediction System">GDPS</abbr><a class="headerlink" href="#addition-of-gpsro-observations-from-the-grace-c-and-grace-d-satellites-in-the-gdps" title="Permanent link">&para;</a></h3>
+<p>On Wednesday February 16<sup>th</sup>, 2022, starting with the 0000 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) of the Meteorological Service of Canada (<abbr title="Meteorological Service of Canada">MSC</abbr>) proceeded with an update to version 8.0.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>).</p>
+<p>Only the data assimilation component was modified to include the following observations:</p>
+<p>Addition of GPSRO (Global Positioning System Radio Occultation) observations from the GRACE-C and GRACE-D satellites</p>
+<h2 id="wednesday-december-1st-2021">Wednesday December 1<sup>st</sup>, 2021<a class="headerlink" href="#wednesday-december-1st-2021" title="Permanent link">&para;</a></h2>
+<h3 id="upgrade-to-version-800-of-the-global-deterministic-prediction-system-gdps-at-the-canadian-meteorological-centre">Upgrade to Version 8.0.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>) at the Canadian Meteorological Centre<a class="headerlink" href="#upgrade-to-version-800-of-the-global-deterministic-prediction-system-gdps-at-the-canadian-meteorological-centre" title="Permanent link">&para;</a></h3>
+<p>On Wednesday December 1<sup>st</sup>, 2021, starting with the 1200 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) will upgrade the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>) to version 8.0.0.</p>
+<p>A brief summary of the innovations included in this upgrade and their impact on performance can be consulted in this document: <a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/fact_sheets/factsheet_gdps-800_e.pdf">GDPS_8.0.0_innovations</a>. For detailed description of this upgrade, please see the <a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_notes/technote_gdps-800_e.pdf">Technical note</a>.</p>
+<p>Associated Notes:</p>
+<ul>
+<li><a href="http://dd.weather.gc.ca/doc/genots/2021/11/26/NOCN03_CWAO_262118___50159">Official note announcing the implementation</a>.</li>
+<li><a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_notes/technote_gdps-800_e.pdf">Technical note</a>.</li>
+<li><a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_specifications/tech_specifications_GDPS_8.0.0_e.pdf">Technical specifications of <abbr title="Global Deterministic Prediction System">GDPS</abbr> 8.0.0</a>.</li>
+</ul>
+<h2 id="tuesday-january-26th-2021">Tuesday January 26<sup>th</sup>, 2021<a class="headerlink" href="#tuesday-january-26th-2021" title="Permanent link">&para;</a></h2>
+<h3 id="addition-and-replacement-of-satellite-radiance-observations">Addition and replacement of satellite radiance observations<a class="headerlink" href="#addition-and-replacement-of-satellite-radiance-observations" title="Permanent link">&para;</a></h3>
+<p>On Tuesday January 26<sup>th</sup>, 2021, starting with the 0600 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) of the Meteorological Service of Canada (<abbr title="Meteorological Service of Canada">MSC</abbr>) proceeded with an update to version 7.1.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>).</p>
+<p>Only the data assimilation component was modified to include and substitute the following observations:</p>
+<ul>
+<li>Addition of microwave radiances from the MWHS-2 instrument aboard the FY-3C satellite</li>
+<li>Replacement of infrared radiances from the IASI instrument aboard the MetOp-2/A satellite by those from MetOp-3/C</li>
+</ul>
+<h2 id="tuesday-december-8th-2020">Tuesday December 8<sup>th</sup>, 2020<a class="headerlink" href="#tuesday-december-8th-2020" title="Permanent link">&para;</a></h2>
+<h3 id="addition-of-satellite-radiance-observations">Addition of satellite radiance observations<a class="headerlink" href="#addition-of-satellite-radiance-observations" title="Permanent link">&para;</a></h3>
+<p>On Tuesday December 8<sup>th</sup>, 2020, starting with the 0600 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) of the Meteorological Service of Canada (<abbr title="Meteorological Service of Canada">MSC</abbr>) proceeded with an update to version 7.1.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>).</p>
+<p>Only the data assimilation component was modified to include the following observations:</p>
+<ul>
+<li>Addition of microwave radiances from the AMSUA and MHS instruments aboard the MetOp-3/C satellite</li>
+<li>Addition of infrared radiances from the CrIS-FSR instrument aboard the NPP satellite</li>
+<li>Addition of CSR (Clear-Sky Radiance) infrared radiances from the GOES-17 satellite</li>
+</ul>
+<h2 id="friday-june-26th-2020">Friday June 26<sup>th</sup>, 2020<a class="headerlink" href="#friday-june-26th-2020" title="Permanent link">&para;</a></h2>
+<h3 id="addition-of-gpsro-observations-from-the-cosmic-ii-satellites">Addition of GPSRO observations from the COSMIC-II satellites<a class="headerlink" href="#addition-of-gpsro-observations-from-the-cosmic-ii-satellites" title="Permanent link">&para;</a></h3>
+<p>On Friday June 26<sup>th</sup>, 2020, starting with the 0000 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) of the Meteorological Service of Canada (<abbr title="Meteorological Service of Canada">MSC</abbr>) proceeded with an update to version 7.1.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>).</p>
+<p>Only the data assimilation component was modified to include the following observations:</p>
+<p>Addition of GPSRO (Global Positioning System Radio Occultation) observations from the COSMIC II satellites.</p>
+<h2 id="wednesday-april-29th-2020">Wednesday April 29<sup>th</sup>, 2020<a class="headerlink" href="#wednesday-april-29th-2020" title="Permanent link">&para;</a></h2>
+<h3 id="addition-of-gpsro-observations-from-the-paz-and-the-kompsat-5-satellites">Addition of GPSRO observations from the PAZ and the KOMPSAT-5 satellites<a class="headerlink" href="#addition-of-gpsro-observations-from-the-paz-and-the-kompsat-5-satellites" title="Permanent link">&para;</a></h3>
+<p>On Wednesday April 29<sup>th</sup>, 2020, starting with the 0000 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) of the Meteorological Service of Canada (<abbr title="Meteorological Service of Canada">MSC</abbr>) proceeded with an update to version 7.1.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>).</p>
+<p>Only the data assimilation component was modified to include the following observations:</p>
+<p>Addition of GPSRO (Global Positioning System Radio Occultation) observations from the PAZ and the KOMPSAT-5 satellites.</p>
+<h2 id="tuesday-april-28th-2020">Tuesday April 28<sup>th</sup>, 2020<a class="headerlink" href="#tuesday-april-28th-2020" title="Permanent link">&para;</a></h2>
+<h3 id="addition-of-amv-observations-from-the-metop-3c-satellite">Addition of AMV observations from the MetOp-3/C satellite<a class="headerlink" href="#addition-of-amv-observations-from-the-metop-3c-satellite" title="Permanent link">&para;</a></h3>
+<p>On Tuesday April 28<sup>th</sup>, 2020, starting with the 0600 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) of the Meteorological Service of Canada (<abbr title="Meteorological Service of Canada">MSC</abbr>) proceeded with an update to version 7.1.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>.</p>
+<p>Only the data assimilation component was modified to include the following observations:</p>
+<p>Addition of AMV (Atmospheric Motion Vector) observations from the MetOp-3/C satellite.</p>
+<h2 id="tuesday-january-21-2020">Tuesday January 21, 2020<a class="headerlink" href="#tuesday-january-21-2020" title="Permanent link">&para;</a></h2>
+<h3 id="upgrade-to-version-710-of-the-gdps-adapted-to-the-new-high-performance-computing-infrastructure">Upgrade to Version 7.1.0 of the <abbr title="Global Deterministic Prediction System">GDPS</abbr> adapted to the New High Performance Computing Infrastructure.<a class="headerlink" href="#upgrade-to-version-710-of-the-gdps-adapted-to-the-new-high-performance-computing-infrastructure" title="Permanent link">&para;</a></h3>
+<p>See details <a href="../../changelog_multisystems/">at this link</a></p>
+<h2 id="tuesday-july-23-2019">Tuesday July 23, 2019<a class="headerlink" href="#tuesday-july-23-2019" title="Permanent link">&para;</a></h2>
+<h3 id="additional-observations-data-in-the-global-deterministic-prediction-system-gdps-at-the-canadian-meteorological-centre">Additional observations data in the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>) at the Canadian Meteorological Centre<a class="headerlink" href="#additional-observations-data-in-the-global-deterministic-prediction-system-gdps-at-the-canadian-meteorological-centre" title="Permanent link">&para;</a></h3>
+<p>On Tuesday July 23<sup>rd</sup> 2019, starting with the 0600 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Meteorological Service of Canada's Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) proceeded with an update of its Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>).</p>
+<p>The data assimilation component of the <abbr title="Global Deterministic Prediction System">GDPS</abbr> system was modified to use additional observations in seven observations families. All these families were already used, this upgrade mainly increase the data assimilation systems robustness.</p>
+<p><a href="http://dd.meteo.gc.ca/doc/genots/2019/07/23/NOCN03_CWAO_231247___30255">Details of these changes can be consulted in the official note</a>.</p>
+<ul>
+<li><a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_specifications/tech_specifications_GDPS_7.0.0_e.pdf">Technical specifications document of the <abbr title="Global Deterministic Prediction System">GDPS</abbr> 7.0.0</a>.</li>
+</ul>
+<h2 id="wednesday-july-3-2019">Wednesday July 3, 2019<a class="headerlink" href="#wednesday-july-3-2019" title="Permanent link">&para;</a></h2>
+<h3 id="upgrade-to-version-700-of-the-global-deterministic-prediction-system-gdps-at-the-canadian-meteorological-centre">Upgrade to Version 7.0.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>) at the Canadian Meteorological Centre<a class="headerlink" href="#upgrade-to-version-700-of-the-global-deterministic-prediction-system-gdps-at-the-canadian-meteorological-centre" title="Permanent link">&para;</a></h3>
+<p>On Wednesday July 3<sup>rd</sup> 2019, starting with the 1200 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) of the Meteorological Service of Canada will upgrade the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>) to version 7.0.0.
+The changes included in this upgrade are summarized as follows:</p>
+<ul>
+<li>Changes to the atmospheric component of the forecast model:<ul>
+<li>Upgrade from GEM v4.8-LTS.16 to GEM v5.0.0. <a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_notes/GEM5_paper_submitted_JAMES_20190614.pdf">More informations on GEM-5</a>.</li>
+<li>Increase in horizontal resolution from 25 to 15 km.</li>
+<li>Increase in the number of vertical levels from 80 to 84.</li>
+<li>Improvements to the land surface scheme ISBA.</li>
+</ul>
+</li>
+<li>Changes to the oceanic component of the forecast model:<ul>
+<li>Update to the NEMO ocean model from v3.1 to v3.6.</li>
+</ul>
+</li>
+<li>Changes to the atmospheric component of the data assimilation:<ul>
+<li>Uniform cut-off for all daily runs at 7h.</li>
+</ul>
+</li>
+<li>Changes to the oceanic component of the data assimilation:<ul>
+<li>Upgrade to <abbr title="Global Ice Ocean Prediction System">GIOPS</abbr> v3.0.0 from v2.3.0.</li>
+<li>Update to SAM2 (Système d'Assimilation Mercator).</li>
+<li>New sea-surface temperature and sea-ice analyses at 0.1 deg resolution (from 0.2 deg resolution).</li>
+</ul>
+</li>
+</ul>
+<p>Notes:</p>
+<ul>
+<li><a href="http://dd.weather.gc.ca/doc/genots/2019/06/28/NOCN03_CWAO_281719___09158">Official note announcing the implementation</a>.</li>
+<li><a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_notes/technote_gdps-700_e.pdf">Technical note</a>.</li>
+<li><a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_specifications/tech_specifications_GDPS_7.0.0_e.pdf">Technical specifications of the <abbr title="Global Deterministic Prediction System">GDPS</abbr> 7.0.0</a>.</li>
+</ul>
+<h2 id="tuesday-september-18-2018">Tuesday September 18, 2018<a class="headerlink" href="#tuesday-september-18-2018" title="Permanent link">&para;</a></h2>
+<h3 id="upgrade-to-version-610-of-the-global-deterministic-prediction-system-gdps-at-the-canadian-meteorological-centre">Upgrade to Version 6.1.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>) at the Canadian Meteorological Centre<a class="headerlink" href="#upgrade-to-version-610-of-the-global-deterministic-prediction-system-gdps-at-the-canadian-meteorological-centre" title="Permanent link">&para;</a></h3>
+<p>On Tuesday September 18<sup>th</sup> 2018, starting with the 1200 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) of the Meteorological Service of Canada will upgrade the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>) to version 6.1.0.
+The changes included in this upgrade are summarized as follows:</p>
+<ul>
+<li>Changes to the forecast model:<ul>
+<li>No modifications were made to the forecast model component in this upgrade of the <abbr title="Global Deterministic Prediction System">GDPS</abbr>.</li>
+</ul>
+</li>
+<li>Changes to the data assimilation component:<ul>
+<li>Improved observation processing (RAOBS, AMV, GB-GPS, aircraft).</li>
+<li>Additional observations (increase of ~1.7%; primarily CSR water vapour channels)</li>
+<li>The RTTOV operator is upgraded from version 10 to 12.1</li>
+<li>Increased horizontal resolution of analysis increment in 4D-EnVar (from 50 to 37 km)</li>
+</ul>
+</li>
+</ul>
+<p>Notes:</p>
+<ul>
+<li><a href="http://dd.weather.gc.ca/doc/genots/2018/09/14/NOCN03_CWAO_142110___13748">Official note announcing the implementation</a>.</li>
+<li><a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_notes/technote_gdps-610_20180918_e.pdf">Technical note</a>.</li>
+<li><a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_specifications/tech_specifications_GDPS_6.1.0_e.pdf">Technical specifications of the <abbr title="Global Deterministic Prediction System">GDPS</abbr> 6.1.0</a>.</li>
+</ul>
+<h2 id="wednesday-november-1-2017">Wednesday November 1, 2017<a class="headerlink" href="#wednesday-november-1-2017" title="Permanent link">&para;</a></h2>
+<h3 id="major-upgrade-to-version-600-of-the-global-deterministic-prediction-system-gdps-at-the-canadian-meteorological-centre">Major Upgrade to Version 6.0.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>) at the Canadian Meteorological Centre<a class="headerlink" href="#major-upgrade-to-version-600-of-the-global-deterministic-prediction-system-gdps-at-the-canadian-meteorological-centre" title="Permanent link">&para;</a></h3>
+<p>On Wednesday November 1<sup>st</sup> 2017, starting with the 1200 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Meteorological Service of Canada's Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) will upgrade the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>) to version 6.0.0.
+The changes included in this upgrade are summarized as follows:</p>
+<ul>
+<li>Changes to the forecast model:<ul>
+<li>Introduction of two-way coupling with an ice-ocean model. In the <abbr title="Global Deterministic Prediction System">GDPS</abbr>-6.0.0 forecast system, surface conditions evolve through coupling with the forecast component of the <a href="../../nwp_giops/changelog_giops/">Global Ice Ocean Prediction System (<abbr title="Global Ice Ocean Prediction System">GIOPS</abbr>)</a>. </li>
+<li><abbr title="Global Deterministic Prediction System">GDPS</abbr> 6.0.0 is using GEM model version 4.8.2 (the main changes are associated with the surface interface, with only minor changes made to model physics and dynamics).</li>
+</ul>
+</li>
+<li>No modifications were made to the assimilation component nor observations ingested in this upgrade of the <abbr title="Global Deterministic Prediction System">GDPS</abbr>.</li>
+</ul>
+<p>Notes:</p>
+<ul>
+<li><a href="http://dd.weather.gc.ca/doc/genots/2017/10/30/NOCN03_CWAO_301922___01740">Official note announcing the implementation</a>.</li>
+<li><a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_notes/technote_gdps-600_20171101_e.pdf">Technical note</a>.</li>
+<li><a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_specifications/tech_specifications_GDPS_6.0.0_e.pdf">Technical specifications of the <abbr title="Global Deterministic Prediction System">GDPS</abbr> 6.0.0</a>.</li>
+</ul>
+<h2 id="tuesday-december-15-2015">Tuesday December 15, 2015<a class="headerlink" href="#tuesday-december-15-2015" title="Permanent link">&para;</a></h2>
+<h3 id="major-upgrade-to-version-500-of-the-global-deterministic-prediction-system-gdps-at-the-canadian-meteorological-centre">Major Upgrade to Version 5.0.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>) at the Canadian Meteorological Centre<a class="headerlink" href="#major-upgrade-to-version-500-of-the-global-deterministic-prediction-system-gdps-at-the-canadian-meteorological-centre" title="Permanent link">&para;</a></h3>
+<p>On Tuesday December 15<sup>th</sup> 2015, starting with the 1200 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Meteorological Service of Canada's Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) will upgrade the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>) to version 5.0.0.
+The changes included in this upgrade are summarized as follows:</p>
+<ul>
+<li>Changes to the forecast model:<ul>
+<li>Overlapping LAM domains (in Yin-Yang grid formation) replace a global uniform lat-lon grid (horizontal resolution remains at 25 km).</li>
+<li>Introduction of the trapezoidal method for trajectory calculation, combined with a cubic interpolation scheme.</li>
+<li>Addition of an extra momentum level to the vertical coordinate above 10 hPa to improve computing efficiency.</li>
+<li>Modification to the rate of flattening of the terrain-following levels.</li>
+<li>Addition of two diagnostic levels at 1.5 m and 10 m above model ground level.</li>
+</ul>
+</li>
+<li>Changes to the assimilation system:<ul>
+<li>Introduction of the same staggered vertical coordinate used by the forecast model.</li>
+</ul>
+</li>
+<li>Changes to observations:<ul>
+<li>Addition of radiance observations from 17 channels of the Advanced Microwave Sounding Unit (ATMS).</li>
+<li>103 additional Cross-track Infrared Sounder (CrIS) channels.</li>
+<li>More than 600 additional ground-based GPS sites (mostly in Europe).</li>
+<li>Introduction of inter-channel correlations for all infrared and microwave radiances.</li>
+</ul>
+</li>
+</ul>
+<p>Notes:</p>
+<ul>
+<li><a href="http://dd.meteo.gc.ca/doc/genots/2015/12/14/NOCN03_CWAO_142125___00050">Official note announcing the implementation</a>.</li>
+<li><a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_notes/technote_gdps-500_20151215_e.pdf">Technical note</a>.</li>
+<li><a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_specifications/tech_specifications_GDPS_5.0.0_e.pdf">Technical specifications of the <abbr title="Global Deterministic Prediction System">GDPS</abbr> 5.0.0</a>.</li>
+</ul>
+<h2 id="tuesday-november-18th-2014">Tuesday November 18<sup>th</sup> 2014<a class="headerlink" href="#tuesday-november-18th-2014" title="Permanent link">&para;</a></h2>
+<h3 id="major-upgrade-to-the-global-deterministic-prediction-system-gdps-version-400-at-the-canadian-meteorological-centre">Major Upgrade to the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>) version 4.0.0 at the Canadian Meteorological Centre<a class="headerlink" href="#major-upgrade-to-the-global-deterministic-prediction-system-gdps-version-400-at-the-canadian-meteorological-centre" title="Permanent link">&para;</a></h3>
+<p>On Tuesday November 18<sup>th</sup> 2014, starting with the 1200 <abbr title="Coordinated Universal Time">UTC</abbr> run the Meteorological Service of Canada's Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) will upgrade the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>) to version 4.0.0.
+Summary of the major changes included in this upgrade:</p>
+<ul>
+<li>New 4D-EnVAR assimilation technique replaces 4D-VAR.<ul>
+<li>Coupling with the ensemble Kalman filter (EnKF) to obtain background-error covariances.</li>
+</ul>
+</li>
+<li>Changes to observations<ul>
+<li>Improved treatment of radiosonde and aircraft observations.</li>
+<li>Assimilation of ground-based GPS data.</li>
+<li>Improved satellite radiance bias correction procedure.</li>
+<li>Additional AIRS/IASI channels assimilated.</li>
+</ul>
+</li>
+<li>Changes to the forecast model<ul>
+<li>4D Incremental Analysis Update (4D-IAU) approach.</li>
+<li>Recycling of several key prognostic variables.</li>
+</ul>
+</li>
+<li>New sea-ice concentration analysis.</li>
+</ul>
+<p>Notes:</p>
+<ul>
+<li><a href="http://dd.meteo.gc.ca/doc/genots/2014/11/14/NOCN03_CWAO_141410___00630">Official note announcing the implementation</a>.</li>
+<li><a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/lib/technote_gdps-400_20141118_e.pdf">Technical note</a>.</li>
+</ul>
+<h2 id="tuesday-may-6th-2014">Tuesday May 6<sup>th</sup> 2014<a class="headerlink" href="#tuesday-may-6th-2014" title="Permanent link">&para;</a></h2>
+<h3 id="addition-of-iasi-observations-from-metop-b1-to-the-operational-data-of-the-gdps">Addition of IASI observations from METOP-B/1 to the operational data of the <abbr title="Global Deterministic Prediction System">GDPS</abbr><a class="headerlink" href="#addition-of-iasi-observations-from-metop-b1-to-the-operational-data-of-the-gdps" title="Permanent link">&para;</a></h3>
+<p>On April 30<sup>th</sup>, 2014, starting with the 0600 <abbr title="Coordinated Universal Time">UTC</abbr> trial-field run of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>), the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) of Environment Canada added radiance observations from the IASI instrument aboard the METOP-B/1 satellite to the operational data assimilation system. IASI is the last of the instruments on-board the METOP-B/1 satellite to be included in the operational data assimilation systems.</p>
+<p>Motivation for the incorporation of IASI observations from METOP-B/1 in the operational data of the <abbr title="Global Deterministic Prediction System">GDPS</abbr>:</p>
+<ul>
+<li>Although IASI data from METOP-A/2 will continue to be assimilated into our forecast systems, METOP-B/1 is now the operational METOP satellite of the EUMETSAT agency. The two satellites METOP-A/2 and METOP-B/1 have similar trajectories, but offset by a half-orbit, so the addition of METOP-B/1 IASI data will almost double the number of IASI data assimilated. Furthermore, these new data add robustness to the data assimilation system in the event of a failure of the IASI instrument on-board either METOP-A/2 or METOP-B/1.</li>
+</ul>
+<p>Following this change, the version of the <abbr title="Global Deterministic Prediction System">GDPS</abbr> system is changed from 3.1.0 to 3.1.1.
+You can also access the <abbr title="Global Deterministic Prediction System">GDPS</abbr> products page by <a href="../readme_gdps/">clicking here</a>.</p>
+<p><a href="http://dd.meteo.gc.ca/doc/genots/2014/05/08/NOCN03_CWAO_081640___00938">Official note of the implementation  with information on verification work</a>.</p>
+<h2 id="thursday-november-7-2013">Thursday November 7 2013<a class="headerlink" href="#thursday-november-7-2013" title="Permanent link">&para;</a></h2>
+<h3 id="additional-satellite-data-csr-atovs-polar-winds-added-to-the-gdps-assimilation-systems-and-various-other-adjustments">Additional satellite data (CSR, ATOVS, polar winds) added to the <abbr title="Global Deterministic Prediction System">GDPS</abbr> assimilation systems and various other adjustments<a class="headerlink" href="#additional-satellite-data-csr-atovs-polar-winds-added-to-the-gdps-assimilation-systems-and-various-other-adjustments" title="Permanent link">&para;</a></h3>
+<p>On Thursday November 7 2013, additional satellite data was added to the operational data assimilation system of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>). Changes include the following: additional CSR (Clear Sky Radiance) radiances from MeteoSat10, additional ATOVS radiances from Metop-B and additional AVHRR polar winds from Metop-B.</p>
+<p>Along with the addition of satellite data, there were also other adjustments made to the systems. There was an update of the spectroscopic coefficient files used by the RTTOV radiative transfer model for computing the simulated observations (the 6-hour "P"rognosis portion of the Observations-Prognosis (O-P) of the AMSUB and MHS instruments onboard all satellites. These new coefficients labelled as "Newstyle" do not separate out water vapor transmittances into line absorption and continuum absorption. The impact on the results are neutral.</p>
+<p>As a result of all of the above changes installed in this implementation, the <abbr title="Global Deterministic Prediction System">GDPS</abbr> operational system becomes version 3.1.0.</p>
+<h2 id="monday-august-12-2013">Monday August 12 2013<a class="headerlink" href="#monday-august-12-2013" title="Permanent link">&para;</a></h2>
+<h3 id="adjustments-made-so-that-scribe-global-matrices-now-available-about-30-minutes-earlier">Adjustments made so that scribe global matrices now available about 30 minutes earlier.<a class="headerlink" href="#adjustments-made-so-that-scribe-global-matrices-now-available-about-30-minutes-earlier" title="Permanent link">&para;</a></h3>
+<h2 id="wednesday-february-13-2013">Wednesday February 13, 2013<a class="headerlink" href="#wednesday-february-13-2013" title="Permanent link">&para;</a></h2>
+<h3 id="major-upgrade-to-the-global-deterministic-prediction-system-gdps-version-300-at-the-canadian-meteorological-centre">Major Upgrade to the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>) version 3.0.0 at the Canadian Meteorological Centre<a class="headerlink" href="#major-upgrade-to-the-global-deterministic-prediction-system-gdps-version-300-at-the-canadian-meteorological-centre" title="Permanent link">&para;</a></h3>
+<p>On Wednesday February 13 2013, starting with the 1200 <abbr title="Coordinated Universal Time">UTC</abbr> run, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) will implement version 3.0.0 of the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>).</p>
+<p>This major upgrade includes a new version to the GEM model, important changes to the 4D-Var data assimilation scheme and to some of the model's physics schemes.</p>
+<p>In this version, the grid of the model is also increased to a resolution of 25km. Also, this version now uses staggered hybrid vertical coordinates. <a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/lib/op_systems/doc_opchanges/HybridVerticalCoordinateDefinitions_20130213.pdf">Information on staggered hybrid vertical coordinates</a> on the topic along with <a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/lib/op_systems/doc_opchanges/VerticalCoordinatesDiagram_afsysed_20130213.jpg">a diagram</a>.</p>
+<p>Objective Scores show improvements in the forecasts with most metrics throughout most of the atmosphere, in particular over North America in winter. A subjective evaluation by operational meteorologists confirmed those improvements.</p>
+<p>As part of this implementation the cutoff time for collecting observations has been reduced and is now [00,12]Z+3:05</p>
+<p>Changes were also brought to the Regional Determnistic Prediction System (<abbr title="Regional Deterministic Prediction System">RDPS</abbr>) to harmonize it with <abbr title="Global Deterministic Prediction System">GDPS</abbr>-3.0.0, and the <abbr title="Regional Deterministic Prediction System">RDPS</abbr> forecasts are also improved. As a result of these <abbr title="Regional Deterministic Prediction System">RDPS</abbr> adjustments, the version of <abbr title="Regional Deterministic Prediction System">RDPS</abbr> is now 3.1.0</p>
+<p>Notes:</p>
+<ul>
+<li><a href="http://dd.weatheroffice.ec.gc.ca/doc/genots/2013/02/07/NOCN03_CWAO_071810___00179">Official note describing these changes and the verification work</a>.</li>
+<li><a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/lib/op_systems/doc_opchanges/technote_gdps300_20130213_e.pdf">Technical note</a>.</li>
+</ul>
+<h2 id="wednesday-november-16-2011">Wednesday November 16, 2011<a class="headerlink" href="#wednesday-november-16-2011" title="Permanent link">&para;</a></h2>
+<h3 id="improvements-to-the-global-deterministic-prediction-system-gdps-v-220-of-the-canadian-meteorological-centre">Improvements to the Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr> v 2.2.0) of the Canadian Meteorological Centre<a class="headerlink" href="#improvements-to-the-global-deterministic-prediction-system-gdps-v-220-of-the-canadian-meteorological-centre" title="Permanent link">&para;</a></h3>
+<p>Starting on November 16 2011 at 06 <abbr title="Coordinated Universal Time">UTC</abbr>, the Canadian Meteorological Centre (<abbr title="Canadian Meteorological Centre">CMC</abbr>) will implement changes to the global and regional data assimilation systems by incorporating additional satellite data and by introducing a higher quality analysis of the sea surface temperature.</p>
+<p>Here is an overview of changes involving global data assimilation system:</p>
+<p>A. New Satellite Data: The following satellite data will be incorporated in the global and regional data assimilation systems:
+- Sixty-two (62) infrared channels from the IASI instrument on board the METOP satellite.
+- Seven (7) microwave channels from the SSM/IS instrument on board the DMSP F16 satellite.
+- One (1) water vapor channel from the GOES-W, METSAT-1R and both METEOSAT satellites.
+- A restriction to the infrared channels of the AIRS instrument in the polar regions will be removed.
+- The horizontal thinning of all satellite radiance data, currently done at 250 km (except 200 km for SSM/I) will be reduced to 150 km, therefore adding much more satellite data to the systems.</p>
+<p>B. Other Assimilation Changes:
+- Moisture observations measured from properly equipped aircraft (AMDAR) will be assimilated.
+- A new satellite data bias correction scheme will replace the current one. The main impact is the reduction of the time period to compute the bias corrections from 15 to 7 days. the same code is used for all radiance data.
+- A modified version of the RTTOV radiative transfer code will be used for satellite radiance data.
+- Also, a new sea surface temperature analysis on a grid of 0.20 degrees resolution will be used now by both global and regional systems.</p>
+<p>As a consequence of these changes, the amount of observational data assimilated in the global data assimilation system will increase from about 1.9 million to 4.2 million pieces of information per day.</p>
+<p>All of the above changes were combined and tested extensively during winter and summer seasons, including a parallel run of the global system. </p>
+<p><a href="http://dd.weatheroffice.ec.gc.ca/doc/genots/2011/11/15/NOCN03_CWAO_152020___05806">Official note</a>.</p>
+<p>With these changes the <abbr title="Global Deterministic Prediction System">GDPS</abbr> system is now version 2.2.0.</p>
+  
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+  
+
+
+
+      
+    </article>
+  </div>
+
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 Meteorological Service of Canada
+
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../../..","features":["content.code.annotate","content.code.copy","content.code.select","content.footnote.tooltips","content.tabs.link","content.tooltips","navigation.expand","navigation.indexes","navigation.sections","navigation.tabs","navigation.tabs.sticky","navigation.top","navigation.tracking","search.highlight"],"redirect":null,"search":"../../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.d31f0ffa.min.js"></script>
+      
+        <script src="../../../assets/javascripts/nav-toggle.js"></script>
+      
+    
+  </body>
+</html>

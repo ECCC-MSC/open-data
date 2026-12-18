@@ -1,0 +1,6122 @@
+
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentation des données ouvertes du Service météorologique du Canada">
+      
+      
+        <meta name="author" content="Service météorologique du Canada">
+      
+      
+        <link rel="canonical" href="https://eccc-msc.github.io/open-data/fr/msc-data/nwp_raqdps/changelog_raqdps/">
+      
+      
+      
+      
+      
+        
+          <link rel="alternate" href="/open-data/en/" hreflang="en">
+        
+          <link rel="alternate" href="/open-data/fr/" hreflang="fr">
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.0.74">
+    
+    
+      
+        <title>Chronologie des changements apportés au Système régional de prévision déterministe de la qualité de l'air (SRPDQA) - Documentation des données ouvertes du Service météorologique du Canada</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../../assets/stylesheets/modern/main.4ab2de0c.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/extra.css">
+    
+      <link rel="stylesheet" href="../../../css/font-awesome.min.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Aller au contenu
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      <!--
+  Copyright (c) 2025-2026 Zensical and contributors
+
+  SPDX-License-Identifier: MIT
+  Third-party contributions licensed under DCO
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to
+  deal in the Software without restriction, including without limitation the
+  rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+  sell copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in
+  all copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+  FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+  IN THE SOFTWARE.
+-->
+
+<!-- Determine classes -->
+
+
+  
+
+
+<!-- Header -->
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav
+    class="md-header__inner md-grid"
+    aria-label="En-tête"
+  >
+
+    <!-- Link to home -->
+    <a
+      href="../../.."
+      title="Documentation des données ouvertes du Service météorologique du Canada"
+      class="md-header__button md-logo"
+      aria-label="Documentation des données ouvertes du Service météorologique du Canada"
+      data-md-component="logo"
+    >
+      <!-- Logo — single element; the dark-mode image is swapped in via CSS (content: url(...)) -->
+
+  <img class="md-logo" src="../../../img_eccc-logo.png" alt="Documentation des données ouvertes du Service météorologique du Canada" />
+
+    </a>
+
+    <!-- Button to open drawer -->
+    <label
+      class="md-header__button md-icon" for="__drawer"
+      aria-label="Navigation"
+    >
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+    </label>
+
+    <!-- Header title: always shows the site name — the built-in swap to
+         the current page title on scroll is disabled by not marking this
+         div as the "header-topic" component the scroll JS looks for -->
+    <div class="md-header__title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Documentation des données ouvertes du Service météorologique du Canada
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Color palette toggle -->
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="blue"  aria-label="Passer en mode sombre"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Passer en mode sombre" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="blue"  aria-label="Passer en mode clair"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Passer en mode clair" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+
+    <!-- User preference: color palette -->
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+
+    <!-- Site language selector -->
+    
+      <!--
+  Language selector, overriding Zensical's partials/alternate.html (MIT).
+
+  The stock template links each language to its root (alt.link). The en and fr
+  sites share the same page paths, so append the current page's path to keep
+  the reader on the same page when switching. The 404 page has no counterpart
+  path, so it still links to the root.
+-->
+
+  
+
+<div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Sélectionner la langue">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-languages" viewBox="0 0 24 24"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="/open-data/en/msc-data/nwp_raqdps/changelog_raqdps/" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="/open-data/fr/msc-data/nwp_raqdps/changelog_raqdps/" hreflang="fr" class="md-select__link">
+              Français
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+
+    <!-- Button to open search modal -->
+    
+      
+
+      <!-- Check if search is actually enabled - see https://t.ly/DT_0V -->
+      
+        <label
+          class="md-header__button md-icon" for="__search"
+          aria-label="Recherche"
+        >
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+        </label>
+
+        <!-- Search interface -->
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Recherche">
+  <button type="button" class="md-search__button">
+    Recherche
+  </button>
+</div>
+      
+    
+
+    <!-- Repository information -->
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+
+  <!-- Navigation tabs (sticky) -->
+  
+    
+      
+<nav class="md-tabs" aria-label="Onglets" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  Données ouvertes du SMC
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../" class="md-tabs__link">
+          
+  
+  Données
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../msc-data-themes/" class="md-tabs__link">
+          
+  
+  Jeux de données par thème
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../access/" class="md-tabs__link">
+          
+  
+  Accès
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../usage/" class="md-tabs__link">
+          
+  
+  Utilisation et tutoriels
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+      
+        
+          
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../faq/" class="md-tabs__link">
+          
+  
+  FAQ
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+      
+        
+          
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../contact/" class="md-tabs__link">
+          
+  
+  Contactez-nous
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Documentation des données ouvertes du Service météorologique du Canada" class="md-nav__button md-logo" aria-label="Documentation des données ouvertes du Service météorologique du Canada" data-md-component="logo">
+      <!-- Logo — single element; the dark-mode image is swapped in via CSS (content: url(...)) -->
+
+  <img class="md-logo" src="../../../img_eccc-logo.png" alt="Documentation des données ouvertes du Service météorologique du Canada" />
+
+    </a>
+    Documentation des données ouvertes du Service météorologique du Canada
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Données ouvertes du SMC
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Données
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Données
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Alertes météo et prévisions publiques
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Alertes météo et prévisions publiques
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../alerts/readme_alerts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Alertes météo et maritimes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../citypage-weather/readme_citypageweather/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Conditions météorologiques actuelles
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../marine-weather/readme_marine-weather/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Conditions marines actuelles
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../aqhi/readme_aqhi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cote air santé (CAS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../thunderstorm-outlooks/readme_thunderstorm-outlooks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Potentiel orageux
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../coastal-flooding/readme_coastal-flooding/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Indice de risque de submersion côtière
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../hurricanes/readme_hurricanes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ouragans
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Observations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Observations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../obs_radar/readme_radar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Radar météorologique
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lightning/readme_lightning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Densité de foudre
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../obs_satellite/readme_satellite/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Observations satellitaires
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../obs_station/readme_obs_insitu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Observations in situ
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../obs_hydrometric/readme_hydrometric/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Observations hydrométriques
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vertical-profiles/readme_vertical-profiles-obs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Observations de profils verticaux
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Prévisions numériques du temps
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Prévisions numériques du temps
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_1" id="__nav_2_4_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Atmosphère
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_4_1_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_1">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Atmosphère
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_1_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_1_1" id="__nav_2_4_1_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Déterministe
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_1_1_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_1_1">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Déterministe
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_gdps/readme_gdps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système global de prévision déterministe (SGPD)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_rdps/readme_rdps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système régional de prévision déterministe (SRPD)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_hrdps/readme_hrdps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système à haute résolution de prévision déterministe (SHRPD)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_caps/readme_caps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système canadien de prévision de l'Arctique (SCPA)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_nowcasting/readme_nowcasting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Matrices Scribe de prévisions immédiates
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_1_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_1_2" id="__nav_2_4_1_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ensembliste
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_1_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_1_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Ensembliste
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_geps/readme_geps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système global de prévision d'ensemble (SGPE)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_naefs/readme_naefs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système de prévision d'ensemble nord-américain (SPENA)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_reps/readme_reps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système régional de prévision d'ensemble (SRPE)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_cansips/readme_cansips/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système de prévision interannuelle et saisonnière canadien (SPISCan)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_1_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_1_3" id="__nav_2_4_1_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Analyse de la précipitation
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_1_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_1_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Analyse de la précipitation
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_rdpa/readme_rdpa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Analyse régionale déterministe de précipitation (ARDP)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_hrdpa/readme_hrdpa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Analyse à haute résolution déterministe de précipitation (AHRDP)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_hrepa/readme_hrepa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Analyse à haute résolution ensembliste de précipitation (AHREP)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_hrdpa-watershed/readme_hrdpa-watershed/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Précipitations moyennes par bassin-versant de l'Analyse à haute résolution déterministe de précipitation (AHRDP bassin-versant)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_1_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_1_4" id="__nav_2_4_1_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Qualité de l'air
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_1_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_1_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Qualité de l'air
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../readme_raqdps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système régional de prévision déterministe de la qualité de l'air (SRPDQA)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_rdaqa/readme_rdaqa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Analyse régionale déterministe de la qualité de l'air (ARDQA)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_2" id="__nav_2_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Surface
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_4_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Surface
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_caldas-nsrps/readme_caldas-nsrps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système canadien d'assimilation de données de surface dans le Système national de prévision de surface et de rivières (SCanADS-SNPSR)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_hrdlps/readme_hrdlps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système de prévision déterministe à haute résolution de la surface terrestre (SPDHRS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_3" id="__nav_2_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Eau, océan et glace
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_4_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Eau, océan et glace
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_3_1" id="__nav_2_4_3_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Glace et océan
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_3_1_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_3_1">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Glace et océan
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_giops/readme_giops/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système global de prévision océan-glace (SGPOG)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_riops/readme_riops/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système régional de prévision océan-glace (SRPOG)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_ciops/readme_ciops/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système de prévision côtier océan-glace (SPCOG)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_3_2" id="__nav_2_4_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Vague
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_3_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_3_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Vague
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_gdwps/readme_gdwps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système global de prévision déterministe de vague (SGPDV)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_gewps/readme_gewps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système global de prévision d'ensemble de vague (SGPEV)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_rdwps/readme_rdwps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système régional de prévision déterministe de vague (SRPDV)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_rewps/readme_rewps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système régional de prévision d'ensemble de vague (SRPEV)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_3_3" id="__nav_2_4_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Onde de tempête
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_3_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_3_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Onde de tempête
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_gdsps/readme_gdsps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système global de prévision déterministe d'onde de tempête (SGPDOT)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_resps/readme_resps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système régional de prévision d'ensemble d'onde de tempête (SRPEOT)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_3_4" id="__nav_2_4_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Eau
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_3_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_3_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Eau
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_wcps/readme_wcps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système de prévision du cycle de l'eau (SPCE)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_ohps/readme_ohps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système de simulation hydrodynamique opérationnelle (SHOP)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_5" id="__nav_2_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Données climatiques
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Données climatiques
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../climate_ahccd/readme_ahccd/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Données climatiques canadiennes ajustées et homogénéisées (AHCCD)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../climate_cangrd/readme_cangrd/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Données climatiques historiques sur grille canadienne (CANGRD)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../climate_cmip5/readme_cmip5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Projet d'intercomparaison de modèles couplés, phase 5 (CMIP5)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../climate_cmip6/readme_cmip6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Projet d'intercomparaison de modèles couplés, phase 6 (CMIP6)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../climate_dcs/readme_dcs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Données de résultats statistiquement réduits à l'échelle pour des modèles climatiques de la phase 5 du projet d'intercomparaison de modèles couplés (DCS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../climate_candcs-u6/readme_candcs-u6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Données de scénarios climatiques mis à l'échelle statistique des modèles climatiques mondiaux du CMIP6 (CanDCS-U6)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../climate_spei/readme_spei/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Indice de précipitations et d'évapotranspiration normalisé (IPEN)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../climate_indices/readme_climateindices/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Indices climatiques mis à l'échelle de manière statistique
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../climate_obs/readme_climateobs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Observations historiques
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../climate_ltce/readme_climateltce/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Extrêmes climatiques à long terme
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_6" id="__nav_2_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Données de réanalyse
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_6">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Données de réanalyse
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reanal_casr/readme_casr/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Réanalyse canadienne de surface (RCaS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_7" id="__nav_2_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Autres données
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_7_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_7">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Autres données
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../bulletins/readme_bulletins/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Bulletins
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../meteocode/readme_meteocode/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Meteocode pour les régions publiques canadiennes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../metnotes/readme_metnotes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  MetNotes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../forecast-regions/readme_forecast-regions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Polygones des régions de prévision
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../aviation/iwxxm/readme_aviation-iwxxm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Données d'aviation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_8" id="__nav_2_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Données ouvertes retirées
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_8_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_8">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Données ouvertes retirées
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_rdsps/readme_rdsps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système régional de prévision déterministe d'onde de tempête (SRPDOT)
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--new" title="Données retirées">
+    </span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_rdps-cgsl/readme_rdps-cgsl/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système régional de prévision déterministe - couplé au Golfe du St-Laurent (SRPD-CGSL)
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--new" title="Données retirées">
+    </span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_raqdps-fw/readme_raqdps-fw/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système régional de prévision déterministe de la qualité de l'air - FireWork (SRPDQA-FW)
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--new" title="Données retirées">
+    </span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../nwp_hrdps-north/readme_hrdps-north/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Système à haute résolution de prévision déterministe Nord (SHRPD-Nord)
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--new" title="Données retirées">
+    </span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../msc-data-themes/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Jeux de données par thème
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Jeux de données par thème
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-data-themes/cold_spells/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Vagues de froid
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-data-themes/drought/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Vagues de chaleur
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-data-themes/floods/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Inondations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-data-themes/hurricanes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ouragans
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-data-themes/ice_storms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Tempêtes de verglas
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-data-themes/snowstorms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Tempêtes de neige
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-data-themes/thunderstorms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Orages
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-data-themes/transportation_logistics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Logistique de transport terrestre
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-data-themes/wildfires/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Feux de forêt
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../access/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Accès
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Accès
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-geomet/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  GeoMet du SMC
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-datamart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Datamart du SMC
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-animet/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  AniMet du SMC
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../wmo-wis2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  WIS2 de l'OMM
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../cost-recovered/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Services à recouvrement de coûts
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../usage/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Utilisation et tutoriels
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Utilisation et tutoriels
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Tutoriels
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Tutoriels
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2_1" id="__nav_5_2_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Python
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_1_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_1">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Python
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../usage/use-case_arthur/use-case_arthur/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Profits anticipés selon la probabilité de précipitations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../usage/use-case_oafeat/use-case_oafeat-script/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Récupération et affichage de données hydrométriques
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2_2" id="__nav_5_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  QGIS
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  QGIS
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../usage/tutorial_WMS_QGIS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Afficher, interagir et animer des couches WMS
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../usage/tutorial_OAFeat_QGIS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Utilisation de données OGC API - Features
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../usage/tutorial_raw-data_QGIS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ajout de fichier brut géospatial
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2_3" id="__nav_5_2_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Power BI
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Power BI
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../usage/tutorial_OAFeat_Power-BI/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Interroger et utiliser les données avec OGC API - Features en utilisant Power BI
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2_4" id="__nav_5_2_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  R et Excel
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  R et Excel
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../usage/tutorial_OAFeat_R-Excel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Faire une requête à l'aide de OGC API - Features en utilisant R et VBA
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2_5" id="__nav_5_2_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  GDAL
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  GDAL
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../usage/tutorial_gdal/tutorial_gdal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Tutoriel GDAL en ligne de commande avec des données météorologiques
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2_6" id="__nav_5_2_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cartes Web
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_6">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Cartes Web
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../usage/tutorial_web-maps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Créer des cartes interactives sur le web avec OpenLayers et Leaflet
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Documentation technique
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Documentation technique
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-geomet/wms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Web Map Service (WMS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-geomet/wcs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Web Coverage Service (WCS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-geomet/ogc_api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  OGC API
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-geomet/stac/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  STAC
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-datamart/amqp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Protocole de mise en file d'attente de messages (AMQP)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../msc-datamart/readme_wget-datamart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Récupération de données avec wget
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../readme_grib/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Utilisation du format de données GRIB2
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../faq/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  FAQ
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../contact/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Contactez-nous
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#le-mardi-14-avril-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Le mardi 14 avril 2026
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le mardi 14 avril 2026">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mise-a-jour-du-srpdqa-a-la-version-2510-suite-a-la-nouvelle-infrastructure-de-calcul-haute-performance" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mise à jour du SRPDQA à la version 25.1.0 suite à la nouvelle infrastructure de calcul haute performance.
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-mardi-11-juin-2024" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Le mardi 11 juin 2024
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le mardi 11 juin 2024">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mise-a-jour-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-a-la-version-25" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mise à jour du Système régional de prévision déterministe de la qualité de l'air à la version 25
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-mardi-28-juin-2022" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Le mardi 28 juin 2022
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le mardi 28 juin 2022">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mise-a-jour-de-srpdqa-a-la-version-24-suite-a-la-nouvelle-infrastructure-de-calcul-haute-performance" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mise à jour de SRPDQA à la version 24 suite à la nouvelle infrastructure de calcul haute performance.
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-mercredi-1er-decembre-2021" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Le mercredi 1er décembre 2021
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le mercredi 1er décembre 2021">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mise-a-jour-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mise à jour du Système régional de prévision déterministe de la qualité de l'air
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-mardi-21-janvier-2020" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Le mardi 21 janvier 2020
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le mardi 21 janvier 2020">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mise-a-jours-de-srpdqa-a-la-version-2200-suite-a-la-nouvelle-infrastructure-de-calcul-haute-performance" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mise à jours de SRPDQA à la version 22.0.0 suite à la nouvelle infrastructure de calcul haute performance.
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-mercredi-3-juillet-2019" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Le mercredi 3 juillet 2019
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le mercredi 3 juillet 2019">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mise-a-jour-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-srpdqa" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mise à jour du système régional de prévision déterministe de la qualité de l'air (SRPDQA)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-mardi-18-septembre-2018" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Le mardi 18 septembre, 2018
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le mardi 18 septembre, 2018">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mise-a-jour-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-srpdqa-et-du-systeme-de-prevision-firework" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mise à jour du système régional de prévision déterministe de la qualité de l'air (SRPDQA) et du système de prévision FireWork
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-mercredi-7-septembre-2016" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Le mercredi 7 septembre 2016
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le mercredi 7 septembre 2016">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mise-a-jour-majeure-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-srpdqa" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mise à jour majeure du système régional de prévision déterministe de la qualité de l'air (SRPDQA)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-jeudi-7-avril-2016" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Le jeudi 7 avril 2016
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le jeudi 7 avril 2016">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mise-a-jour-majeure-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-srpdqa_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mise à jour majeure du système régional de prévision déterministe de la qualité de l'air (SRPDQA)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-jeudi-11-juin-2015" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Le jeudi 11 juin 2015
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le jeudi 11 juin 2015">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mise-a-jour-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-srpdqa-au-centre-meteorologique-canadien-cmc" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mise à jour du système régional de prévision déterministe de la qualité de l'air (SRPDQA) au Centre météorologique canadien (CMC)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-mardi-18-novembre-2014" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Le mardi 18 novembre 2014
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le mardi 18 novembre 2014">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mise-a-jour-mineure-du-systeme-regional-de-prevision-deterministe-qualite-de-lair-srpdqa-153-au-centre-meteorologique-canadien-cmc" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mise à jour mineure du Système régional de prévision déterministe qualité de l'air (SRPDQA) 1.5.3 au Centre météorologique Canadien (CMC)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-mardi-26-fevrier-2013" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Le mardi 26 février 2013
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le mardi 26 février 2013">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mise-a-jour-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-srpdqa-version-151-au-centre-meteorologique-canadien-cmc" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Mise à jour du système régional de prévision déterministe de la qualité de l'air (SRPDQA - version 1.5.1) au Centre météorologique canadien (CMC)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-mercredi-3-octobre-2012" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Le mercredi 3 octobre 2012
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le mercredi 3 octobre 2012">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#le-centre-meteorologique-canadien-ameliore-son-systeme-regional-de-prevision-deterministe-de-qualite-de-lair-srpdqa-version-150" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Le Centre Météorologique Canadien améliore son système régional de prévision déterministe de qualité de l'air (SRPDQA-version 1.5.0)
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#le-jeudi-22-decembre-2011" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Le jeudi 22 décembre 2011
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Le jeudi 22 décembre 2011">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#le-centre-meteorologique-canadien-implante-un-correctif-a-gem-mach15" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Le Centre Météorologique Canadien implante un correctif à GEM-MACH15
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+  <div class="md-content" data-md-component="content">
+    
+
+  <nav class="md-path" aria-label="Navigation">
+    <ol class="md-path__list">
+      
+        <li class="md-path__item">
+          <a href="../../.." class="md-path__link">
+            <span class="md-ellipsis">Données ouvertes du SMC</span>
+          </a>
+        </li>
+      
+      
+        <li class="md-path__item">
+          
+            <a href="../../" class="md-path__link">
+              <span class="md-ellipsis">Données</span>
+            </a>
+          
+        </li>
+      
+        <li class="md-path__item">
+          <span class="md-ellipsis">PNT</span>
+          
+        </li>
+      
+        <li class="md-path__item">
+          <span class="md-ellipsis">Atmosphère</span>
+          
+        </li>
+      
+        <li class="md-path__item">
+          <span class="md-ellipsis">Qualité de l'air</span>
+          
+        </li>
+      
+        <li class="md-path__item">
+          
+            <a href="../readme_raqdps/" class="md-path__link">
+              <span class="md-ellipsis">SRPDQA</span>
+            </a>
+          
+        </li>
+      
+    </ol>
+  </nav>
+
+    <article class="md-content__inner md-typeset">
+      
+        
+
+
+
+
+  <h1 id="chronologie-des-changements-apportes-au-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-srpdqa">Chronologie des changements apportés au Système régional de prévision déterministe de la qualité de l'air (<abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>)<a class="headerlink" href="#chronologie-des-changements-apportes-au-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-srpdqa" title="Permanent link">&para;</a></h1>
+<h2 id="le-mardi-14-avril-2026">Le mardi 14 avril 2026<a class="headerlink" href="#le-mardi-14-avril-2026" title="Permanent link">&para;</a></h2>
+<h3 id="mise-a-jour-du-srpdqa-a-la-version-2510-suite-a-la-nouvelle-infrastructure-de-calcul-haute-performance">Mise à jour du <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr> à la version 25.1.0 suite à la nouvelle infrastructure de calcul haute performance.<a class="headerlink" href="#mise-a-jour-du-srpdqa-a-la-version-2510-suite-a-la-nouvelle-infrastructure-de-calcul-haute-performance" title="Permanent link">&para;</a></h3>
+<p>Voir les détails via <a href="../../changelog_multisystems/">ce lien</a>.</p>
+<h2 id="le-mardi-11-juin-2024">Le mardi 11 juin 2024<a class="headerlink" href="#le-mardi-11-juin-2024" title="Permanent link">&para;</a></h2>
+<h3 id="mise-a-jour-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-a-la-version-25">Mise à jour du Système régional de prévision déterministe de la qualité de l'air à la version 25<a class="headerlink" href="#mise-a-jour-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-a-la-version-25" title="Permanent link">&para;</a></h3>
+<p>Le mardi 11 juin 2024, à compter de la passe de 1200 <abbr title="Temps universel coordonné">UTC</abbr>, le Centre météorologique canadien (<abbr title="Centre météorologique canadien">CMC</abbr>) mettra à jour le Système régional de prévision déterministe de la qualité de l'air en remplaçant la version 24 par la version 25.</p>
+<p>Principaux changements :</p>
+<ul>
+<li>Passage à la version GEM 5.2.1 </li>
+<li>Pilotage par une composante du <a href="../../nwp_gdps/readme_gdps/">Système global de prévision déterministe (<abbr title="Système global de prévision déterministe">SGPD</abbr>)</a> à 10km de résolution</li>
+<li>Émissions:<ul>
+<li>Intégration des émissions dues aux feux de forêt</li>
+<li>Mise à jour des émissions : Passage à SET5.0.0 avec des inventaires projetés pour 2023.</li>
+</ul>
+</li>
+<li>Inclusion du sel marin dans la masse totale des PM2.5     </li>
+</ul>
+<p>Un résumé des innovations incluses dans cette mise à jour ainsi que leurs impacts sur la performance du système <a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/fact_sheets/factsheet_raqdps-v25_f.pdf">est disponible ici</a>.</p>
+<p>Une copie de la note officielle annonçant ces changements dans le <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr> est disponible <a href="https://dd.meteo.gc.ca/doc/genots/2024/06/10/NOCN03_CWAO_101857___46443">via ce lien</a>.</p>
+<p>Le document des spécifications techniques du <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr> version 25 <a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_specifications/tech_specifications_RAQDPS_025_f.pdf">est disponible ici</a>.</p>
+<p>Une note technique du <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr> version 25 avec plus de détails sur ces changements est disponible <a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_notes/technote_raqdps-v25_f.pdf">via ce lien</a>.</p>
+<h2 id="le-mardi-28-juin-2022">Le mardi 28 juin 2022<a class="headerlink" href="#le-mardi-28-juin-2022" title="Permanent link">&para;</a></h2>
+<h3 id="mise-a-jour-de-srpdqa-a-la-version-24-suite-a-la-nouvelle-infrastructure-de-calcul-haute-performance">Mise à jour de <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr> à la version 24 suite à la nouvelle infrastructure de calcul haute performance.<a class="headerlink" href="#mise-a-jour-de-srpdqa-a-la-version-24-suite-a-la-nouvelle-infrastructure-de-calcul-haute-performance" title="Permanent link">&para;</a></h3>
+<p>Voir les détails via <a href="../../changelog_multisystems/">ce lien</a>.</p>
+<h2 id="le-mercredi-1er-decembre-2021">Le mercredi 1er décembre 2021<a class="headerlink" href="#le-mercredi-1er-decembre-2021" title="Permanent link">&para;</a></h2>
+<h3 id="mise-a-jour-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair">Mise à jour du Système régional de prévision déterministe de la qualité de l'air<a class="headerlink" href="#mise-a-jour-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair" title="Permanent link">&para;</a></h3>
+<p>Le mercredi 1er décembre 2021, à compter de la passe de 1200 <abbr title="Temps universel coordonné">UTC</abbr>, le Centre météorologique canadien (<abbr title="Centre météorologique canadien">CMC</abbr>) mettra à jour le Système régional de prévision déterministe de la qualité de l'air en remplaçant la version 22 par la version 23.</p>
+<p>Résumé des éléments que comporte cette mise à jour:</p>
+<ul>
+<li>Les analyses météorologiques et le modèle pilote proviennent maintenant du <a href="../../nwp_rdps/changelog_rdps/"><abbr title="Système régional de prévision déterministe">SRPD</abbr> v8.0.0</a> plutôt que du <abbr title="Système régional de prévision déterministe">SRPD</abbr> v7.1.0.</li>
+<li>Nouveaux inventaires des émissions atmosphériques de sources anthropogéniques:<ul>
+<li>Canada:  De la version 2013 de l'inventaire des émissions de polluants atmosphériques (IEPA) à la version projetée 2020.</li>
+<li>U.S.:    de la version 2017 de l'inventaire national des émissions à la version projetée 2023.</li>
+<li>Mexique: de la version 2008 de l'inventaire national des émissions à la version projetée 2023.</li>
+</ul>
+</li>
+<li>Représentation de la sédimentation des particules améliorée.</li>
+<li>Nouvelles librairies météorologique et chimique <ul>
+<li>Météo:  GEM 5.0.2 =&gt; GEM 5.1.0</li>
+<li>Chimie:    GEM-MACH 3.0.0.2 =&gt; GEM-MACH 3.1.0.0</li>
+</ul>
+</li>
+</ul>
+<p>Un résumé des innovations incluses dans cette mise à jour ainsi que de leurs impacts sur la performance du système <a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/fact_sheets/factsheet_raqdps023_f.pdf">est disponible ici</a>.</p>
+<p>Une copie de la note officielle annonçant ces changements dans le <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr> est disponible <a href="http://dd.meteo.gc.ca/doc/genots/2021/11/26/NOCN03_CWAO_262118___50159">via ce lien</a>.</p>
+<p>Le document des spécifications techniques du <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr> version 23 <a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_specifications/tech_specifications_RAQDPS_023_f.pdf">est disponible ici</a>.</p>
+<p>Une note technique du <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr> version 23 avec plus de détails sur ces changements est disponible <a href="https://collaboration.cmc.ec.gc.ca/cmc/cmoi/product_guide/docs/tech_notes/technote_raqdps023_f.pdf">via ce lien</a>.</p>
+<h2 id="le-mardi-21-janvier-2020">Le mardi 21 janvier 2020<a class="headerlink" href="#le-mardi-21-janvier-2020" title="Permanent link">&para;</a></h2>
+<h3 id="mise-a-jours-de-srpdqa-a-la-version-2200-suite-a-la-nouvelle-infrastructure-de-calcul-haute-performance">Mise à jours de <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr> à la version 22.0.0 suite à la nouvelle infrastructure de calcul haute performance.<a class="headerlink" href="#mise-a-jours-de-srpdqa-a-la-version-2200-suite-a-la-nouvelle-infrastructure-de-calcul-haute-performance" title="Permanent link">&para;</a></h3>
+<p>Voir les détails via <a href="../../changelog_multisystems/">ce lien</a>.</p>
+<h2 id="le-mercredi-3-juillet-2019">Le mercredi 3 juillet 2019<a class="headerlink" href="#le-mercredi-3-juillet-2019" title="Permanent link">&para;</a></h2>
+<h3 id="mise-a-jour-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-srpdqa">Mise à jour du système régional de prévision déterministe de la qualité de l'air (<abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>)<a class="headerlink" href="#mise-a-jour-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-srpdqa" title="Permanent link">&para;</a></h3>
+<p>Le mercredi 3 juillet 2019, à compter de la passe de 1200 <abbr title="Temps universel coordonné">UTC</abbr>, le Centre météorologique canadien (<abbr title="Centre météorologique canadien">CMC</abbr>) mettra à jour le système régional de prévision déterministe de la qualité de l'air (<abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>) en remplaçant la version 020 par la version 021.</p>
+<p>Résumé des éléments que comporte cette mise à jour :</p>
+<ul>
+<li>Les analyses météorologiques et le modèle pilote proviennent maintenant du <a href="../../nwp_rdps/changelog_rdps/#le-mercredi-3-juillet-2019"><abbr title="Système régional de prévision déterministe">SRPD</abbr> v7.0.0</a> plutôt que du <abbr title="Système régional de prévision déterministe">SRPD</abbr> v6.0.0.</li>
+<li>Mise à jour de GEM de la version v4.8-LTS.16 à la version GEM v5.0.0. Pour plus d'informations sur GEM-5, veuillez consulter ce <a href="https://collaboration.cmc.ec.gc.ca/cmc/CMOI/product_guide/docs/tech_notes/GEM5_paper_submitted_JAMES_20190614.pdf">document (en anglais)</a>.</li>
+<li>Amélioration dans le calcul de la chimie du modèle.</li>
+</ul>
+<p>Une copie de la note officielle annonçant ce changement dans <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr> est disponible <a href="https://dd.meteo.gc.ca/doc/genots/2019/06/28/NOCN03_CWAO_281933___34219">via ce lien</a>.</p>
+<p>Une note technique pour <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr> avec plus de détails sur ces changements est disponible <a href="https://collaboration.cmc.ec.gc.ca/cmc/CMOI/product_guide/docs/tech_notes/technote_raqdps-021_20190703_f.pdf">sur cette page</a>.</p>
+<h2 id="le-mardi-18-septembre-2018">Le mardi 18 septembre, 2018<a class="headerlink" href="#le-mardi-18-septembre-2018" title="Permanent link">&para;</a></h2>
+<h3 id="mise-a-jour-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-srpdqa-et-du-systeme-de-prevision-firework">Mise à jour du système régional de prévision déterministe de la qualité de l'air (<abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>) et du système de prévision FireWork<a class="headerlink" href="#mise-a-jour-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-srpdqa-et-du-systeme-de-prevision-firework" title="Permanent link">&para;</a></h3>
+<p>Le mardi 18 septembre 2018, à compter de la passe de 1200 <abbr title="Temps universel coordonné">UTC</abbr>, le Centre météorologique canadien (<abbr title="Centre météorologique canadien">CMC</abbr>) mettra à jour le système régional de prévision déterministe de la qualité de l'air (<abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>) et le système complémentaire FireWork en remplaçant la version 019 par la version 020.</p>
+<p>Résumé des éléments que comporte cette mise à jour :
+* Les analyses météorologiques et le modèle pilote proviennent maintenant du <a href="../../nwp_rdps/changelog_rdps/#le-mardi-18-septembre-2018"><abbr title="Système régional de prévision déterministe">SRPD</abbr> v6.0.0</a> plutôt que du <abbr title="Système régional de prévision déterministe">SRPD</abbr> v5.1.0.
+* Adoption de la configuration <abbr title="Système régional de prévision déterministe">SRPD</abbr> v6.0.0, comprenant le recyclage des principales variables physiques et l'approche incrémentale 4D de mise à jour de l'analyse (IAU:Incremental Analysis Update).
+* L'implementation de la nouvelle version du code du modèle (v2.3.1), pour améliorer la vitesse de traitement et augmenter la robustesse, ainsi que l'amélioration de la chimie (dépôt sec en phase gazeuse sur les surfaces enneigées et la glace marine).
+* Introduction d’un nouvel ensemble d'émissions basé sur des inventaires nationaux d’émissions plus récents.</p>
+<p>La note officielle annonçant ce changement est disponible <a href="https://dd.meteo.gc.ca/doc/genots/2018/09/17/NOCN03_CWAO_171403___42412">en cliquant ici</a>.</p>
+<p>Une note technique avec plus de détails sur ces changements est disponible <a href="https://collaboration.cmc.ec.gc.ca/cmc/CMOI/product_guide/docs/tech_notes/technote_raqdps-v20_20180918_f.pdf">sur cette page</a>.</p>
+<h2 id="le-mercredi-7-septembre-2016">Le mercredi 7 septembre 2016<a class="headerlink" href="#le-mercredi-7-septembre-2016" title="Permanent link">&para;</a></h2>
+<h3 id="mise-a-jour-majeure-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-srpdqa">Mise à jour majeure du système régional de prévision déterministe de la qualité de l'air (<abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>)<a class="headerlink" href="#mise-a-jour-majeure-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-srpdqa" title="Permanent link">&para;</a></h3>
+<p>Le mercredi 7 septembre 2016, à compter de la passe de 1200 <abbr title="Temps universel coordonné">UTC</abbr>, le Centre météorologique canadien (<abbr title="Centre météorologique canadien">CMC</abbr>) mettra à jour le système régional de prévision déterministe de la qualité de l'air (<abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>) en remplaçant la version 015 par la version 016.</p>
+<p>Résumé des éléments majeurs que comporte cette mise à jour :</p>
+<ul>
+<li>
+<p>Le modèle GEM utilisé par le <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr> change d'une version modifiée de v4.6.2 à v4.8.0.</p>
+</li>
+<li>
+<p>Les analyses météorologiques et le modèle pilote sont dorénavant liés au <abbr title="Système régional de prévision déterministe">SRPD</abbr> 5.0.0 plutôt qu'au <abbr title="Système régional de prévision déterministe">SRPD</abbr> 4.2.0.</p>
+</li>
+<li>
+<p>La grille a été tournée pour correspondre à la nouvelle grille du <abbr title="Système régional de prévision déterministe">SRPD</abbr> 5.0.0 (voir la <a href="../../nwp_rdps/changelog_rdps/#le-mercredi-7-septembre-2016">description du <abbr title="Système régional de prévision déterministe">SRPD</abbr> 5.0.0¸</a>).</p>
+</li>
+<li>
+<p>Un changement important à été fait dans l'utilisation du paramètre de Monin-Obukov.</p>
+</li>
+<li>
+<p>Quelques autres corrections mineures.</p>
+</li>
+</ul>
+<p>La note officielle annonçant ce changement est disponible <a href="https://dd.meteo.gc.ca/doc/genots/2016/09/02/NOCN03_CWAO_022109___00871">en cliquant ici</a>.</p>
+<p>Une note technique avec plus de détails sur ces changements reste à venir sur cette page.</p>
+<h2 id="le-jeudi-7-avril-2016">Le jeudi 7 avril 2016<a class="headerlink" href="#le-jeudi-7-avril-2016" title="Permanent link">&para;</a></h2>
+<h3 id="mise-a-jour-majeure-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-srpdqa_1">Mise à jour majeure du système régional de prévision déterministe de la qualité de l'air (<abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>)<a class="headerlink" href="#mise-a-jour-majeure-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-srpdqa_1" title="Permanent link">&para;</a></h3>
+<p>Le jeudi 7 avril 2016, à compter de la passe de 1200 <abbr title="Temps universel coordonné">UTC</abbr>, le Centre météorologique canadien (<abbr title="Centre météorologique canadien">CMC</abbr>) du service météorologique du Canada (<abbr title="Service météorologique du Canada">SMC</abbr>) mettra à jour le système régional de prévision déterministe de la qualité de l'air (<abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>) en remplaçant la version 013 (antérieurement version 1.5.4) par la version 015.</p>
+<p>Résumé des éléments majeurs que comporte cette mise à jour :</p>
+<ul>
+<li>
+<p>Légère modification de la taille de la grille du modèle, mais la résolution horizontale (10 km) et l'orientation de la grille restent inchangées.</p>
+</li>
+<li>
+<p>Le modèle GEM utilisé par le <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr> change de la version 3.3.8.2 à la version 4.6.2.</p>
+</li>
+<li>
+<p>Nouvelles conditions latérales chimiques aux frontières.</p>
+</li>
+<li>
+<p>Mises à jour du module de la chimie, y compris deux corrections de bogues importants.</p>
+</li>
+</ul>
+<p>La note officielle annonçant ce changement est disponible <a href="https://dd.meteo.gc.ca/doc/genots/2016/04/05/NOCN03_CWAO_051925___00885">en cliquant ici</a>.</p>
+<p>Une note technique avec plus de détails sur ces changements reste à venir sur cette page.</p>
+<h2 id="le-jeudi-11-juin-2015">Le jeudi 11 juin 2015<a class="headerlink" href="#le-jeudi-11-juin-2015" title="Permanent link">&para;</a></h2>
+<h3 id="mise-a-jour-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-srpdqa-au-centre-meteorologique-canadien-cmc">Mise à jour du système régional de prévision déterministe de la qualité de l'air (<abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>) au Centre météorologique canadien (<abbr title="Centre météorologique canadien">CMC</abbr>)<a class="headerlink" href="#mise-a-jour-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-srpdqa-au-centre-meteorologique-canadien-cmc" title="Permanent link">&para;</a></h3>
+<p>Le Centre météorologique canadien (<abbr title="Centre météorologique canadien">CMC</abbr>) a implémenté un nouveau jeu de fichiers d'émissions pour le système régional de prévision déterministe de la qualité de l'air (<abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>). Les nouvelles émissions sont basé sur l'inventaire national 2010 du Canada / l'inventaire national 2011 des États-Unis, ce qui est une mise à jour de l'inventaire national 2006 du Canada / l'inventaire national 2005 des États-Unis.</p>
+<p>Une copie de la note officielle annonçant ce changement est disponible <a href="https://dd.meteo.gc.ca/doc/genots/2015/06/10/NOCN03_CWAO_101245___00612">via ce lien</a>.</p>
+<p>Plus d'information technique/scientifique sur ce système est disponible <a href="https://collaboration.cmc.ec.gc.ca/cmc/CMOI/product_guide/docs/lib/op_systems/doc_opchanges/Technical_Note_GEM-MACH10_v1.5.3+SET2.1.1_Emissions_9Nov2015.pdf">via ce lien</a>.</p>
+<h2 id="le-mardi-18-novembre-2014">Le mardi 18 novembre 2014<a class="headerlink" href="#le-mardi-18-novembre-2014" title="Permanent link">&para;</a></h2>
+<h3 id="mise-a-jour-mineure-du-systeme-regional-de-prevision-deterministe-qualite-de-lair-srpdqa-153-au-centre-meteorologique-canadien-cmc">Mise à jour mineure du Système régional de prévision déterministe qualité de l'air (<abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>) 1.5.3 au Centre météorologique Canadien (<abbr title="Centre météorologique canadien">CMC</abbr>)<a class="headerlink" href="#mise-a-jour-mineure-du-systeme-regional-de-prevision-deterministe-qualite-de-lair-srpdqa-153-au-centre-meteorologique-canadien-cmc" title="Permanent link">&para;</a></h3>
+<p>Le mardi 18 novembre 2014, à compter de la passe de 1200 <abbr title="Temps universel coordonné">UTC</abbr>, le Centre météorologique canadien (<abbr title="Centre météorologique canadien">CMC</abbr>) va procéder à une mise à jour mineure Système régional de prévision déterministe qualité de l'air. La version du système passe de 1.5.2 à 1.5.3. Ci-dessous les changements inclus dans cette mise à jour:</p>
+<ol>
+<li>
+<p>Le système s'alimente maintenant du système régional de prévision déterministe (<abbr title="Système régional de prévision déterministe">SRPD</abbr>) 4.0.0.</p>
+</li>
+<li>
+<p>Le modèle GEM utilisé dans le <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr> est passé de la version 3.3.8.1 à 3.3.8.2.</p>
+</li>
+</ol>
+<h2 id="le-mardi-26-fevrier-2013">Le mardi 26 février 2013<a class="headerlink" href="#le-mardi-26-fevrier-2013" title="Permanent link">&para;</a></h2>
+<h3 id="mise-a-jour-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-srpdqa-version-151-au-centre-meteorologique-canadien-cmc">Mise à jour du système régional de prévision déterministe de la qualité de l'air (<abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr> - version 1.5.1) au Centre météorologique canadien (<abbr title="Centre météorologique canadien">CMC</abbr>)<a class="headerlink" href="#mise-a-jour-du-systeme-regional-de-prevision-deterministe-de-la-qualite-de-lair-srpdqa-version-151-au-centre-meteorologique-canadien-cmc" title="Permanent link">&para;</a></h3>
+<p>Le mardi 26 février 2013 débutant a partir de l'intégration de 1200 <abbr title="Temps universel coordonné">UTC</abbr>, le Centre météorologique canadien (cmc) mettra en opération la version 1.5.1 du <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr> celle-ci remplace la version 1.5.0 (<abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>-1.5.0). La nouvelle version contient trois correctifs à la chimie qui apportent une amélioration significative au système opérationnel de prévision de la qualité de l'air.</p>
+<p>Durant l'été 2012, trois bogues ont été découverts dans le <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>, ceux-ci étaient présents depuis l'implantation opérationnelle de 2009. Ces bogues affectaient le dépôt humide des espèces chimiques par la précipitation convective, ainsi que le mélange vertical. Ce dernier se manifestant particulièrement lors de conditions atmosphériques stables.</p>
+<p>La performance du <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>-1.5.1 a été mesurée durant l'été et l'hiver 2012. Les statistiques utilisées pour l'évaluation objective indiquent une amélioration des prévisions du <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>-1.5.1 comparativement à celles du <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>-1.5.0 pour les trois polluants principaux: ozone (O3), particules fines (PM2.5) et dioxyde d'azote (NO2). L'amélioration la plus significative avec le <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>-151 est observée pour la prévision des concentrations des PM2.5 en hiver, surtout en ce qui concerne les maximums quotidiens prévus. Le nouveau système représente mieux les valeurs observées avec une importante réduction du maximum quotidien dans les cas de sur-prévisions des PM2.5. Les scores catégoriques, tels que le pourcentage correct, l'indice de succès critique et le ratio de fausses alertes du nouveau système affichent une amélioration avec le <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>-1.5.1, tant en été qu'en hiver, pour les trois polluants: O3, NO2 et PM2.5.</p>
+<p>Pour environ 90% des stations de mesure, UMOS-AQ se comporte de façon similaire autant l'été que l'hiver. Lorsque les sorties du modèle <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>-1.5.0 et du <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>-1.5.1 sont comparées. pour la majorité des autres stations, la performance d'UMOS-AQ est améliorée avec le <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>-1.5.1.</p>
+<p>Il n'y aura aucun changement sur la disponibilité des produits résultant de cette implantation.</p>
+<p>Une copie de la note officielle annonçant ce changement est disponible <a href="https://dd.weather.gc.ca/doc/genots/2013/02/26/NOCN03_CWAO_262210___00308">via ce lien</a>.</p>
+<p>Une note technique à ce sujet est disponible <a href="https://collaboration.cmc.ec.gc.ca/cmc/CMOI/product_guide/docs/lib/op_systems/doc_opchanges/technote_raqdps_20130226_f.pdf">via ce lien</a>.</p>
+<h2 id="le-mercredi-3-octobre-2012">Le mercredi 3 octobre 2012<a class="headerlink" href="#le-mercredi-3-octobre-2012" title="Permanent link">&para;</a></h2>
+<h3 id="le-centre-meteorologique-canadien-ameliore-son-systeme-regional-de-prevision-deterministe-de-qualite-de-lair-srpdqa-version-150">Le Centre Météorologique Canadien améliore son système régional de prévision déterministe de qualité de l'air (<abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>-version 1.5.0)<a class="headerlink" href="#le-centre-meteorologique-canadien-ameliore-son-systeme-regional-de-prevision-deterministe-de-qualite-de-lair-srpdqa-version-150" title="Permanent link">&para;</a></h3>
+<p>Le mercredi 3 octobre 2012, débutant avec l'integration de 1200 <abbr title="Temps universel coordonné">UTC</abbr>, le Centre météorologique canadien (<abbr title="Centre météorologique canadien">CMC</abbr>) mettra en operation la version 1.5.0 du système régional de prévision déterministe de qualité de l'air (<abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>-150). Des changements dans l'espacement horizontal (de 15 à 10 km de résolution) et vertical des points de grille, une mise à jour de la version du modèle GEM, ainsi que des fichiers d'émissions améliorés, s'allient pour améliorer le système de prévision de la qualité de l'air.</p>
+<p>En résumé, les changements principaux sont: <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>-150 utilise la version GEM 3.3.8 dévelopée au <abbr title="Centre météorologique canadien">CMC</abbr>, le modèle a maintenent un espacement horizontal de 10 km entre les points de grille, le nombre de niveaux verticaux du augmente de 58 à 80 et le nouveau système incorpore un nouveau jeu de fichiers d'émissions anthropogéniques horaires.</p>
+<p>Des informations additionnelles sur les changements et sur les évaluations objectives et subjectives sont disponibles dans les notes ci-dessous.</p>
+<p>Les produits du <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>-150 seront disponibles quelques minutes plus tard que les produits actuels étant donne le temps d'execution accru d'un système à plus haute résolution.</p>
+<p>Une copie de la note officielle annoncant ce changement est disponible <a href="https://dd.weather.gc.ca/doc/genots/2012/10/02/NOCN03_CWAO_022004___00099">via ce lien</a>.</p>
+<p>Une note technique à incluant des détails sur la version 1.5.0 et la version 1.5.1 est disponible <a href="https://collaboration.cmc.ec.gc.ca/cmc/CMOI/product_guide/docs/lib/op_systems/doc_opchanges/technote_raqdps_20121003_f.pdf">en cliquant ici</a>.</p>
+<p>Finalement, notez que cette mise à jour du <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr> est nécessaire à cause des changements majeurs qu'on apporte au système régional de prévision déterministe (<abbr title="Système régional de prévision déterministe">SRPD</abbr>) qui fournit les conditions initiales au <abbr title="Système régional de prévision déterministe de la qualité de l'air">SRPDQA</abbr>. Des informations sur les changements au <abbr title="Système régional de prévision déterministe">SRPD</abbr> sont disponibles via ce lien <a href="../../nwp_rdps/changelog_rdps/">en cliquant ici</a>.</p>
+<h2 id="le-jeudi-22-decembre-2011">Le jeudi 22 décembre 2011<a class="headerlink" href="#le-jeudi-22-decembre-2011" title="Permanent link">&para;</a></h2>
+<h3 id="le-centre-meteorologique-canadien-implante-un-correctif-a-gem-mach15">Le Centre Météorologique Canadien implante un correctif à GEM-MACH15<a class="headerlink" href="#le-centre-meteorologique-canadien-implante-un-correctif-a-gem-mach15" title="Permanent link">&para;</a></h3>
+<p>À partir de la passe 12 <abbr title="Temps universel coordonné">UTC</abbr> du 22 décembre 2011, une mise à jour a été installée dans GEM-MACH15 afin de mieux traiter l'humidité et l'information des nuages dans les hauts niveaux de l'atmosphère perçus par ce modèle. Avec ce correctif la version de GEM-MACH15 est maintenant la version 1.4.5.</p>
+  
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+  
+
+
+
+      
+    </article>
+  </div>
+
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
+  Retour en haut de la page
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 Service météorologique du Canada
+
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../../..","features":["content.code.annotate","content.code.copy","content.code.select","content.footnote.tooltips","content.tabs.link","content.tooltips","navigation.expand","navigation.indexes","navigation.sections","navigation.tabs","navigation.tabs.sticky","navigation.top","navigation.tracking","search.highlight"],"redirect":null,"search":"../../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copié dans le presse-papier","clipboard.copy":"Copier dans le presse-papier","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 de plus sur cette page","search.result.more.other":"# de plus sur cette page","search.result.none":"Aucun document trouvé","search.result.one":"1 document trouvé","search.result.other":"# documents trouvés","search.result.placeholder":"Taper pour démarrer la recherche","search.result.term.missing":"Non trouvé","select.version":"Sélectionner la version"},"version":null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.d31f0ffa.min.js"></script>
+      
+        <script src="../../../assets/javascripts/nav-toggle.js"></script>
+      
+    
+  </body>
+</html>

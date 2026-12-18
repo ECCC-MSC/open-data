@@ -1,0 +1,5917 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Meteorological Service of Canada open data documentation">
+      
+      
+        <meta name="author" content="Meteorological Service of Canada">
+      
+      
+        <link rel="canonical" href="https://eccc-msc.github.io/open-data/en/faq/">
+      
+      
+      
+        <link rel="prev" href="../msc-data/readme_grib/">
+      
+      
+        <link rel="next" href="../contact/">
+      
+      
+        
+          <link rel="alternate" href="/open-data/en/" hreflang="en">
+        
+          <link rel="alternate" href="/open-data/fr/" hreflang="fr">
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.0.74">
+    
+    
+      
+        <title>Index - Meteorological Service of Canada open data documentation</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/modern/main.4ab2de0c.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/extra.css">
+    
+      <link rel="stylesheet" href="../css/font-awesome.min.css">
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      <!--
+  Copyright (c) 2025-2026 Zensical and contributors
+
+  SPDX-License-Identifier: MIT
+  Third-party contributions licensed under DCO
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to
+  deal in the Software without restriction, including without limitation the
+  rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+  sell copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in
+  all copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+  FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+  IN THE SOFTWARE.
+-->
+
+<!-- Determine classes -->
+
+
+  
+
+
+<!-- Header -->
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav
+    class="md-header__inner md-grid"
+    aria-label="Header"
+  >
+
+    <!-- Link to home -->
+    <a
+      href="./.."
+      title="Meteorological Service of Canada open data documentation"
+      class="md-header__button md-logo"
+      aria-label="Meteorological Service of Canada open data documentation"
+      data-md-component="logo"
+    >
+      <!-- Logo — single element; the dark-mode image is swapped in via CSS (content: url(...)) -->
+
+  <img class="md-logo" src="../img_eccc-logo.png" alt="Meteorological Service of Canada open data documentation" />
+
+    </a>
+
+    <!-- Button to open drawer -->
+    <label
+      class="md-header__button md-icon" for="__drawer"
+      aria-label="Navigation"
+    >
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+    </label>
+
+    <!-- Header title: always shows the site name — the built-in swap to
+         the current page title on scroll is disabled by not marking this
+         div as the "header-topic" component the scroll JS looks for -->
+    <div class="md-header__title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Meteorological Service of Canada open data documentation
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Color palette toggle -->
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="blue"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="none" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="blue"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+
+    <!-- User preference: color palette -->
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+
+    <!-- Site language selector -->
+    
+      <!--
+  Language selector, overriding Zensical's partials/alternate.html (MIT).
+
+  The stock template links each language to its root (alt.link). The en and fr
+  sites share the same page paths, so append the current page's path to keep
+  the reader on the same page when switching. The 404 page has no counterpart
+  path, so it still links to the root.
+-->
+
+  
+
+<div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Select language">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-languages" viewBox="0 0 24 24"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="/open-data/en/faq/" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="/open-data/fr/faq/" hreflang="fr" class="md-select__link">
+              Français
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+
+    <!-- Button to open search modal -->
+    
+      
+
+      <!-- Check if search is actually enabled - see https://t.ly/DT_0V -->
+      
+        <label
+          class="md-header__button md-icon" for="__search"
+          aria-label="Search"
+        >
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+        </label>
+
+        <!-- Search interface -->
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+
+    <!-- Repository information -->
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+
+  <!-- Navigation tabs (sticky) -->
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="./.." class="md-tabs__link">
+        
+  
+  MSC Open Data
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../msc-data/" class="md-tabs__link">
+          
+  
+  Data
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../msc-data-themes/" class="md-tabs__link">
+          
+  
+  Datasets by themes
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../access/" class="md-tabs__link">
+          
+  
+  Access
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../usage/" class="md-tabs__link">
+          
+  
+  Usage and tutorials
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+      
+      
+        
+          
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="././" class="md-tabs__link">
+          
+  
+  FAQ
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+      
+      
+        
+          
+        
+      
+    
+    
+    
+    
+      <li class="md-tabs__item">
+        <a href="../contact/" class="md-tabs__link">
+          
+  
+  Contact us
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="Meteorological Service of Canada open data documentation" class="md-nav__button md-logo" aria-label="Meteorological Service of Canada open data documentation" data-md-component="logo">
+      <!-- Logo — single element; the dark-mode image is swapped in via CSS (content: url(...)) -->
+
+  <img class="md-logo" src="../img_eccc-logo.png" alt="Meteorological Service of Canada open data documentation" />
+
+    </a>
+    Meteorological Service of Canada open data documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  MSC Open Data
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../msc-data/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Data
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Data
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weather alerts and public forecasts
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Weather alerts and public forecasts
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/alerts/readme_alerts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weather and marine alerts
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/citypage-weather/readme_citypageweather/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Current weather conditions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/marine-weather/readme_marine-weather/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Current marine conditions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/aqhi/readme_aqhi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Air Quality Health Index (AQHI)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/thunderstorm-outlooks/readme_thunderstorm-outlooks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Thunderstorm outlooks
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/coastal-flooding/readme_coastal-flooding/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Coastal flooding risk index
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/hurricanes/readme_hurricanes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Hurricanes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Observations
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Observations
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/obs_radar/readme_radar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Weather radar
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/lightning/readme_lightning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Lightning density
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/obs_satellite/readme_satellite/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Satellite observations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/obs_station/readme_obs_insitu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  In situ observations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/obs_hydrometric/readme_hydrometric/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Hydrometric observations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/vertical-profiles/readme_vertical-profiles-obs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Vertical profiles observations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Numerical weather and environmental prediction forecasts
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Numerical weather and environmental prediction forecasts
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_1" id="__nav_2_4_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Atmosphere
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_4_1_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_1">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Atmosphere
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_1_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_1_1" id="__nav_2_4_1_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Deterministic
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_1_1_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_1_1">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Deterministic
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_gdps/readme_gdps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Global Deterministic Prediction System (GDPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_rdps/readme_rdps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Deterministic Prediction System (RDPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_hrdps/readme_hrdps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  High Resolution Deterministic Prediction System (HRDPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_caps/readme_caps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Canadian Arctic Prediction System (CAPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_nowcasting/readme_nowcasting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Scribe nowcasting matrices
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_1_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_1_2" id="__nav_2_4_1_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ensemble
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_1_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_1_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Ensemble
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_geps/readme_geps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Global Ensemble Prediction System (GEPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_naefs/readme_naefs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  North American Ensemble Forecast System (NAEFS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_reps/readme_reps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Ensemble Prediction System (REPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_cansips/readme_cansips/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Canadian Seasonal to Inter-annual Prediction System (CanSIPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_1_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_1_3" id="__nav_2_4_1_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Precipitation analysis
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_1_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_1_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Precipitation analysis
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_rdpa/readme_rdpa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Deterministic Precipitation Analysis (RDPA)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_hrdpa/readme_hrdpa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  High Resolution Deterministic Precipitation Analysis (HRDPA)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_hrepa/readme_hrepa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  High Resolution Ensemble Precipitation Analysis (HREPA)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_hrdpa-watershed/readme_hrdpa-watershed/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  High Resolution Deterministic Precipitation Analysis average watershed precipitation (HRDPA watershed)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_1_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_1_4" id="__nav_2_4_1_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Air quality
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_1_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_1_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Air quality
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_raqdps/readme_raqdps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Air Quality Deterministic Prediction System (RAQDPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_rdaqa/readme_rdaqa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Deterministic Air Quality Analysis (RDAQA)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_2" id="__nav_2_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Surface
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_4_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Surface
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_caldas-nsrps/readme_caldas-nsrps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Canadian Land Data Assimilation System in the National Surface and River Prediction System (CaLDAS-NSRPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_hrdlps/readme_hrdlps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  High Resolution Deterministic Land Surface Prediction System (HRDLPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_3" id="__nav_2_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Water, ocean and ice
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_4_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Water, ocean and ice
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_3_1" id="__nav_2_4_3_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ice and Ocean
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_3_1_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_3_1">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Ice and Ocean
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_giops/readme_giops/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Global Ice Ocean Prediction System (GIOPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_riops/readme_riops/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Ice Ocean Prediction System (RIOPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_ciops/readme_ciops/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Coastal Ice Ocean Prediction System (CIOPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_3_2" id="__nav_2_4_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Wave
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_3_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_3_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Wave
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_gdwps/readme_gdwps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Global Deterministic Wave Prediction System (GDWPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_gewps/readme_gewps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Global Ensemble Wave Prediction System (GEWPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_rdwps/readme_rdwps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Deterministic Wave Prediction System (RDWPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_rewps/readme_rewps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Ensemble Wave Prediction System (REWPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_3_3" id="__nav_2_4_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Storm
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_3_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_3_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Storm
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_gdsps/readme_gdsps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Global Deterministic Storm Surge Prediction System (GDSPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_resps/readme_resps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Ensemble Storm Surge Prediction System (RESPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_4_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_4_3_4" id="__nav_2_4_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Water
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_4_3_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_4_3_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Water
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_wcps/readme_wcps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Water Cycle Prediction System (WCPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_ohps/readme_ohps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Operational Hydrodynamic Prediction System (OHPS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_5" id="__nav_2_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Climate data
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Climate data
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/climate_ahccd/readme_ahccd/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Adjusted and homogenized Canadian Climate Data (AHCCD)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/climate_cangrd/readme_cangrd/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Canadian Gridded Data (CANGRD)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/climate_cmip5/readme_cmip5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Coupled Model Intercomparison Project Phase 5 (CMIP5)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/climate_cmip6/readme_cmip6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Coupled Model Intercomparison Project Phase 6 (CMIP6)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/climate_dcs/readme_dcs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Statistically downscaled climate scenarios (DCS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/climate_candcs-u6/readme_candcs-u6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Statistically scaled climate scenario data from CMIP6 global climate models (CanDCS-U6)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/climate_spei/readme_spei/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Standardized Precipitation Evapotranspiration Index (SPEI)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/climate_indices/readme_climateindices/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Statistically downscaled climate indices
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/climate_obs/readme_climateobs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Historical observations
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/climate_ltce/readme_climateltce/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Long Term Climate Extremes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_6" id="__nav_2_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Reanalysis data
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_6">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Reanalysis data
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/reanal_casr/readme_casr/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Canadian Surface Reanalysis (CaSR)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_7" id="__nav_2_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Other data
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_7_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_7">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Other data
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/bulletins/readme_bulletins/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Bulletins
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/meteocode/readme_meteocode/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Meteocode for Canadian forecast public regions
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/metnotes/readme_metnotes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  MetNotes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/forecast-regions/readme_forecast-regions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Forecast regions polygons
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/aviation/iwxxm/readme_aviation-iwxxm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Aviation data
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_8" id="__nav_2_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Retired open data
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_8_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2_8">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Retired open data
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_rdsps/readme_rdsps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Deterministic Storm Surge Prediction System (RDSPS)
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--new" title="Retired data">
+    </span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_rdps-cgsl/readme_rdps-cgsl/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Deterministic Prediction System - Coupled to Gulf of St. Lawrence (RDPS-CGSL)
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--new" title="Retired data">
+    </span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_raqdps-fw/readme_raqdps-fw/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Regional Air Quality Deterministic Prediction System - FireWork (RAQDPS-FW)
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--new" title="Retired data">
+    </span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/nwp_hrdps-north/readme_hrdps-north/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  High Resolution Deterministic Prediction System North (HRDPS-North)
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--new" title="Retired data">
+    </span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../msc-data-themes/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Datasets by themes
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Datasets by themes
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data-themes/cold_spells/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cold spells
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data-themes/drought/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Drought
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data-themes/floods/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Floods
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data-themes/hurricanes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Hurricanes
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data-themes/ice_storms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ice storms
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data-themes/snowstorms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Snowstorms
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data-themes/thunderstorms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Thunderstorms
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data-themes/transportation_logistics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Ground transportation logistics
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data-themes/wildfires/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Wildfires
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../access/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Access
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Access
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-geomet/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  MSC GeoMet
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-datamart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  MSC Datamart
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-animet/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  MSC AniMet
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../wmo-wis2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  WMO WIS2
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cost-recovered/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Cost-recovered services
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../usage/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Usage and tutorials
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Usage and tutorials
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Tutorials
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Tutorials
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2_1" id="__nav_5_2_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Python
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_1_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_1">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Python
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../usage/use-case_arthur/use-case_arthur/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Anticipated profits based on precipitations probability
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../usage/use-case_oafeat/use-case_oafeat-script/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Retrieving and displaying hydrometric data
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2_2" id="__nav_5_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  QGIS
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_2">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  QGIS
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../usage/tutorial_WMS_QGIS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Display, interact and animate WMS layers
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../usage/tutorial_OAFeat_QGIS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Using OGC API - Features data
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../usage/tutorial_raw-data_QGIS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Adding raw geospatial files
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2_3" id="__nav_5_2_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Power BI
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Power BI
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../usage/tutorial_OAFeat_Power-BI/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Querying and using data with OGC API - Features using Power BI
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2_4" id="__nav_5_2_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  R and Excel
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_4">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  R and Excel
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../usage/tutorial_OAFeat_R-Excel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Querying data with OGC API - Features using R and VBA
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2_5" id="__nav_5_2_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  GDAL
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_5">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  GDAL
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../usage/tutorial_gdal/tutorial_gdal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  GDAL command line tutorial with weather data
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2_6" id="__nav_5_2_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Web maps
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2_6">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Web maps
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../usage/tutorial_web-maps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Building interactive web maps with OpenLayers and Leaflet
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Technical documentation
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_3">
+              <span class="md-nav__icon md-icon"></span>
+              
+  
+  Technical documentation
+
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-geomet/wms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Web Map Service (WMS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-geomet/wcs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Web Coverage Service (WCS)
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-geomet/ogc_api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  OGC API
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-geomet/stac/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  STAC
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-datamart/amqp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Advanced Message Queuing Protocol
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-datamart/readme_wget-datamart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Data retrieval with wget
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../msc-data/readme_grib/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Usage of GRIB2 data format
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+                
+              
+            </ul>
+          </nav>
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="././" class="md-nav__link md-nav__link--active">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  FAQ
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../contact/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Contact us
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+  <div class="md-content" data-md-component="content">
+    
+
+  <nav class="md-path" aria-label="Navigation">
+    <ol class="md-path__list">
+      
+        <li class="md-path__item">
+          <a href="./.." class="md-path__link">
+            <span class="md-ellipsis">MSC Open Data</span>
+          </a>
+        </li>
+      
+      
+        <li class="md-path__item">
+          
+            <a href="././" class="md-path__link">
+              <span class="md-ellipsis">FAQ</span>
+            </a>
+          
+        </li>
+      
+    </ol>
+  </nav>
+
+    <article class="md-content__inner md-typeset">
+      
+        
+
+
+
+
+  <style>
+h3 {
+    background-color: var(--md-code-bg-color);
+    color: var(--md-typeset-color);
+    border-left: 4px solid #4e64a6;
+    padding: 10px 10px 10px 12px;
+    border-radius: 7px;
+    margin-top: 2em;
+    font-size: 1.5em;
+    font-weight: 700;
+}
+</style>
+
+<h1 id="msc-open-data-faq"><abbr title="Meteorological Service of Canada">MSC</abbr> Open Data FAQ<a class="headerlink" href="#msc-open-data-faq" title="Permanent link">&para;</a></h1>
+<div class="admonition question">
+<p class="admonition-title">Question</p>
+<p>This section contains the most frequently asked questions about the <abbr title="Meteorological Service of Canada">MSC</abbr> open data.</p>
+</div>
+<hr />
+<h1 id="table-of-content">Table of Content<a class="headerlink" href="#table-of-content" title="Permanent link">&para;</a></h1>
+<h3 id="general-and-licence"><strong>General and licence</strong><a class="headerlink" href="#general-and-licence" title="Permanent link">&para;</a></h3>
+<ul>
+<li><a href="#i-would-like-to-use-your-data-for-profit-am-i-allowed-to-do-so">I would like to use your data for profit, am I allowed to do so ?</a></li>
+</ul>
+<h3 id="numerical-weather-prediction-models"><strong>Numerical weather prediction models</strong><a class="headerlink" href="#numerical-weather-prediction-models" title="Permanent link">&para;</a></h3>
+<ul>
+<li><a href="#can-we-have-access-to-the-verification-scores-of-your-numerical-weather-prediction-models-and-how-do-they-compare-with-other-international-centres">Can we have access to the verification scores of your numerical weather prediction models and how do they compare with other international centres ?</a></li>
+<li><a href="#are-historical-data-forecasts-from-your-numerical-weather-prediction-models-available">Are historical data forecasts from your numerical weather prediction models available ?</a></li>
+<li><a href="#how-to-be-informed-of-any-change-to-bulletins-or-numerical-weather-prediction-model-format-and-content">How to be informed of any change to bulletins or numerical weather prediction model format and content ?</a></li>
+<li><a href="#how-to-be-informed-about-problems-with-numerical-weather-prediction-model-data-production">How to be informed about problems with numerical weather prediction model data production ?</a></li>
+<li><a href="#why-not-produce-just-one-big-grib-file-with-all-the-variables">Why not produce just one big GRIB file with all the variables ?</a></li>
+<li><a href="#what-is-the-reference-coordinate-system-or-datum-of-a-numerical-weather-prediction-model">What is the reference coordinate system or datum of a numerical weather prediction model ?</a></li>
+<li><a href="#can-i-have-the-topography-of-a-numerical-weather-prediction-model">Can I have the topography of a numerical weather prediction model ?</a></li>
+<li><a href="#can-i-have-the-land-sea-mask-of-a-numerical-weather-prediction-model">Can I have the land sea mask of a numerical weather prediction model ?</a></li>
+<li><a href="#is-it-possible-to-access-numerical-weather-prediction-parameters-other-than-those-currently-available-on-the-msc-datamart-or-is-the-list-exhaustive">Is it possible to access numerical weather prediction parameters other than those currently available on the <abbr title="Meteorological Service of Canada">MSC</abbr> Datamart or is the list exhaustive ?</a></li>
+<li><a href="#can-i-have-snow-water-equivalent-data">Can I have snow water equivalent data ?</a></li>
+<li><a href="#in-the-numerical-weather-prediction-systems-changelog-i-see-several-systems-not-mentioned-in-the-list-of-systems-with-available-data-where-can-i-find-this-data">In the numerical weather prediction systems changelog, I see several systems not mentioned in the list of systems with available data, where can I find this data ?</a></li>
+<li><a href="#can-i-have-access-to-thunderstorm-outlook-data">Can I have access to thunderstorm outlook data ?</a></li>
+<li><a href="#how-do-i-read-a-thunderstorm-outlook-map">How do I read a thunderstorm outlook map ?</a></li>
+<li><a href="#can-i-have-rainfall-amount-data">Can I have rainfall amount data ?</a></li>
+</ul>
+<h3 id="radar"><strong>Radar</strong><a class="headerlink" href="#radar" title="Permanent link">&para;</a></h3>
+<ul>
+<li><a href="#can-i-have-weather-radar-data">Can I have weather radar data ?</a></li>
+<li><a href="#can-i-have-archived-radar-data">Can I have archived radar data ?</a></li>
+<li><a href="#when-you-zoom-in-on-the-radar-layer-you-can-clearly-see-the-pixels-do-you-apply-spatial-interpolation-to-radar-data-when-moving-from-one-zoom-level-to-another">When you zoom in on the radar layer, you can clearly see the pixels. Do you apply spatial interpolation to radar data when moving from one zoom level to another?</a></li>
+</ul>
+<h3 id="observations"><strong>Observations</strong><a class="headerlink" href="#observations" title="Permanent link">&para;</a></h3>
+<ul>
+<li><a href="#what-is-the-difference-between-the-two-sets-of-observational-data-available-on-the-msc-datamart">What is the difference between the two sets of observational data available on the <abbr title="Meteorological Service of Canada">MSC</abbr> Datamart ?</a></li>
+<li><a href="#how-often-are-the-observational-data-collected-by-province-and-territory-refreshed">How often are the observational data collected by province and territory refreshed ?</a></li>
+<li><a href="#can-i-have-buoys-data">Can I have buoys data ?</a></li>
+<li><a href="#are-satellite-images-available">Are satellite images available ?</a></li>
+<li><a href="#are-lightning-data-available">Are lightning data available ?</a></li>
+<li><a href="#i-do-not-see-a-condition-under-the-corresponding-element-of-the-citypage-xml-file-is-this-normal">I do not see a condition under the corresponding element of the Citypage <abbr title="Extensible Markup Language">XML</abbr> file, is this normal ?</a></li>
+<li><a href="#how-often-and-for-how-long-is-current-conditions-data-available">How often, and for how long, is current conditions data available ?</a></li>
+<li><a href="#is-it-possible-to-access-observed-air-quality-data-and-pollutant-emission-data-used-to-calculate-the-air-quality-health-index">Is it possible to access observed air quality data and pollutant emission data used to calculate the Air Quality Health Index ?</a></li>
+</ul>
+<h3 id="alerts-and-warnings"><strong>Alerts and warnings</strong><a class="headerlink" href="#alerts-and-warnings" title="Permanent link">&para;</a></h3>
+<ul>
+<li><a href="#what-are-the-new-targeted-polygon-warnings-for-severe-thunderstorms-and-tornadoes">What are the new targeted (polygon) warnings for severe thunderstorms and tornadoes ?</a></li>
+<li><a href="#can-i-have-access-to-weather-warnings">Can I have access to weather warnings ?</a></li>
+<li><a href="#what-are-the-main-differences-between-rss-atom-feeds-and-amqp-protocol-to-retrieve-alerts">What are the main differences between RSS ATOM feeds and <abbr title="Advanced Message Queuing Protocol">AMQP</abbr> protocol to retrieve alerts ?</a></li>
+</ul>
+<h3 id="data-extraction"><strong>Data extraction</strong><a class="headerlink" href="#data-extraction" title="Permanent link">&para;</a></h3>
+<ul>
+<li><a href="#are-tutorials-available-to-help-me-access-and-use-the-data">Are tutorials available to help me access and use the data ?</a></li>
+<li><a href="#why-are-message-queues-terminated-after-several-hours-of-inactivity-when-using-amqp">Why are message queues terminated after several hours of inactivity when using <abbr title="Advanced Message Queuing Protocol">AMQP</abbr> ?</a></li>
+<li><a href="#can-i-have-json-minimum-and-maximum-forecast-temperature">Can I have JSON minimum and maximum forecast temperature ?</a></li>
+<li><a href="#what-is-the-alternative-to-removing-static-maps-from-the-weather-website-weathergcca">What is the alternative to removing static maps from the weather website weather.gc.ca?</a></li>
+</ul>
+<h1 id="general-and-licence_1">General and licence<a class="headerlink" href="#general-and-licence_1" title="Permanent link">&para;</a></h1>
+<h3 id="i-would-like-to-use-your-data-for-profit-am-i-allowed-to-do-so">I would like to use your data for profit, am I allowed to do so ?<a class="headerlink" href="#i-would-like-to-use-your-data-for-profit-am-i-allowed-to-do-so" title="Permanent link">&para;</a></h3>
+<p>Yes, it is possible to use our data for profit-making purposes. You will find all the information you need to use our data in the <a href="../licence/">user licence</a>.</p>
+<h1 id="numerical-weather-prediction-models_1">Numerical weather prediction models<a class="headerlink" href="#numerical-weather-prediction-models_1" title="Permanent link">&para;</a></h1>
+<h3 id="can-we-have-access-to-the-verification-scores-of-your-numerical-weather-prediction-models-and-how-do-they-compare-with-other-international-centres">Can we have access to the verification scores of your numerical weather prediction models and how do they compare with other international centres ?<a class="headerlink" href="#can-we-have-access-to-the-verification-scores-of-your-numerical-weather-prediction-models-and-how-do-they-compare-with-other-international-centres" title="Permanent link">&para;</a></h3>
+<p>The <a href="https://www.ecmwf.int/">European Centre for Medium-Range Weather Forecasting (ECMWF)</a>, designated in 2011 as the <a href="https://confluence.ecmwf.int/pages/viewpage.action?pageId=24316358&amp;src=sidebar">WMO Lead Centre for Deterministic NWP Verification</a>, makes available all altitude and surface scores of all centres participating in the <a href="https://public.wmo.int/en">World Meteorological Organization (WMO)</a> score exchange.</p>
+<p>Thus, it is possible to obtain <a href="https://wmolcdnv.ecmwf.int/score_home/time_series?param=msl">upper air scores</a> from Environment and Climate Change Canada's forecast models and compare them to the scores of other centres, according to the desired domain (e.g. northern hemisphere), for the parameters of interest (e.g. temperature at 850hPa), from 1998 to the present.</p>
+<p><a href="https://wmolcdnv.ecmwf.int/score_home/surface.time_series?param=tp">Surface scores</a> are relatively new and not all centres provide their metrics yet, which is our case, but we are currently working to make them available. It will therefore soon be possible to compare our surface scores to those of our international counterparts.</p>
+<p>In addition, we publish daily <a href="https://weather.gc.ca/verification/index_e.html">scores against radiosonde observations and against model analyses</a> for the <a href="../msc-data/nwp_gdps/readme_gdps/">Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>)</a> and the <a href="../msc-data/nwp_rdps/readme_rdps/">Regional Deterministic Prediction System (<abbr title="Regional Deterministic Prediction System">RDPS</abbr>)</a>, following the standards defined by the WMO.</p>
+<h3 id="are-historical-data-forecasts-from-your-numerical-weather-prediction-models-available">Are historical data forecasts from your numerical weather prediction models available ?<a class="headerlink" href="#are-historical-data-forecasts-from-your-numerical-weather-prediction-models-available" title="Permanent link">&para;</a></h3>
+<p>Environment and Climate Change Canada does not have an online service to retrieve archived data.</p>
+<p>The data retrieval service from our archive is under a <a href="../cost-recovered/#archived-data-retrieval">cost recovery policy</a>. We charge 118<span class="arithmatex">\(/hour, with a minimum of 118\)</span>, to retrieve/recreate the requested data. The corresponding open data, if any, are themselves free.</p>
+<p>Once users provide specifications for the required data, we can produce a sample and send it to the user for validation. An estimate can then be provided once the request is confirmed. Depending on the nature of the request this is usually in the low hundreds. If interested, please complete the order form below and send it via e-mail using the address: <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#100;&#112;&#115;&#45;&#99;&#108;&#105;&#101;&#110;&#116;&#64;&#101;&#99;&#46;&#103;&#99;&#46;&#99;&#97;">&#100;&#112;&#115;&#45;&#99;&#108;&#105;&#101;&#110;&#116;&#64;&#101;&#99;&#46;&#103;&#99;&#46;&#99;&#97;</a></p>
+<table>
+<thead>
+<tr>
+<th>Information</th>
+<th style="text-align: center;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Model (e.g. <abbr title="Global Deterministic Prediction System">GDPS</abbr>, <abbr title="Regional Deterministic Prediction System">RDPS</abbr>, <abbr title="High Resolution Deterministic Prediction System">HRDPS</abbr>, <abbr title="Global Ice Ocean Prediction System">GIOPS</abbr>)</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Data type (forecast, analysis or map)</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Weather variables (e.g. WIND_TGL_40m)</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Dates (e.g. 2006-01-01 to 2008-12-31 )</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Run hours (e.g. 00Z, 12Z)</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Forecast hours (e.g. 000, 003, 006)</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Data domain (user defined lat-lon box, existing <abbr title="Meteorological Service of Canada">MSC</abbr> Datamart domain)</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Horizontal spatial resolution (e.g. 10km/0.24 degrees)</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Levels (surface, isobaric levels, meters above ground)</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Delivery mode  FTP</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Contact name and billing coordinates</td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Notes:</strong></p>
+<ul>
+<li>Forecast data are archived for 5 years. Other types of data (analyses for example) may have longer retention periods.</li>
+<li>Given the large volume of requests, a certain delay is to be expected. Please indicate if the request is urgent, we will try to prioritize it.</li>
+</ul>
+<h3 id="how-to-be-informed-of-any-change-to-bulletins-or-numerical-weather-prediction-model-format-and-content">How to be informed of any change to bulletins or numerical weather prediction model format and content ?<a class="headerlink" href="#how-to-be-informed-of-any-change-to-bulletins-or-numerical-weather-prediction-model-format-and-content" title="Permanent link">&para;</a></h3>
+<p>For Canadian station bulletins, any change in the heading and station name is announced via what we call a GENOT (GEneral NOTification) message. We have a mailing list to distribute GENOTs for station and header changes. If you are interested in this e-mail notification, please send us your e-mail and we will add it to this mailing list.</p>
+<p>In parallel, these <a href="https://dd.weather.gc.ca/doc/genots/">bulletins are available on the <abbr title="Meteorological Service of Canada">MSC</abbr> Datamart</a>.</p>
+<p>To be advised of major changes, such as model resolution, you can subscribe to the GENOT 03 mailing list.
+You can find an <a href="https://dd.weather.gc.ca/doc/genots/2014/02/18/NOCN03_CWAO_182045___01117">example of a GENOT 03 bulletin</a>.</p>
+<p>Finally, we strongly recommend to subscribe to our mailing lists <a href="https://comm.collab.science.gc.ca/mailman3/postorius/lists/dd_info/">dd_info</a> and <a href="https://comm.collab.science.gc.ca/mailman3/postorius/lists/geomet-info/">GeoMet-Info</a> to be warned of any updates or changes regarding the data availability.</p>
+<h3 id="how-to-be-informed-about-problems-with-numerical-weather-prediction-model-data-production">How to be informed about problems with numerical weather prediction model data production ?<a class="headerlink" href="#how-to-be-informed-about-problems-with-numerical-weather-prediction-model-data-production" title="Permanent link">&para;</a></h3>
+<p>Occasionally, NWP model data are late or even absent from our data dissemination services. To find out if this delay or absence is due to a production problem, you can consult the AACN01 CWAO bulletins. These are bulletins issued by the Canadian Centre for Meteorological and Environmental Prediction (CCMEP) to inform <abbr title="Meteorological Service of Canada">MSC</abbr> offices and other clients of any problems that may disrupt or delay the issuance and/or distribution of operational products.</p>
+<p>To consult the latest AACN01 CWAO bulletins, you can make a request using our <a href="../msc-geomet/#services"><abbr title="Meteorological Service of Canada">MSC</abbr> GeoMet-<abbr title="Open Geospatial Consortium">OGC</abbr>-<abbr title="Application Programming Interface">API</abbr></a> web services.</p>
+<p>Here is an example of a request to obtain all the AACN01 bulletins issued for a given date (to be adjusted according to the date of interest):</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>https://api.weather.gc.ca/collections/bulletins-realtime/items?q=*AACN01*&amp;f=json&amp;datetime=2023-11-18T09:55
+</span></code></pre></div>
+<p>There is also a mailing list for AACN01 bulletins. If you are interested, please contact us at <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#100;&#112;&#115;&#45;&#99;&#108;&#105;&#101;&#110;&#116;&#64;&#101;&#99;&#46;&#103;&#99;&#46;&#99;&#97;">&#100;&#112;&#115;&#45;&#99;&#108;&#105;&#101;&#110;&#116;&#64;&#101;&#99;&#46;&#103;&#99;&#46;&#99;&#97;</a> and we will add you to the mailing list.</p>
+<h3 id="why-not-produce-just-one-big-grib-file-with-all-the-variables">Why not produce just one big GRIB file with all the variables ?<a class="headerlink" href="#why-not-produce-just-one-big-grib-file-with-all-the-variables" title="Permanent link">&para;</a></h3>
+<p>Environment and Climate Change Canada opted to put one variable per file because we presumed that most users would not require all the variables. This will then reach the same download speed as if all the GRIB files were in a single zip file.</p>
+<h3 id="what-is-the-reference-coordinate-system-or-datum-of-a-numerical-weather-prediction-model">What is the reference coordinate system or datum of a numerical weather prediction model ?<a class="headerlink" href="#what-is-the-reference-coordinate-system-or-datum-of-a-numerical-weather-prediction-model" title="Permanent link">&para;</a></h3>
+<p>To know the reference coordinate system of a numerical weather prediction model and the projection used to produce our numerical weather prediction files, just use the <a href="https://gdal.org/">GDAL</a> tools (free software). The following command will provide you with the reference coordinate system and the projection of the file: <code>gdalinfo -proj4 file.grib2</code>.</p>
+<p>The output information starts with <code>The coordinates system is:</code>. <br/>
+This command also gives access to the projection in Proj4 format which is commonly used in geospatial tools.</p>
+<h3 id="can-i-have-the-topography-of-a-numerical-weather-prediction-model">Can I have the topography of a numerical weather prediction model ?<a class="headerlink" href="#can-i-have-the-topography-of-a-numerical-weather-prediction-model" title="Permanent link">&para;</a></h3>
+<p>The topography of a numerical weather prediction model whose data is available in <abbr title="GRIdded Binary edition 2">GRIB2</abbr> format can be obtained using the <code>HGT_SFC</code> parameter (smoothed topography of the model).</p>
+<h3 id="can-i-have-the-land-sea-mask-of-a-numerical-weather-prediction-model">Can I have the land sea mask of a numerical weather prediction model ?<a class="headerlink" href="#can-i-have-the-land-sea-mask-of-a-numerical-weather-prediction-model" title="Permanent link">&para;</a></h3>
+<p>You can use the variable <code>LAND_SFC</code> (Land cover) of prognostic hour 00 to determine this mask. When the value is 0, it is sea, when the value is not 0, it is land (or portion of it).</p>
+<h3 id="is-it-possible-to-access-numerical-weather-prediction-parameters-other-than-those-currently-available-on-the-msc-datamart-or-is-the-list-exhaustive">Is it possible to access numerical weather prediction parameters other than those currently available on the <abbr title="Meteorological Service of Canada">MSC</abbr> Datamart or is the list exhaustive ?<a class="headerlink" href="#is-it-possible-to-access-numerical-weather-prediction-parameters-other-than-those-currently-available-on-the-msc-datamart-or-is-the-list-exhaustive" title="Permanent link">&para;</a></h3>
+<p>The list is not exhaustive. We are always very open to receive feedback from users and to know their needs. It is possible to communicate with us via the email address: <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#100;&#112;&#115;&#45;&#99;&#108;&#105;&#101;&#110;&#116;&#64;&#101;&#99;&#46;&#103;&#99;&#46;&#99;&#97;">&#100;&#112;&#115;&#45;&#99;&#108;&#105;&#101;&#110;&#116;&#64;&#101;&#99;&#46;&#103;&#99;&#46;&#99;&#97;</a>.</p>
+<h3 id="can-i-have-snow-water-equivalent-data">Can I have snow water equivalent data ?<a class="headerlink" href="#can-i-have-snow-water-equivalent-data" title="Permanent link">&para;</a></h3>
+<p>The estimation of the snow mass is mainly valid for the ground. The GRIB parameter <code>SNOD</code> representing the snow depth on the ground is available as an aggregated value but the parameter <code>SDEN</code> (snow density) is only available for the fraction of soil. The <code>SNODxSDENxfactor</code> product for the units probably provides the best estimate currently available for snow water equivalent. Be aware that the <code>SDEN</code> parameter for the soil fraction may or may not be representative of snow density for other surface types.</p>
+<p>Therefore, the micro equation for calculating snow water equivalent in mm (equivalent to kg/m2) from the absolute density <code>SDEN</code> and the thickness <code>SNOD</code> is expressed as :</p>
+<ul>
+<li>If the thickness is given in "cm" and <code>SDEN</code> in "kg/m3", which we have at operations, then <code>SWE = (SNOD * SDEN) / 100</code>; <code>SWE</code> is in mm (or kg/m2, which is the equivalent for water)</li>
+<li>If the thickness is given in "m" and the <code>SDEN</code> in "kg/m3", then <code>SWE = SNOD * SDEN</code>; <code>SWE</code> is in mm (kg/m2)</li>
+</ul>
+<p>The <a href="../msc-data/nwp_caldas-nsrps/readme_caldas-nsrps/">Canadian Land Data Assimilation System in the National Surface and River Prediction System</a> has snow water equivalent (land surface) available under the variable <code>SWE</code> in "kg/m2".</p>
+<h3 id="in-the-numerical-weather-prediction-systems-changelog-i-see-several-systems-not-mentioned-in-the-list-of-systems-with-available-data-where-can-i-find-this-data">In the numerical weather prediction systems changelog, I see several systems not mentioned in the list of systems with available data, where can I find this data ?<a class="headerlink" href="#in-the-numerical-weather-prediction-systems-changelog-i-see-several-systems-not-mentioned-in-the-list-of-systems-with-available-data-where-can-i-find-this-data" title="Permanent link">&para;</a></h3>
+<p>More generally, a system can appear in the changelog before its data is made available on the <abbr title="Meteorological Service of Canada">MSC</abbr> Datamart. To be informed when new datasets are added, you can subscribe to the <a href="https://comm.collab.science.gc.ca/mailman3/postorius/lists/dd_info/">dd-info</a> and <a href="https://comm.collab.science.gc.ca/mailman3/postorius/lists/geomet-info/">GeoMet-Info</a> mailing lists.</p>
+<h3 id="can-i-have-access-to-thunderstorm-outlook-data">Can I have access to thunderstorm outlook data ?<a class="headerlink" href="#can-i-have-access-to-thunderstorm-outlook-data" title="Permanent link">&para;</a></h3>
+<p>The <a href="../msc-data/thunderstorm-outlooks/readme_thunderstorm-outlooks/">thunderstorm outlook</a> is a graphical or GeoJSON forecast product that describes the geographical areas forecast for thunderstorms across Canada. Thunderstorm outlooks are issued once per day at around 12:00 pm regional local time. This <strong>experimental</strong> data is available on the DD-Alpha server, the data trial website of the <a href="../msc-datamart/"><abbr title="Meteorological Service of Canada">MSC</abbr> Datamart</a>: <a href="../msc-data/thunderstorm-outlooks/readme_thunderstorm-outlooks-datamart/">thunderstorm outlook data in GeoJSON format</a>, on <abbr title="Meteorological Service of Canada">MSC</abbr> GeoMet and viewable on AniMet. Graphical products are also available on <a href="https://hpfx.collab.science.gc.ca/">https://hpfx.collab.science.gc.ca/YYYYMMDD/thunderstorm_outlooks/</a>.</p>
+<h3 id="how-do-i-read-a-thunderstorm-outlook-map">How do I read a thunderstorm outlook map ?<a class="headerlink" href="#how-do-i-read-a-thunderstorm-outlook-map" title="Permanent link">&para;</a></h3>
+<p>A <a href="../msc-data/thunderstorm-outlooks/readme_thunderstorm-outlooks/">thunderstorm outlook</a> is currently an <strong>experimental</strong> product and <strong>is not an alert</strong>; it shows areas where conditions are favourable for thunderstorm development over the next day or two, for awareness only.</p>
+<p>Each map has an issued time (forecasters issue "Today's" outlook in the morning, then update "Tomorrow AM" and "Tomorrow PM" in the early afternoon) and a valid time, in local time:</p>
+<ul>
+<li>Today (noon to midnight)</li>
+<li>Tomorrow AM (midnight to noon)</li>
+<li>Tomorrow PM (noon to midnight)</li>
+</ul>
+<p>Coloured areas indicate the risk level:</p>
+<ul>
+<li>grey (minor)</li>
+<li>yellow (moderate)</li>
+<li>orange (high)</li>
+<li>red (extreme)</li>
+</ul>
+<p>Each area has a dashed outline and a letter pointing to a legend listing the associated hazards (heavy rain, hail, strong wind gusts, tornadoes); an unlabelled coloured area just indicates a generalized thunderstorm risk.</p>
+<p>A guide to better <a href="https://weather.gc.ca/en/forecast/thunderstorms/explainer.html">understand thunderstorm outlooks</a> is available.</p>
+<h3 id="can-i-have-rainfall-amount-data">Can I have rainfall amount data ?<a class="headerlink" href="#can-i-have-rainfall-amount-data" title="Permanent link">&para;</a></h3>
+<p>Regarding <code>QPF</code> (Quantitative Precipitation Forecast) data in <abbr title="Comma-Separated Values">CSV</abbr> format, you may be interested in the FOCN03 bulletins, i.e. grid point forecasts of meteorological variables obtained from the direct outputs of the <a href="../msc-data/nwp_rdps/readme_rdps/">Regional Deterministic Prediction System (<abbr title="Regional Deterministic Prediction System">RDPS</abbr>)</a>.</p>
+<p>Each of these bulletins is produced specifically for individual canadian forecast sites. The content is therefore variable. For example, values of forecast parameters are available for some bulletins at</p>
+<ul>
+<li>6-hour intervals from 0 to 48 hours</li>
+<li>6-hour intervals from 0 to 24 hours</li>
+<li>12-hour intervals from 24 to 48 hours</li>
+</ul>
+<p>The weather forecast elements may also vary from one message to another.</p>
+<p>These <a href="https://dd.weather.gc.ca/today/bulletins/alphanumeric/">bulletins are available on the <abbr title="Meteorological Service of Canada">MSC</abbr> Datamart</a>, under dated directories of the form <code>{YYYYMMDD}/FO/CWAO/</code>. A <a href="https://dd.weather.gc.ca/cgi-bin/bulletin_search.pl">bulletin search interface</a> for the Meteorological Service of Canada's <abbr title="Hypertext Transfer Protocol Secure">HTTPS</abbr> data server is also available.</p>
+<p>Also, an optimal estimate of the amount of precipitation that has occurred during recent past periods of 6h or 24h is available through the <a href="../msc-data/nwp_rdpa/readme_rdpa/">Regional Deterministic Precipitation Analysis</a> data. This estimate integrates readings from precipitation sensors, weather radar and numerical weather prediction models. The geographical coverage is North America (Canada, United States and Mexico).</p>
+<h1 id="radar_1">Radar<a class="headerlink" href="#radar_1" title="Permanent link">&para;</a></h1>
+<h3 id="can-i-have-weather-radar-data">Can I have weather radar data ?<a class="headerlink" href="#can-i-have-weather-radar-data" title="Permanent link">&para;</a></h3>
+<p>The weather radar data that we freely provide to the public are the <a href="../msc-data/obs_radar/readme_radar_geomet/">North American Radar Composite and Extrapolation</a> via GeoMet-Weather Geospatial Web Services. The North American Radar Composite is available every 6 minutes for the past 3 hours. We also offer the <a href="../msc-data/obs_radar/readme_radarimage-datamart/">GIF images</a> on the <abbr title="Meteorological Service of Canada">MSC</abbr> open data server. <a href="../msc-data/obs_radar/readme_radar/">Documentation of radar observations</a> can be consulted for other radar data and products.</p>
+<p>The raw data, as well as various other products, are provided by a <a href="../cost-recovered/#dedicated-data-feed">cost-recovered service</a>. As part of this service, we push the data to the client's FTP server and provide a 24/7 service. The documentation for <a href="https://collaboration.cmc.ec.gc.ca/cmc/cmos/public_doc/msc-data/obs_radar/Radar_Products_Available_CMC_Mai_2015_external.pdf">radar products</a> and <a href="https://collaboration.cmc.ec.gc.ca/cmc/cmos/public_doc/msc-data/obs_radar/Formats_used_in_URP_En_last_version.pdf">radar data formats</a> is available.</p>
+<p>For the data feeds, the following formats are available:</p>
+<ul>
+<li>NUMERIC (ASCII)</li>
+<li>GIF format (recent GIFs available for free on the <abbr title="Meteorological Service of Canada">MSC</abbr> Datamart)</li>
+<li><a href="https://www.eumetnet.eu/wp-content/uploads/2019/01/ODIM_H5_v23.pdf">ODIM_H5</a> raw format for the new S-band radars</li>
+</ul>
+<h3 id="can-i-have-archived-radar-data">Can I have archived radar data ?<a class="headerlink" href="#can-i-have-archived-radar-data" title="Permanent link">&para;</a></h3>
+<p>Environment and Climate Change Canada does not have an online service to retrieve archived data.</p>
+<p>The data retrieval service from our archive is under a <a href="../cost-recovered/#archived-data-retrieval">cost recovery policy</a>. We charge 118<span class="arithmatex">\(/hour, with a minimum charge of 118\)</span>, to retrieve/recreate the requested data.</p>
+<p>Archive data are available in either raw format (ODIM_H5) or products in ASCII format. Documentation regarding <a href="https://collaboration.cmc.ec.gc.ca/cmc/cmos/public_doc/msc-data/obs_radar/Radar_Products_Available_CMC_Mai_2015_external.pdf">radar products</a> and <a href="https://collaboration.cmc.ec.gc.ca/cmc/cmos/public_doc/msc-data/obs_radar/Formats_used_in_URP_En_last_version.pdf">radar data formats</a> is available.</p>
+<p>Typical archived data retrieval requests require between 2-4 hours to process. If interested, please complete the order form below and send it via e-mail using the address: <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#100;&#112;&#115;&#45;&#99;&#108;&#105;&#101;&#110;&#116;&#64;&#101;&#99;&#46;&#103;&#99;&#46;&#99;&#97;">&#100;&#112;&#115;&#45;&#99;&#108;&#105;&#101;&#110;&#116;&#64;&#101;&#99;&#46;&#103;&#99;&#46;&#99;&#97;</a></p>
+<table>
+<thead>
+<tr>
+<th>Information</th>
+<th style="text-align: center;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Radar name(s)</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Product type (Raw, CAPPI, PRECIP, ECHOTOP, etc.)</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Unit (dBZ, mm/hr)</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Format (GIF, Numeric, IRIS/ODIM_H5)</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Period (<abbr title="Coordinated Universal Time">UTC</abbr>)</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Frequency (default: 10 minutes)</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Delivery format (zip, tar, other)</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Expected delivery date (when?)</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Other information</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td>Billing name and coordinates</td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="when-you-zoom-in-on-the-radar-layer-you-can-clearly-see-the-pixels-do-you-apply-spatial-interpolation-to-radar-data-when-moving-from-one-zoom-level-to-another">When you zoom in on the radar layer, you can clearly see the pixels. Do you apply spatial interpolation to radar data when moving from one zoom level to another?<a class="headerlink" href="#when-you-zoom-in-on-the-radar-layer-you-can-clearly-see-the-pixels-do-you-apply-spatial-interpolation-to-radar-data-when-moving-from-one-zoom-level-to-another" title="Permanent link">&para;</a></h3>
+<p>The original resolution of the radar data is 1 km, and our display system does not apply any additional processing, such as spatial interpolation, when moving from one zoom level to another.</p>
+<p>However, if you are querying the data directly through GeoMet-Weather, <abbr title="Web Map Service">WMS</abbr> GetMap requests for supported radar layers can use the <code>INTERPOLATION=TRUE</code> query parameter to enable on-the-fly upscaling and resampling of the returned image, for smoother, less pixelated visuals. Additional information is available in the <a href="../msc-geomet/wms/#wms-getmap"><abbr title="Web Map Service">WMS</abbr> GetMap technical documentation</a>.</p>
+<h1 id="observations_1">Observations<a class="headerlink" href="#observations_1" title="Permanent link">&para;</a></h1>
+<h3 id="what-is-the-difference-between-the-two-sets-of-observational-data-available-on-the-msc-datamart">What is the difference between the two sets of observational data available on the <abbr title="Meteorological Service of Canada">MSC</abbr> Datamart ?<a class="headerlink" href="#what-is-the-difference-between-the-two-sets-of-observational-data-available-on-the-msc-datamart" title="Permanent link">&para;</a></h3>
+<p>We have 2 products that contain observations from the Environment and Climate Change Canada station network.</p>
+<p>One is a one-station-per-file type, consisting of ground and marine weather observations per station, the <a href="../msc-data/obs_station/readme_obs_insitu_swobdatamart/">SWOB data</a>, available in <abbr title="Extensible Markup Language">XML</abbr> format. All Canadian station data are available in this product.</p>
+<p>The second one groups <a href="../msc-data/obs_station/readme_obs_insitu_xmldatamart/">observational data from the same province or territory</a> by file, in <abbr title="Extensible Markup Language">XML</abbr> format. Not all Canadian stations are contained in this product. This data is used in the official forecast web site <a href="https://weather.gc.ca/">weather.gc.ca</a>. As a result, they are subject to certain rules (e.g. for winds, use of the average observed over a 2-minute period, if it is not possible to use a 10-minute average).</p>
+<p>Consequently, it is not really possible to compare these 2 sets of data and it is strongly recommended to use the SWOB data, which are more complete and subject to no rules, for the region of interest.</p>
+<h3 id="how-often-are-the-observational-data-collected-by-province-and-territory-refreshed">How often are the observational data collected by province and territory refreshed ?<a class="headerlink" href="#how-often-are-the-observational-data-collected-by-province-and-territory-refreshed" title="Permanent link">&para;</a></h3>
+<p>The <a href="../msc-data/obs_station/readme_obs_insitu_xmldatamart/">provincial summary files</a> are updated 6 times per hour, but the simple fact that we update them does not necessarily mean that any of the stations in the summary file have updated their data since the last run. We update the observations on an hourly (not minute-by-minute) basis for each station at the beginning of the hour, but another update (called a "special obs" or "speci") within the hour is also possible if the observer feels that there has been a change large enough to warrant an update.</p>
+<p>It is possible, for example, that the 1614Z file may not contain observations different from those in 1611Z, so the user should not always expect changes in values for an individual station within the hour. We present only the data we obtain and, in this case, most stations report only once per hour.</p>
+<h3 id="can-i-have-buoys-data">Can I have buoys data ?<a class="headerlink" href="#can-i-have-buoys-data" title="Permanent link">&para;</a></h3>
+<p>Buoy data (marine observations) are available on the <abbr title="Meteorological Service of Canada">MSC</abbr> Datamart at this address:</p>
+<p><a href="https://dd.weather.gc.ca/today/observations/swob-ml/marine/moored-buoys">https://dd.weather.gc.ca/today/observations/swob-ml/marine/moored-buoys</a></p>
+<p>You will find in the <a href="../msc-data/obs_station/readme_obs_insitu_swobdatamart/">documentation</a>, a list of buoys currently available. Others will be added in the course of time.</p>
+<ul>
+<li>
+<p>Daily reports of <abbr title="Meteorological Service of Canada">MSC</abbr> buoys are also published on the <a href="http://www.meds-sdmm.dfo-mpo.gc.ca/isdm-gdsi/waves-vagues/msc-smc/index-eng.html">Fisheries and Oceans Canada website</a>. Information on <a href="http://www.dfo-mpo.gc.ca/science/data-donnees/drib-bder/index-eng.html">drifting buoys</a> is also available.</p>
+</li>
+<li>
+<p>Finally, these buoy data are accessible through the <a href="../msc-data/bulletins/readme_bulletins-datamart/">alphanumeric bulletins</a> available on the <abbr title="Meteorological Service of Canada">MSC</abbr> Datamart with SM/SN/SIVD17 headings.</p>
+</li>
+</ul>
+<h3 id="are-satellite-images-available">Are satellite images available ?<a class="headerlink" href="#are-satellite-images-available" title="Permanent link">&para;</a></h3>
+<p>Yes, <a href="../msc-data/obs_satellite/readme_satellite/">derived products from the GOES-West and GOES-East satellites</a> (false-colour RGB imagery, enhanced single channels, combined day-night products, etc.) are freely available in GeoTIFF format on the <a href="../msc-data/obs_satellite/readme_satellite_Goes-datamart/"><abbr title="Meteorological Service of Canada">MSC</abbr> Datamart</a>, at a nominal resolution of 1 km or 2 km depending on the product. As with all <abbr title="Meteorological Service of Canada">MSC</abbr> Datamart datasets, these images are kept according to a <a href="../msc-datamart/">30-day retention period</a>. GOES satellite data is also <a href="../msc-data/obs_satellite/readme_satellite_geomet/">available on GeoMet-Weather</a> via the Web Map service (<abbr title="Web Map Service">WMS</abbr>) and Web Coverage Service (<abbr title="Web Coverage Service">WCS</abbr>) standards.</p>
+<p>For satellite imagery from other agencies (e.g. other bands, other satellites), Environment and Climate Change Canada does not distribute it, as we are not the data producer. A recommended site for freely available satellite images is from the <a href="https://www.atmos.washington.edu/~ovens/loops/">University of Washington</a>. If you require a data feed of satellite images directly from the producing agencies, we suggest users contact our U.S. counterparts at NOAA or seek a provider in the private sector.</p>
+<h3 id="are-lightning-data-available">Are lightning data available ?<a class="headerlink" href="#are-lightning-data-available" title="Permanent link">&para;</a></h3>
+<p>The lightning data currently available to the public free of charge are lightning flash density over Canada via <a href="../msc-geomet/">GeoMet-Weather geospatial web services</a>. We also offer <a href="../msc-data/lightning/readme_lightning-datamart/">GeoTIFF data</a> on the <abbr title="Meteorological Service of Canada">MSC</abbr> open data server.</p>
+<p><a href="https://www.canada.ca/en/environment-climate-change/services/lightning/lightning-map.html">The Canadian Lightning Danger Map</a> is available. Please note that you must manually update the website. It does not update itself, unlike the radar image site.</p>
+<p>If you are interested in purchasing real-time or archived lightning data from the Canadian Lightning Detection Network (CLDN), please contact our colleagues at <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#101;&#99;&#46;&#114;&#99;&#100;&#102;&#45;&#99;&#108;&#100;&#110;&#46;&#101;&#99;&#64;&#99;&#97;&#110;&#97;&#100;&#97;&#46;&#99;&#97;">&#101;&#99;&#46;&#114;&#99;&#100;&#102;&#45;&#99;&#108;&#100;&#110;&#46;&#101;&#99;&#64;&#99;&#97;&#110;&#97;&#100;&#97;&#46;&#99;&#97;</a> . There is a cost for private companies. The price depends on the area they need for the live data and the duration of the archived data. If the customer sends the CLDN their specifications, an estimate of the cost will be forwarded (request sent to Vaisala).</p>
+<h3 id="i-do-not-see-a-condition-under-the-corresponding-element-of-the-citypage-xml-file-is-this-normal">I do not see a condition under the corresponding element of the Citypage <abbr title="Extensible Markup Language">XML</abbr> file, is this normal ?<a class="headerlink" href="#i-do-not-see-a-condition-under-the-corresponding-element-of-the-citypage-xml-file-is-this-normal" title="Permanent link">&para;</a></h3>
+<p>Some weather stations are automatic (unmanned) and do not report the current condition. If you look to the corresponding page on our web site, for example <a href="https://weather.gc.ca/en/location/index.html?coords=53.536,-113.494">Edmonton</a>, you will see that it is written <em><strong>Not observed</strong></em> for the condition.</p>
+<p>This is why there is no icon or condition reported in the corresponding Citypage <abbr title="Extensible Markup Language">XML</abbr> file.</p>
+<h3 id="how-often-and-for-how-long-is-current-conditions-data-available">How often, and for how long, is current conditions data available ?<a class="headerlink" href="#how-often-and-for-how-long-is-current-conditions-data-available" title="Permanent link">&para;</a></h3>
+<p>Current observed weather conditions are distributed in the <a href="../msc-data/obs_station/readme_obs_insitu_swobdatamart/">SWOB data</a> (one station per file, updated as observations are received) as well as in the <a href="../msc-data/citypage-weather/readme_citypageweather-datamart/">Citypage Weather <abbr title="Extensible Markup Language">XML</abbr> files</a>, which are updated at least once an hour, or more often in the event of warnings, advisories or watch changes.</p>
+<p>As with all <a href="../msc-datamart/"><abbr title="Meteorological Service of Canada">MSC</abbr> Datamart</a> datasets, these observations are kept according to a 30-day retention period, accessible through the dated directory structure or through the <a href="https://dd.weather.gc.ca/today/"><code>/today</code></a> directory for real-time data of the current day. For access to older data, please contact us at: <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#100;&#112;&#115;&#45;&#99;&#108;&#105;&#101;&#110;&#116;&#64;&#101;&#99;&#46;&#103;&#99;&#46;&#99;&#97;">&#100;&#112;&#115;&#45;&#99;&#108;&#105;&#101;&#110;&#116;&#64;&#101;&#99;&#46;&#103;&#99;&#46;&#99;&#97;</a></p>
+<h3 id="is-it-possible-to-access-observed-air-quality-data-and-pollutant-emission-data-used-to-calculate-the-air-quality-health-index">Is it possible to access observed air quality data and pollutant emission data used to calculate the Air Quality Health Index ?<a class="headerlink" href="#is-it-possible-to-access-observed-air-quality-data-and-pollutant-emission-data-used-to-calculate-the-air-quality-health-index" title="Permanent link">&para;</a></h3>
+<p>In Canada, observed air quality data are generally produced by provinces and municipalities and collected by <abbr title="Environment and Climate Change Canada">ECCC</abbr>. This is true for both real-time and "official" data that are subject to detailed quality control and are usually published the following year. These official data are assembled in the <a href="http://data.ec.gc.ca/data/air/monitor/national-air-pollution-surveillance-naps-program/?lang=en">National Air Pollution Surveillance (NAPS)</a> program, now on the <abbr title="Environment and Climate Change Canada">ECCC</abbr> data catalogue.</p>
+<p>Also, a number of Canadian stations are available in the U.S. <a href="https://www.airnow.gov/aqi-and-health/">AirNow</a> database, and are also downloadable from the Open Project <a href="https://openaq.org/#/map?parameter=o3&amp;_k=6p035e">OpenAQ</a>. On the other hand, <abbr title="Environment and Climate Change Canada">ECCC</abbr> publishes observations and forecasts for the Air Quality Health Index, which can be found in <a href="../msc-data/aqhi/readme_aqhi/">the <abbr title="Meteorological Service of Canada">MSC</abbr> Datamart and the GeoMet-<abbr title="Open Geospatial Consortium">OGC</abbr>-<abbr title="Application Programming Interface">API</abbr> geospatial web services</a>.</p>
+<p>Finally, the <a href="https://www.canada.ca/en/environment-climate-change/services/national-pollutant-release-inventory/tools-resources-data/exploredata.html">National Pollutant Release Inventory</a> is available. Please note that polluting facilities are given considerable time to report their emissions, therefore the information is published more than one year after the current date, on an annual basis.</p>
+<h1 id="alerts-and-warnings_1">Alerts and warnings<a class="headerlink" href="#alerts-and-warnings_1" title="Permanent link">&para;</a></h1>
+<h3 id="what-are-the-new-targeted-polygon-warnings-for-severe-thunderstorms-and-tornadoes">What are the new targeted (polygon) warnings for severe thunderstorms and tornadoes ?<a class="headerlink" href="#what-are-the-new-targeted-polygon-warnings-for-severe-thunderstorms-and-tornadoes" title="Permanent link">&para;</a></h3>
+<p>Since August 2026, Environment and Climate Change Canada issues <a href="https://www.canada.ca/en/services/environment/weather/severeweather/severe-thunderstorms-tornadoes.html">severe thunderstorm and tornado warnings</a> as targeted polygons, drawn by forecasters around the area most likely to experience impacts, rather than across the entire predetermined alert zone. The polygon is updated as the storm system moves, and multiple polygons can now be issued at the same time, including overlapping ones, to track different threats.</p>
+<p>This change applies only to severe thunderstorm and tornado warnings. Watches, and all other types of weather alerts (e.g. rain, heat), continue to be issued for the usual predetermined alert zones. The geometry carried in the CAP-<abbr title="Extensible Markup Language">XML</abbr> data and via the <a href="../msc-geomet/">GeoMet-Weather geospatial web services</a> now reflects the targeted polygon, where applicable.</p>
+<p>Only tornado warnings and severe thunderstorm warnings meeting specific criteria (wind gusts of 130 km/h or greater, or hail 7 cm or greater) are broadcast through <a href="https://www.alertready.ca/">Alert Ready</a>. On the WeatherCAN app, Android users are only notified when directly inside a polygon, while Apple users are also notified when a polygon intersects their alert zone (labelled "nearby").</p>
+<h3 id="can-i-have-access-to-weather-warnings">Can I have access to weather warnings ?<a class="headerlink" href="#can-i-have-access-to-weather-warnings" title="Permanent link">&para;</a></h3>
+<p>You can find information about Environment and Climate Change Canada's warnings in several places :</p>
+<ul>
+<li>
+<p>First of all, the official warnings are available via the <a href="../msc-data/alerts/readme_alerts-geomet/">geospatial web services GeoMet-Weather</a> and in <a href="https://dd.weather.gc.ca/today/alerts/cap">CAP-<abbr title="Extensible Markup Language">XML</abbr> format on the <abbr title="Meteorological Service of Canada">MSC</abbr> Datamart</a>. The <a href="../msc-data/alerts/readme_alerts-datamart/">documentation</a> details this data and also gives information on the alert criteria of the public forecast and geographical information of the forecast locations, for all messages in CAP format.</p>
+</li>
+<li>
+<p>In addition, <abbr title="Environment and Climate Change Canada">ECCC</abbr> has set up an <a href="https://weather.gc.ca/business/index_e.html#rss">ATOM news feed through which alerts and warnings are available</a>.</p>
+</li>
+<li>
+<p>Finally, <abbr title="Environment and Climate Change Canada">ECCC</abbr> has set up the <a href="https://ecalertme.weather.gc.ca/guides/quickstart_en.php">EC Alert Me service</a> to send warnings by email.</p>
+</li>
+</ul>
+<h3 id="what-are-the-main-differences-between-rss-atom-feeds-and-amqp-protocol-to-retrieve-alerts">What are the main differences between RSS ATOM feeds and <abbr title="Advanced Message Queuing Protocol">AMQP</abbr> protocol to retrieve alerts ?<a class="headerlink" href="#what-are-the-main-differences-between-rss-atom-feeds-and-amqp-protocol-to-retrieve-alerts" title="Permanent link">&para;</a></h3>
+<p>The main difference between RSS feeds (ATOM) and <abbr title="Advanced Message Queuing Protocol">AMQP</abbr> is that in the case of the RSS feed, user needs to send a request to know if new files
+are available, whereas with <abbr title="Advanced Message Queuing Protocol">AMQP</abbr>, user is advised without sending any request.</p>
+<p>If one wants to make an analogy, RSS feeds can be considered as a mailman who deposes letters in the mailbox, whereas <abbr title="Advanced Message Queuing Protocol">AMQP</abbr> can be considered as a delivery who rings at the door to give the postal package.</p>
+<p>We recommend to use the <abbr title="Advanced Message Queuing Protocol">AMQP</abbr> protocol if it is important for users to receive the announcement and data once available, also <abbr title="Advanced Message Queuing Protocol">AMQP</abbr> is a longer-term solution.</p>
+<h1 id="data-extraction_1">Data extraction<a class="headerlink" href="#data-extraction_1" title="Permanent link">&para;</a></h1>
+<h3 id="are-tutorials-available-to-help-me-access-and-use-the-data">Are tutorials available to help me access and use the data ?<a class="headerlink" href="#are-tutorials-available-to-help-me-access-and-use-the-data" title="Permanent link">&para;</a></h3>
+<p>Yes, a <a href="../usage/">collection of tutorials</a> is available, covering interactive visualization (<abbr title="Meteorological Service of Canada">MSC</abbr> AniMet, <abbr title="Quantum Geographic Information System">QGIS</abbr>, web maps, <abbr title="Web Map Service">WMS</abbr> in Python) as well as raw vector data access (<abbr title="Open Geospatial Consortium">OGC</abbr> <abbr title="Application Programming Interface">API</abbr> - Features in <abbr title="Quantum Geographic Information System">QGIS</abbr> and Power BI).</p>
+<h3 id="why-are-message-queues-terminated-after-several-hours-of-inactivity-when-using-amqp">Why are message queues terminated after several hours of inactivity when using <abbr title="Advanced Message Queuing Protocol">AMQP</abbr> ?<a class="headerlink" href="#why-are-message-queues-terminated-after-several-hours-of-inactivity-when-using-amqp" title="Permanent link">&para;</a></h3>
+<p>Users of the <a href="../msc-datamart/amqp/">AMQPS</a> service are supposed to run a daemon that downloads data continuously, such as the one provided by <a href="https://metpx.github.io/sarracenia/Tutorials/index.html">Sarracenia</a>. In the <abbr title="Advanced Message Queuing Protocol">AMQP</abbr> language, a pump, i.e. a host running Sarracenia, is a <a href="https://metpx.github.io/sarracenia/Explanation/Concepts.html">broker</a>. The broker has a limited ability to queue products when a user experiences a long unintended interruption, for example, from a few hours to a few days.
+The performance of the overall service is affected by the presence of large queues for a single consumer, so queues should not be allowed to build up indefinitely.</p>
+<p>We keep the queues alive as long as we can reasonably do so, but this practice is only intended to give customers time to restart their service in the event of a failure. The length of disconnections that can be safely supported depends on the number of products subscribed to, which in turn determines the number of products queued. Typically, when there is a queue of more than 25,000 products and there are no customers, the queue is purged.</p>
+<p>In general, it is preferable to use continuous access rather than periodic access, as this eliminates server download and load bandwidth spikes and reduces the risk of queues being purged on the server. Careful use of the "subtopic" directive in configurations will reduce the size of the queues, so that they can remain active during long interruptions.</p>
+<h3 id="can-i-have-json-minimum-and-maximum-forecast-temperature">Can I have JSON minimum and maximum forecast temperature ?<a class="headerlink" href="#can-i-have-json-minimum-and-maximum-forecast-temperature" title="Permanent link">&para;</a></h3>
+<p>To obtain minimum and maximum forecast temperature data in JSON format, you can consult either:</p>
+<ul>
+<li>
+<p>Forecast bulletins FMCN31 to FMCN38 (JSON format), based on the <a href="../msc-data/nwp_gdps/readme_gdps/">Global Deterministic Prediction System (<abbr title="Global Deterministic Prediction System">GDPS</abbr>)</a>. The forecast at 00Z contains the maximum for the current day, the minimum and maximum for the second day, and the minimum for the third day. The forecast at 12Z contains the minima and maxima of day two and day three.</p>
+</li>
+<li>
+<p>Forecast bulletins FMCN41 to FMCN48 (JSON format), based on the <a href="../msc-data/nwp_rdps/readme_rdps/">Regional Deterministic Prediction System (<abbr title="Regional Deterministic Prediction System">RDPS</abbr>)</a>. The 12Z forecast contains the minima and maxima of day two and the minima of day three. The forecast based on data at 00Z contains the maximum of the current day and the minimum and maximum of day two.</p>
+</li>
+</ul>
+<p>These bulletins are available at these addresses:</p>
+<ul>
+<li>
+<p><abbr title="Meteorological Service of Canada">MSC</abbr> Datamart: <a href="https://dd.weather.gc.ca/today/bulletins/alphanumeric/">https://dd.weather.gc.ca/today/bulletins/alphanumeric/YYYYMMDD/FM/CWAO/</a>.</p>
+</li>
+<li>
+<p>GeoMet-<abbr title="Open Geospatial Consortium">OGC</abbr>-<abbr title="Application Programming Interface">API</abbr> geospatial web services: <a href="https://api.weather.gc.ca/collections/bulletins-realtime/items?limit=10&amp;startindex=0&amp;sortby=-datetime&amp;type=fm">https://api.weather.gc.ca/collections/bulletins-realtime/items?limit=10&amp;startindex=0&amp;sortby=-datetime&amp;type=fm</a></p>
+</li>
+</ul>
+<h3 id="what-is-the-alternative-to-removing-static-maps-from-the-weather-website-weathergcca">What is the alternative to removing static maps from the weather website weather.gc.ca?<a class="headerlink" href="#what-is-the-alternative-to-removing-static-maps-from-the-weather-website-weathergcca" title="Permanent link">&para;</a></h3>
+<p>Several static maps available on the website <a href="https://weather.gc.ca/mainmenu/modelling_menu_e.html">weather.gc.ca</a> will be removed in the coming months. We invite you to migrate to <a href="../msc-animet/"><abbr title="Meteorological Service of Canada">MSC</abbr> AniMet</a>, a tool that allows users to interact with <a href="../msc-data/"><abbr title="Meteorological Service of Canada">MSC</abbr> open data</a> and create customized animated maps for any region of the world. The resulting animations can be downloaded and shared with a permalink.</p>
+  
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+  
+
+
+
+      
+    </article>
+  </div>
+
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 Meteorological Service of Canada
+
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["content.code.annotate","content.code.copy","content.code.select","content.footnote.tooltips","content.tabs.link","content.tooltips","navigation.expand","navigation.indexes","navigation.sections","navigation.tabs","navigation.tabs.sticky","navigation.top","navigation.tracking","search.highlight"],"redirect":null,"search":"../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.d31f0ffa.min.js"></script>
+      
+        <script src="../assets/javascripts/nav-toggle.js"></script>
+      
+    
+  </body>
+</html>
